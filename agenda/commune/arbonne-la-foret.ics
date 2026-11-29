@@ -3,33 +3,11 @@ VERSION:2.0
 PRODID:-//Fontainebleau Live//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Arbonne-la-Forêt · Fontainebleau Live
+X-WR-CALNAME:arbonne-la-foret · Fontainebleau Live
 X-WR-CALDESC:Sport\, culture et nature autour de Fontainebleau. Mis à jour
   automatiquement : vérifiez auprès de l’organisateur avant de vous dé
  placer.
 X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VEVENT
-UID:EVT_3a721eb904@fontainebleaulive.fr
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Randonnée Nature : La Traversée des plus beaux sentiers de la For
- êt de Fontainebleau
-LOCATION:Massif de Fontainebleau (rendez-vous à Arbonne)\, Arbonne-la-For
- êt
-DESCRIPTION:Horaires : 11h30\n\nTarif : 18 € (adulte) / 12 € (enfant de
-  12 à 14 ans)\n\nRandonnée guidée de 15 km et 180 m D+ par un accompagn
- ateur en montagne.\n\nOrganisateur : https://www.eco-nature.org/experience
- /randonnee-nature-sur-les-plus-beaux-sentiers-de-la-foret-de-fontainebleau
- -307\n\nFiche : https://fontainebleaulive.fr/evenements/randonnee-nature-l
- a-traversee-des-plus-beaux-sentiers-de-la-arbonne-la-foret-3a721eb904/\n\n
- Informations collectées automatiquement : vérifiez-les auprès de l’or
- ganisateur.
-URL:https://fontainebleaulive.fr/evenements/randonnee-nature-la-traversee-d
- es-plus-beaux-sentiers-de-la-arbonne-la-foret-3a721eb904/
-CATEGORIES:Sport & Outdoor
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR
