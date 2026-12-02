@@ -1660,6 +1660,11 @@ function renderSummary(stats, ctx) {
       L.push(`  Arnaque : ajouter le domaine à BLOCKED_HOSTS (fetch-events.js). Vrai événement : attendre une autre source.`);
     } else if (looked) L.push(`- 🆕 Âge des domaines (92b) : aucun domaine récent${looked}`);
   }
+  if (stats.theatreUnlisted?.length) {
+    L.push(`- 🎭 **Théâtre municipal, Gemini seul, absent de la saison de la Ville : ${stats.theatreUnlisted.length}** (item 89) — la Ville publie toute la saison : très probablement un spectacle d'une autre saison`);
+    for (const v of stats.theatreUnlisted) L.push(`  - ${v}`);
+    L.push(`  Vérifier le titre dans le flux de la Ville (aussi dans les descriptions : « La Dictée » était dans l'article des Impériales), puis masquer via overrides.json.`);
+  }
   if (stats.datesAtRisk.length) {
     L.push(`- 📅 **Dates à vérifier (79b) : ${stats.datesAtRisk.length}** — Gemini seul, et le lien ne mène qu’à une page d’accueil : rien ne montre les dates de cette année. Les plus proches :`);
     for (const v of stats.datesAtRisk.slice(0, 10)) L.push(`  - ${v}`);
@@ -1954,7 +1959,7 @@ async function main() {
     fb: null, fbRejected: {}, fbConfirmed: 0, fbTicketsDropped: 0,
     sites: null, siteRejected: {}, siteCategoryGuessed: 0, siteConfirmed: 0, siteLongSkipped: 0, siteInsideSpan: 0, samePageFolded: [],
     villagesConfirmed: 0, villagesUnconfirmed: 0, villagesUnconfirmedList: [],
-    concertsDropped: [], unconfirmed: [], vanishedFromFeed: [], datesAtRisk: [], datesAtRiskStale: [], recategorised: 0,
+    concertsDropped: [], unconfirmed: [], vanishedFromFeed: [], datesAtRisk: [], datesAtRiskStale: [], theatreUnlisted: null, recategorised: 0,
     umbrellas: [],
     overrides: { applied: 0, hidden: 0, merged: 0, details: [], unmatched: [], badFields: [] },
     feedback: null, translation: null,
@@ -2465,6 +2470,17 @@ async function main() {
     if (daysBetween(e.lastSeen || today, today) >= CONFIG.riskStaleDays) {
       stats.datesAtRiskStale.push(`${e.id} — ${e.title} (${e.startDate}, vu le ${e.lastSeen || '?'})`);
     }
+  }
+
+  // 6a''. Item 89, automated 02/12: the city publishes the Théâtre municipal's whole season, and
+  // every scan now reads that feed. A Gemini-only show there (no source matched it, the city
+  // included) is most likely a copy of another season: on 12/10 ten of them were. Listed, never
+  // dropped: « La Dictée » sat inside another article of the feed (lesson of 28/10).
+  const cityFeed = stats.sites?.perSource?.find((r) => r.id === 'ville-fontainebleau');
+  if (cityFeed && cityFeed.status === 'ok' && cityFeed.events > 0) {
+    const theatre = (e) => /th[eé][aâ]tre municipal/i.test(e.locationName || '') && /fontainebleau/i.test(e.city || '');
+    stats.theatreUnlisted = kept.filter((e) => !e.source && theatre(e))
+      .map((e) => `${e.id} — ${e.title} (${e.startDate}, ${e.url || 'sans lien'})`);
   }
 
   // 6b. English descriptions ─────────────────────────────────────────────
