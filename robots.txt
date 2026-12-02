@@ -8,4 +8,18 @@ Disallow: /overrides.json
 # Brouillons de posts pour les groupes locaux : outil interne.
 Disallow: /publier/
 
+
+# Robots d'entraînement des modèles d'IA (décision du 02/12) : refusés. Les robots de recherche
+# des assistants (OAI-SearchBot, ChatGPT-User, Claude-SearchBot, PerplexityBot…) restent admis :
+# ils citent le site avec un lien. Google-Extended et Applebot-Extended ne changent rien à Google
+# ni à Apple : ils refusent seulement l'usage pour l'entraînement.
+User-agent: GPTBot
+User-agent: Google-Extended
+User-agent: ClaudeBot
+User-agent: CCBot
+User-agent: Applebot-Extended
+User-agent: Meta-ExternalAgent
+User-agent: Bytespider
+Disallow: /
+
 Sitemap: https://fontainebleaulive.fr/sitemap.xml
