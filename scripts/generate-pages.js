@@ -2079,8 +2079,10 @@ const carouselCat = (e) => CAROUSEL_CAT[e.category] || { label: 'Sortie', labelE
 const NO_PRICE = /^(inconnu|non (communiqu|pr[ée]cis|renseign|sp[ée]cifi)|n.?s?c.?$|nc$|voir |sur r[ée]servation$|-$)/i;
 function carouselPrice(e) {
   if (isFree(e)) return 'Gratuit';
-  const p = String(e.price || '').trim();
-  return p && p.length <= 28 && !NO_PRICE.test(p) ? p : '';
+  // Trailing dot dropped (« Participation libre. » read « libre.. » in the alt text); an acronym
+  // after « Tarifs » (« Tarifs TMF ») names a price list, it is not a price (carousel of 05/12).
+  const p = String(e.price || '').trim().replace(/.+$/, '');
+  return p && p.length <= 28 && !NO_PRICE.test(p) && !/^[Tt]arifs? [A-Z]{2,6}$/.test(p) ? p : '';
 }
 
 /** « Samedi · 20h » on a weekend; « sam. 19 déc. · 20h » or « 18–20 déc. » elsewhere (a card is narrow). */
