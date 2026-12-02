@@ -648,17 +648,24 @@ function redirectPage(e) {
  * overrides.json may carry a `page` (path of the old folder, title, the dates it was announced
  * for, the status in FR/EN): until those dates are over, the old address says what we know and
  * shows what does happen on those days. Never a date we do not hold; not in the sitemap.
+ * 02/12: an optional `until` keeps the page up after those dates (the page was still the most
+ * visited of the week when it went 404); past `to`, the strip shows the coming weekend instead.
  */
 function withdrawnList(overrides) {
   return Object.entries(overrides || {}).map(([id, o]) => ({ id, ...(o && o.page) }))
-    .filter((w) => /^[a-z0-9-]+$/.test(w.path || '') && w.title && isIsoDate(w.from) && isIsoDate(w.to) && w.text);
+    .filter((w) => /^[a-z0-9-]+$/.test(w.path || '') && w.title && isIsoDate(w.from) && isIsoDate(w.to) && w.text && (w.until === undefined || isIsoDate(w.until)));
 }
 
 function withdrawnPage(w, events, today) {
-  const sat = weekendOf(w.from).sat, sun = weekendOf(w.from).sun;
+  // Once the announced dates are past (`until`), the strip shows the coming weekend.
+  const after = w.to < today;
+  const { sat, sun } = weekendOf(after ? today : w.from);
+  const [from, to] = after ? [sat, sun] : [w.from, w.to];
   const end = (e) => (isIsoDate(e.endDate) ? e.endDate : e.startDate);
-  const open = events.filter((e) => e.startDate <= w.to && end(e) >= w.from && end(e) >= today);
-  const strip = carouselHtml(carouselPicks(open, events), { id: 'a-la-place', h: 'Ces jours-là, autour de Fontainebleau', hEn: 'On those days, around Fontainebleau', track: `retire/${w.path}`, weekend: { sat, sun } });
+  const open = events.filter((e) => e.startDate <= to && end(e) >= from && end(e) >= today);
+  const strip = carouselHtml(carouselPicks(open, events), after
+    ? { id: 'a-la-place', h: 'Ce week-end, autour de Fontainebleau', hEn: 'This weekend, around Fontainebleau', track: `retire/${w.path}`, weekend: { sat, sun } }
+    : { id: 'a-la-place', h: 'Ces jours-là, autour de Fontainebleau', hEn: 'On those days, around Fontainebleau', track: `retire/${w.path}`, weekend: { sat, sun } });
   const body = `<h1>${esc(w.title)}</h1>
 ${bi('p', w.text, w.textEn, ' class="withdrawn" style="background:#fbf3e2;border-radius:8px;padding:12px 16px;font-size:1.05rem"')}
 ${strip}
@@ -3546,9 +3553,10 @@ function build(payload, { today, existingEventDirs = [], existingFeeds = [], reg
   const feeds = buildFeeds(events, existingFeeds);
   for (const [rel, content] of feeds.files) files.set(rel, content);
 
-  // A withdrawn event with a `page` in overrides.json: its old address explains, until its dates are past.
+  // A withdrawn event with a `page` in overrides.json: its old address explains, until its dates
+  // (or its `until`) are past.
   for (const w of withdrawn) {
-    if (w.to < today || liveDirs.has(w.path)) continue;
+    if ((w.until || w.to) < today || liveDirs.has(w.path)) continue;
     liveDirs.add(w.path);
     files.set(`${EVENTS_DIR}/${w.path}/index.html`, withdrawnPage(w, events, today));
   }
