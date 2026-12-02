@@ -11,26 +11,6 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:EVT_423a5d632f@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Apéro des randonneurs — Fontainebleau
-LOCATION:Centre-ville de Fontainebleau\, Fontainebleau
-DESCRIPTION:Apéro entre randonneurs à Fontainebleau pour préparer une vr
- aie sortie : itinéraires\, niveau\, covoiturage. Petit groupe (8 max). In
- scription gratuite sur RandoDate.\n\nOrganisateur : https://openagenda.com
- /randodate/events/apero-des-randonneurs-fontainebleau\n\nFiche : https://f
- ontainebleaulive.fr/evenements/apero-des-randonneurs-fontainebleau-423a5d6
- 32f/\n\nInformations collectées automatiquement : vérifiez-les auprès d
- e l’organisateur.
-URL:https://fontainebleaulive.fr/evenements/apero-des-randonneurs-fontaineb
- leau-423a5d632f/
-CATEGORIES:Nature & Environnement
-GEO:48.40908;2.70177
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:EVT_860e4863f8@fontainebleaulive.fr
 DTSTAMP:20261121T000000Z
 DTSTART;VALUE=DATE:20261202
@@ -53,7 +33,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_e0d335eb83@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:40 ans du Tremplin Bellifontain
@@ -73,7 +53,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_631edf116e@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Apéro des randonneurs — Fontainebleau
@@ -93,7 +73,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_390214907d@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:RDV MÉDIATION NUMÉRIQUE À LA MÉDIATHÈQUE DE LA CHARITÉ ROYALE
@@ -113,7 +93,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_38c8f481ed@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Séance-débat autour du film "Voyage dans le grand Ouest américai
@@ -152,7 +132,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_c23d4ead47@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Art Urbain & workshops tous les 1er et 3eme samedis du mois
@@ -191,7 +171,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_a4164f93fe@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:CAFÉ DES TRANSITIONS [FONTAINEBLEAU (EN) TRANSITION]
@@ -211,7 +191,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_c5989034ff@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Cérémonie d'hommage aux morts de la guerre d'Algérie et des comb
@@ -231,7 +211,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_2b482cf3f1@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Jeu "Le Père Noël a besoin de vous" de l'UCAIF
@@ -251,7 +231,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_069d0decbb@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Peer Gynt\, l'homme qui voulait être lui-même
@@ -288,7 +268,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_2a39a33cbc@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Rando célibataires — Des rochers de Cuvier Chatillon à Bois-le-
@@ -316,8 +296,8 @@ DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Sortie découverte des oiseaux hivernants de l'ENS du Carreau Franc
 LOCATION:Marolles-sur-Seine\, Fontainebleau
-DESCRIPTION:Horaires : 09h00 – 12h00\n\nTarif : Gratuit\n\nSortie découv
- erte des oiseaux hivernants de l'Espace Naturel Sensible du Carreau Franc 
+DESCRIPTION:Horaires : 09h00 à 12h00\n\nTarif : gratuit\n\nSortie découve
+ rte des oiseaux hivernants de l'Espace Naturel Sensible du Carreau Franc 
  à Marolles-sur-Seine !\n\nOrganisateur : https://www.jagispourlanature.or
  g/activite/sortie-decouverte-des-oiseaux-hivernants-de-lens-du-carreau-fra
  nc\n\nFiche : https://fontainebleaulive.fr/evenements/sortie-decouverte-de
@@ -350,7 +330,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_3b0c33a401@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Stage photographique : « Magie de la forêt de Fontainebleau »
@@ -369,7 +349,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_2c2f7c72ae@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Stationnement offert
@@ -389,7 +369,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_adf2c9f124@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:TABLE RONDE : "LA LITTERATURE JEUNESSE MIROIR DE NOS SOCIÉTÉS" À
@@ -411,7 +391,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_73c61df98f@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:CONCERT "DES FRAISES EN HIVER"
@@ -430,7 +410,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_22ce2d541a@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Concert "Misa a Buenos Aires"
@@ -448,7 +428,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_af1a49c6c7@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Opéra « La Flûte enchantée » par la compagnie Opéra 2001
@@ -468,7 +448,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_b23f1218c8@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Peer Gynt\, l'homme qui voulait être lui-même
@@ -487,7 +467,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_734a43c14d@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Sortie d'initiation à la bryologie en forêt de Fontainebleau
@@ -505,7 +485,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_a3e4e0b520@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:STAND DES ÉLUS SUR LE MARCHÉ SAINT-LOUIS
@@ -524,7 +504,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_0b91bc3857@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Apéro des randonneurs — Fontainebleau
@@ -544,7 +524,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_773dc2d1ea@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Les rendez-vous de la Solle – Courses d'obstacle
@@ -563,7 +543,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_9a880dc808@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:CONCERT CARITATIF AU THÉÂTRE MUNICIPAL DE FONTAINEBLEAU
@@ -584,7 +564,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_a398d81752@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Conférence "Une histoire de la langue française au Cambodge" par 
@@ -605,7 +585,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_3b9010e265@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Don du sang
@@ -624,7 +604,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_41790a90cc@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:LES P’TITES COMPTINES À LA MÉDIATHÈQUE DE LA CHARITÉ ROYALE
@@ -643,7 +623,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_803880146c@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:LES P’TITES OREILLES À LA MÉDIATHÈQUE DE LA CHARITÉ ROYALE
@@ -681,7 +661,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_a4dc576686@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:LES BEL’BULLES À LA MÉDIATHÈQUE DE LA CHARITÉ ROYALE
@@ -700,8 +680,47 @@ CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_16eac49bd8@fontainebleaulive.fr
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Séances débats à l'Ermitage
+LOCATION:L'Ermitage\, Fontainebleau\, Fontainebleau
+DESCRIPTION:Projections suivies de débats organisées au cinéma L'Ermitag
+ e à Fontainebleau.\n\nOrganisateur : https://www.fontainebleau-tourisme.c
+ om/fr/fiche/7557871/seances-debats-a-lermitage/\n\nFiche : https://fontain
+ ebleaulive.fr/evenements/seances-debats-a-l-ermitage-fontainebleau-16eac49
+ bd8/\n\nInformations collectées automatiquement : vérifiez-les auprès d
+ e l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/seances-debats-a-l-ermitage-fon
+ tainebleau-16eac49bd8/
+CATEGORIES:Scène & Spectacles
+GEO:48.40425;2.69949
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_7cd51c51f8@fontainebleaulive.fr
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Apéro des randonneurs — Fontainebleau
+LOCATION:Centre-ville de Fontainebleau\, Fontainebleau
+DESCRIPTION:Apéro entre randonneurs à Fontainebleau pour préparer une vr
+ aie sortie : itinéraires\, niveau\, covoiturage. Petit groupe (8 max). In
+ scription gratuite sur RandoDate.\n\nOrganisateur : https://openagenda.com
+ /randodate/events/apero-des-randonneurs-fontainebleau-8793019\n\nFiche : h
+ ttps://fontainebleaulive.fr/evenements/apero-des-randonneurs-fontainebleau
+ -7cd51c51f8/\n\nInformations collectées automatiquement : vérifiez-les a
+ uprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/apero-des-randonneurs-fontaineb
+ leau-7cd51c51f8/
+CATEGORIES:Nature & Environnement
+GEO:48.40908;2.70177
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_8ec71b5ed3@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:CERCLE DES PARENTS À LA MAISON DE L'ENFANCE
@@ -762,7 +781,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_ed22b15733@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261214
 SUMMARY:Exposition du club photo Le 8e Art à l'Hôtel de Ville
@@ -782,7 +801,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_cdf020a3aa@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261214
 SUMMARY:Marché de Noël à Fontainebleau
@@ -802,7 +821,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_ac2d1fc43b@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:"LE BIBLIOTHÉCAIRE" AU THÉÂTRE MUNICIPAL DE FONTAINEBLEAU
@@ -824,7 +843,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_048925da05@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Concert de la chorale du Pôle
@@ -842,7 +861,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_97e9ceecfd@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Concert instrumental des jeunes
@@ -861,7 +880,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_3b6186d716@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Deux sur la balançoire
@@ -880,7 +899,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_e506310a97@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:FLC fait son show de Noël
@@ -899,7 +918,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_7e90213c06@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261217
 SUMMARY:Noël : FLC en fête !
@@ -953,7 +972,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_cec8357113@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:VISITE DE QUARTIER LILAS/SAINT-HONORÉ
@@ -994,7 +1013,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_04e8167473@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Chants de Noël
@@ -1013,7 +1032,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_47e12a5c37@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Chorale de Noël par FLC
@@ -1032,7 +1051,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_e894b7314b@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Deux sur la balançoire
@@ -1070,7 +1089,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_8b851449c4@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:CONSEIL MUNICIPAL
@@ -1089,7 +1108,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_3960d807fa@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:FLC fait sa jam de Noël
@@ -1107,19 +1126,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_a139f212f7@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Conférence de l'INSEAD : "Dans l'incertitude et les risques d'aujo
  urd'hui : faut-il du courage dans la tempête ?" par Isabelle Autissier
 LOCATION:Fontainebleau\, Fontainebleau
-DESCRIPTION:Horaires : 20h30\n\nTarif : Gratuit\n\nCycle de conférences ac
- adémiques organisé sur le campus de l'INSEAD.\n\nOrganisateur : https://
- www.fontainebleau.fr/index.php?id=133&no_cache=1&L=0&tx_news_pi1%5Bnews%5D
- =5718&cHash=db30e67f51781bd86e481230e362b63b\n\nFiche : https://fontainebl
- eaulive.fr/evenements/conference-de-l-insead-dans-l-incertitude-et-les-ris
- ques-d-a-fontainebleau-a139f212f7/\n\nInformations collectées automatique
- ment : vérifiez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : 20h30\n\nTarif : Entrée libre. Les conférences son
+ t en accès libre et gratuites. Les portes (ent…\n\nCycle de conférence
+ s académiques organisé sur le campus de l'INSEAD.\n\nOrganisateur : http
+ s://www.fontainebleau-tourisme.com/fr/fiche/6218809/les-conferences-de-lin
+ sead/\n\nFiche : https://fontainebleaulive.fr/evenements/conference-de-l-i
+ nsead-dans-l-incertitude-et-les-risques-d-a-fontainebleau-a139f212f7/\n\nI
+ nformations collectées automatiquement : vérifiez-les auprès de l’org
+ anisateur.
 URL:https://fontainebleaulive.fr/evenements/conference-de-l-insead-dans-l-i
  ncertitude-et-les-risques-d-a-fontainebleau-a139f212f7/
 CATEGORIES:Culture & Ateliers
@@ -1128,7 +1148,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_412761fefa@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:RDV MÉDIATION NUMÉRIQUE À LA MÉDIATHÈQUE DE LA CHARITÉ ROYALE
@@ -1148,7 +1168,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_9be8c9c639@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261221
 SUMMARY:Salon de Noël des Jeux de Dames au Théâtre Municipal de Fontaine
@@ -1170,7 +1190,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_78cfc8340d@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Art Urbain & workshops tous les 1er et 3eme samedis du mois
@@ -1209,7 +1229,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_73c768adc2@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261225
 SUMMARY:Le petit train du château de Fontainebleau
@@ -1265,7 +1285,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_c6ecc3650f@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261225
 SUMMARY:Spectacle Jeune Public : Dans les Coulisses du Père Noël
@@ -1286,7 +1306,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_5926ba7941@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261225
 SUMMARY:Spectacle Jeune Public : Le Noël de Zoé et Zozotto
@@ -1307,7 +1327,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_1829df4a32@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:SPECTACLE JEUNESSE "NASREDDINE" À LA MÉDIATHÈQUE DE LA CHARITÉ 
@@ -1365,7 +1385,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_53ec64110f@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Spectacle de la Nativité
@@ -1401,7 +1421,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_ac7e3eec07@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Marché Saint-Louis
@@ -1420,7 +1440,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_d2738127ef@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Messes de Noël
@@ -1439,7 +1459,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_b9f0b449aa@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Veillée de Noël
@@ -1458,7 +1478,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_98f71a3219@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Culte de Noël
@@ -1477,7 +1497,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_a3a3916590@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Messe de Noël
@@ -1495,7 +1515,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_afe605852e@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:RDV ACTUA’LITTÉ À LA MÉDIATHÈQUE DE LA CHARITÉ ROYALE
@@ -1552,7 +1572,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_7444455eaa@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:J'ai mangé ma fourchette
@@ -1574,7 +1594,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_1077e57a94@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Marché Saint-Louis
@@ -1593,7 +1613,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_25ae1e91a6@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Spectacle de la Saint-Sylvestre : "Fantasmagloria" au Théâtre mun
@@ -1615,7 +1635,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_f1a9b77e3d@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Art Urbain & workshops tous les 1er et 3eme samedis du mois
@@ -1635,7 +1655,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_129f36cd9f@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:CÉRÉMONIE DES VOEUX DU MAIRE AUX BELLIFONTAINS
@@ -1693,7 +1713,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_c46e43d182@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:"PABLO MIRA CHERCHE ENCORE LE TITRE DE SON SPECTACLE" AU THÉÂTRE 
@@ -1701,11 +1721,11 @@ SUMMARY:"PABLO MIRA CHERCHE ENCORE LE TITRE DE SON SPECTACLE" AU THÉÂTRE
 LOCATION:Théâtre Municipal de Fontainebleau\, Fontainebleau
 DESCRIPTION:Horaires : 20h30\n\nTarif : À partir de 15 €\n\nSpectacle d'
  humour présenté par Pablo Mira.\n\nOrganisateur : https://www.fontainebl
- eau.fr/culture/theatre-municipal-de-fontainebleau/saison-theatrale-2026-20
- 27.html\n\nFiche : https://fontainebleaulive.fr/evenements/pablo-mira-cher
- che-encore-le-titre-de-son-spectacle-au-theat-fontainebleau-c46e43d182/\n\
- nInformations collectées automatiquement : vérifiez-les auprès de l’o
- rganisateur.
+ eau.fr/index.php?id=133&no_cache=1&L=0&tx_news_pi1%5Bnews%5D=5711&cHash=cc
+ 03f8542e0048b818cf993a87036228\n\nFiche : https://fontainebleaulive.fr/eve
+ nements/pablo-mira-cherche-encore-le-titre-de-son-spectacle-au-theat-fonta
+ inebleau-c46e43d182/\n\nInformations collectées automatiquement : vérifi
+ ez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/pablo-mira-cherche-encore-le-ti
  tre-de-son-spectacle-au-theat-fontainebleau-c46e43d182/
 CATEGORIES:Scène & Spectacles
@@ -1714,7 +1734,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_f970d6e89c@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:VISITE DE QUARTIER PROVENCEAUX
@@ -1733,7 +1753,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_dcce56b10d@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Rando-resto — Melun
@@ -1753,7 +1773,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_da809f81eb@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:"LE DERNIER CÈDRE DU LIBAN" AU THÉÂTRE MUNICIPAL DE FONTAINEBLEA
@@ -1761,11 +1781,11 @@ SUMMARY:"LE DERNIER CÈDRE DU LIBAN" AU THÉÂTRE MUNICIPAL DE FONTAINEBLEA
 LOCATION:Théâtre Municipal de Fontainebleau\, Fontainebleau
 DESCRIPTION:Horaires : 20h30\n\nTarif : Tarif spectacle classique TMF\n\nPi
  èce de théâtre programmée au Théâtre Municipal de Fontainebleau.\n\n
- Organisateur : https://www.fontainebleau.fr/culture/theatre-municipal-de-f
- ontainebleau/saison-theatrale-2026-2027.html\n\nFiche : https://fontainebl
- eaulive.fr/evenements/le-dernier-cedre-du-liban-au-theatre-municipal-de-fo
- ntainebl-fontainebleau-da809f81eb/\n\nInformations collectées automatique
- ment : vérifiez-les auprès de l’organisateur.
+ Organisateur : https://www.fontainebleau.fr/index.php?id=133&no_cache=1&L=
+ 0&tx_news_pi1%5Bnews%5D=5712&cHash=c021132011cf7656ea93661beb29d003\n\nFic
+ he : https://fontainebleaulive.fr/evenements/le-dernier-cedre-du-liban-au-
+ theatre-municipal-de-fontainebl-fontainebleau-da809f81eb/\n\nInformations 
+ collectées automatiquement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/le-dernier-cedre-du-liban-au-th
  eatre-municipal-de-fontainebl-fontainebleau-da809f81eb/
 CATEGORIES:Scène & Spectacles
@@ -1774,7 +1794,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_6d309d70b5@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Visite guidée de l'Ecole Militaire d'Equitation
@@ -1830,7 +1850,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_fb2c39233f@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Conférence de l'INSEAD : "La finance et son impact sur le climat :
@@ -1840,11 +1860,11 @@ LOCATION:Fontainebleau\, Fontainebleau
 DESCRIPTION:Horaires : 20h30\n\nTarif : Entrée libre. Les conférences son
  t en accès libre et gratuites. Les portes (ent…\n\nCycle de conférence
  s académiques organisé sur le campus de l'INSEAD.\n\nOrganisateur : http
- s://www.fontainebleau.fr/index.php?id=133&no_cache=1&L=0&tx_news_pi1%5Bnew
- s%5D=5719&cHash=5e4d98dba3b23f0b2572903917624b0d\n\nFiche : https://fontai
- nebleaulive.fr/evenements/conference-de-l-insead-la-finance-et-son-impact-
- sur-le-clima-fontainebleau-fb2c39233f/\n\nInformations collectées automat
- iquement : vérifiez-les auprès de l’organisateur.
+ s://www.fontainebleau-tourisme.com/fr/fiche/6218809/les-conferences-de-lin
+ sead/\n\nFiche : https://fontainebleaulive.fr/evenements/conference-de-l-i
+ nsead-la-finance-et-son-impact-sur-le-clima-fontainebleau-fb2c39233f/\n\nI
+ nformations collectées automatiquement : vérifiez-les auprès de l’org
+ anisateur.
 URL:https://fontainebleaulive.fr/evenements/conference-de-l-insead-la-finan
  ce-et-son-impact-sur-le-clima-fontainebleau-fb2c39233f/
 CATEGORIES:Culture & Ateliers
@@ -1872,7 +1892,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_8cccbf91a6@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270125
 SUMMARY:Nuit de la lecture
@@ -1880,10 +1900,11 @@ LOCATION:Médiathèque de la Charité Royale et le Théâtre municipal\, Fo
  ntainebleau\, Fontainebleau
 DESCRIPTION:Horaires : 2027-01-23 : à partir de 17h30 jusqu'à 2027-01-24 
  : 8h30\n\nTarif : Gratuit\n\nProgrammation nocturne autour du livre et de 
- l'enfance.\n\nOrganisateur : https://www.nuitsdelalecture.fr/\n\nFiche : h
- ttps://fontainebleaulive.fr/evenements/nuit-de-la-lecture-fontainebleau-8c
- ccbf91a6/\n\nInformations collectées automatiquement : vérifiez-les aupr
- ès de l’organisateur.
+ l'enfance.\n\nOrganisateur : https://www.fontainebleau.fr/index.php?id=133
+ &no_cache=1&L=0&tx_news_pi1%5Bnews%5D=6031&cHash=43cb184e919d5add036c3512b
+ 37b7b45\n\nFiche : https://fontainebleaulive.fr/evenements/nuit-de-la-lect
+ ure-fontainebleau-8cccbf91a6/\n\nInformations collectées automatiquement 
+ : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/nuit-de-la-lecture-fontaineblea
  u-8cccbf91a6/
 CATEGORIES:Culture & Ateliers
@@ -1898,14 +1919,15 @@ DTEND;VALUE=DATE:20270124
 SUMMARY:Visite guidée « Sur la trace des animaux en forêt de Fontaineble
  au »
 LOCATION:Forêt de Fontainebleau\, Fontainebleau\, Fontainebleau
-DESCRIPTION:Horaires : À partir de 14h00\n\nTarif : Adulte : 16 € | Enfa
- nt (8 à 12 ans) : 9 €\n\nApprenez à repérer et interpréter les empre
- intes et indices laissés par la faune sauvage en forêt de Fontainebleau.
- \n\nOrganisateur : https://www.fontainebleau-tourisme.com/fr/fiche/5643672
- /visite-sur-la-trace-des-animaux-en-foret-de-fontainebleau/\n\nFiche : htt
- ps://fontainebleaulive.fr/evenements/visite-guidee-sur-la-trace-des-animau
- x-en-foret-de-fontaineb-fontainebleau-1e3bc5d7d9/\n\nInformations collect
- ées automatiquement : vérifiez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : À partir de 14h00\n\nTarif : Adulte : 16 €\, Enfa
+ nt (8-12 ans) : 9 €. Visite soumise à un nombre minimum de p…\n\nAppr
+ enez à repérer et interpréter les empreintes et indices laissés par la
+  faune sauvage en forêt de Fontainebleau.\n\nOrganisateur : https://www.f
+ ontainebleau-tourisme.com/fr/fiche/5643672/visite-sur-la-trace-des-animaux
+ -en-foret-de-fontainebleau/\n\nFiche : https://fontainebleaulive.fr/evenem
+ ents/visite-guidee-sur-la-trace-des-animaux-en-foret-de-fontaineb-fontaine
+ bleau-1e3bc5d7d9/\n\nInformations collectées automatiquement : vérifiez-
+ les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/visite-guidee-sur-la-trace-des-
  animaux-en-foret-de-fontaineb-fontainebleau-1e3bc5d7d9/
 CATEGORIES:Nature & Environnement
@@ -1913,7 +1935,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_49b5889be9@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:APÉRO-CONTES SUR LE THÈME "CHEVEUX ET POILS" À L'HÔTEL VICTORIA
@@ -1950,7 +1972,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_61dc186754@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:CONCERT DES FAMILLES DU CONSERVATOIRE AU THÉÂTRE MUNICIPAL DE FON
@@ -1971,7 +1993,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_f3630551c6@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Stage photographique magie de la forêt
@@ -2010,7 +2032,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_df0ba9c872@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Visite guidée de l'Ecole Militaire d'Equitation
@@ -2029,7 +2051,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_69fdb9ce0a@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:"SOUS LA NEIGE" AU THÉÂTRE MUNICIPAL DE FONTAINEBLEAU
@@ -2068,7 +2090,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_6af382183f@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:L'Illusion comique au Théâtre municipal de Fontainebleau
@@ -2089,7 +2111,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_c64f8a19b2@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:"Les dix commandements - l'envie d'aimer"
@@ -2107,7 +2129,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_d557f2d3d8@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Comédie musicale "Les 10 Commandements" au Théâtre municipal de 
@@ -2130,7 +2152,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_dd672ac538@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Visite guidée de l'Ecole Militaire d'Equitation
@@ -2149,19 +2171,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_fff83c3576@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:"NEW" AU THÉÂTRE MUNICIPAL DE FONTAINEBLEAU
 LOCATION:Théâtre municipal de Fontainebleau\, 9 rue Denecourt\, Fontaineb
  leau
-DESCRIPTION:Horaires : 17h30\n\nTarif : Selon la catégorie de placement TM
- F\n\nPublic : Dès 8 ans\n\nUne troupe d'artistes improvise une comédie m
- usicale unique en direct\, intégrant les idées du public.\n\nOrganisateu
- r : https://www.fontainebleau-tourisme.com/fr/fiche/7968195/new/\n\nFiche 
- : https://fontainebleaulive.fr/evenements/new-au-theatre-municipal-de-font
- ainebleau-fff83c3576/\n\nInformations collectées automatiquement : vérif
- iez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : 17h30\n\nTarif : A partir de 8 ans.\n\nPublic : Dès
+  8 ans\n\nUne troupe d'artistes improvise une comédie musicale unique en 
+ direct\, intégrant les idées du public.\n\nOrganisateur : https://www.fo
+ ntainebleau-tourisme.com/fr/fiche/7968195/new/\n\nFiche : https://fontaine
+ bleaulive.fr/evenements/new-au-theatre-municipal-de-fontainebleau-fff83c35
+ 76/\n\nInformations collectées automatiquement : vérifiez-les auprès de
+  l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/new-au-theatre-municipal-de-fon
  tainebleau-fff83c3576/
 CATEGORIES:Scène & Spectacles
@@ -2170,7 +2192,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_2eb6336494@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Initiation à l'escalade de bloc en forêt
@@ -2189,7 +2211,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_143a5d8345@fontainebleaulive.fr
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Nouveau ! Initiation au jeu de paume
@@ -2209,7 +2231,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_98cedea51e@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270222
 SUMMARY:Théâtre : Représentations de Fonact
@@ -2229,7 +2251,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_451c35e4c8@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Apéro-contes sur le thème "Petit et grand" à l'Hôtel Victoria
@@ -2249,7 +2271,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_33b8ece2c0@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:Ciné-Débat autour du film "La Ragazza di Bube" par FLC et Ciné-B
@@ -2270,8 +2292,31 @@ GEO:48.40425;2.69949
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_e5052a9be3@fontainebleaulive.fr
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270301
+SUMMARY:Le Festival des Arts de l'Opéra à Fontainebleau - Cadences Libres
+LOCATION:Théâtre municipal de Fontainebleau\, 9 rue Denecourt\, Fontaineb
+ leau
+DESCRIPTION:Horaires : 9h\, 9h30\, 10h\, 11h\, 13h\, 14h\, 15h\, 17h\, 19h\
+ , 20h\n\nTarif : La gamme de tarifs est accessible : entrée libre pour l
+ ’exposition\, entrée à 5…\n\nFestival dédié aux arts de l'opéra s
+ e déroulant à Fontainebleau.\n\nOrganisateur : https://www.fontainebleau
+ .fr/index.php?id=133&no_cache=1&L=0&tx_news_pi1%5Bnews%5D=5721&cHash=e8e04
+ 970cb97ff7aaf9e4e15b64dcbbb\n\nFiche : https://fontainebleaulive.fr/evenem
+ ents/le-festival-des-arts-de-l-opera-a-fontainebleau-cadences-lib-e5052a9b
+ e3/\n\nInformations collectées automatiquement : vérifiez-les auprès de
+  l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/le-festival-des-arts-de-l-opera
+ -a-fontainebleau-cadences-lib-e5052a9be3/
+CATEGORIES:Scène & Spectacles
+GEO:48.40335;2.69762
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_37607bbdca@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Stage photographique « Magie de la forêt »
@@ -2291,7 +2336,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_371e1a0206@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Visite guidée de l'Ecole Militaire d'Equitation
@@ -2310,7 +2355,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_c46037153a@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Visite sur la trace des animaux en forêt de Fontainebleau
@@ -2331,7 +2376,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_70523848a9@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Visites guidées thématiques en forêt (Chemin des fontaines\, Tou
@@ -2340,10 +2385,11 @@ LOCATION:Secteur Tour Denecourt / Chemin des fontaines\, Fontainebleau
 DESCRIPTION:Horaires : 14h00\n\nTarif : 16 € (adulte)\, 9 € (6–12 ans
  )\, gratuit (-6 ans)\n\nBalade thématique guidée axée sur la flore loca
  le\, les points de vue géologiques et la biodiversité.\n\nOrganisateur :
-  https://www.fontainebleau-tourisme.com/\n\nFiche : https://fontainebleaul
- ive.fr/evenements/visites-guidees-thematiques-en-foret-chemin-des-fontaine
- s-to-fontainebleau-70523848a9/\n\nInformations collectées automatiquement
-  : vérifiez-les auprès de l’organisateur.
+  https://www.fontainebleau-tourisme.com/fr/fiche/4971254/visites-guidees-t
+ hematiques-en-foret/\n\nFiche : https://fontainebleaulive.fr/evenements/vi
+ sites-guidees-thematiques-en-foret-chemin-des-fontaines-to-fontainebleau-7
+ 0523848a9/\n\nInformations collectées automatiquement : vérifiez-les aup
+ rès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/visites-guidees-thematiques-en-
  foret-chemin-des-fontaines-to-fontainebleau-70523848a9/
 CATEGORIES:Nature & Environnement

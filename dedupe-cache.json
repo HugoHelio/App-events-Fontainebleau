@@ -735,10 +735,20 @@
       "reason": "Événements complètement différents dans deux communes distinctes.",
       "at": "2026-11-28"
     },
+    "EVT_0817cd9c12|EVT_5d28c93abe": {
+      "same": false,
+      "reason": "Deux événements distincts dans deux communes différentes.",
+      "at": "2026-12-02"
+    },
     "EVT_0817cd9c12|EVT_765d7fa7b9": {
       "same": false,
       "reason": "Marchés de Noël dans deux communes différentes (Thomery vs La Genevraye).",
       "at": "2026-11-28"
+    },
+    "EVT_0817cd9c12|EVT_83378f7c04": {
+      "same": false,
+      "reason": "Deux événements distincts dans deux communes différentes.",
+      "at": "2026-12-02"
     },
     "EVT_0817cd9c12|EVT_caf114b4dd": {
       "same": false,
@@ -829,6 +839,16 @@
       "same": false,
       "reason": "Les lieux de sortie sont différents : l'une est en forêt de Fontainebleau, l'autre à l'ENS du Carreau Franc à Marolles-sur-Seine.",
       "at": "2026-10-24"
+    },
+    "EVT_09961edceb|EVT_1e3120d159": {
+      "same": true,
+      "reason": "Même marché de Noël nocturne à Bois-le-Roi le 5 décembre 2026 (même identifiant de fiche dans le lien).",
+      "at": "2026-12-02"
+    },
+    "EVT_09961edceb|EVT_402fd94b3d": {
+      "same": false,
+      "reason": "Deux marchés de Noël dans deux communes différentes (Samois-sur-Seine et Bois-le-Roi).",
+      "at": "2026-12-02"
     },
     "EVT_09f908dd5c|EVT_27a0b94cf9": {
       "same": false,
@@ -971,10 +991,20 @@
       "reason": "Deux événements différents dans deux communes distinctes.",
       "at": "2026-11-24"
     },
+    "EVT_0de798e8e7|EVT_5d28c93abe": {
+      "same": false,
+      "reason": "Deux événements distincts dans deux communes différentes.",
+      "at": "2026-12-02"
+    },
     "EVT_0de798e8e7|EVT_765d7fa7b9": {
       "same": false,
       "reason": "Deux marchés de Noël se déroulant dans des communes et lieux distincts.",
       "at": "2026-11-24"
+    },
+    "EVT_0de798e8e7|EVT_83378f7c04": {
+      "same": false,
+      "reason": "Deux événements différents (Marché de Noël à Montigny vs Chorale à Écuelles).",
+      "at": "2026-12-02"
     },
     "EVT_0de798e8e7|EVT_caf114b4dd": {
       "same": false,
@@ -1166,6 +1196,11 @@
       "same": false,
       "reason": "La fiche A est le programme général d'Octobre Rose tandis que la fiche B est un événement spécifique (soirée dansante de clôture).",
       "at": "2026-11-09"
+    },
+    "EVT_1305233987|EVT_cb003ffdbb": {
+      "same": false,
+      "reason": "Deux rando-restos distinctes avec des lieux de départ et parcours différents.",
+      "at": "2026-12-02"
     },
     "EVT_13b2cb72ac|EVT_28f83599a6": {
       "same": false,
@@ -1408,6 +1443,16 @@
       "same": true,
       "reason": "Il s'agit des mêmes promenades musicales organisées au Château de Fontainebleau aux mêmes dates.",
       "at": "2026-10-04"
+    },
+    "EVT_19d99fb150|EVT_30be07276a": {
+      "same": false,
+      "reason": "Deux événements totalement distincts (marché de Noël vs opération caritative).",
+      "at": "2026-12-02"
+    },
+    "EVT_19d99fb150|EVT_b30114cd44": {
+      "same": false,
+      "reason": "Événements et lieux différents (Marché de Noël à Milly-la-Forêt vs collectes de boîtes solidaires).",
+      "at": "2026-12-02"
     },
     "EVT_19f257050d|EVT_1bd3a571a5": {
       "same": false,
@@ -1657,6 +1702,11 @@
       "reason": "Même pièce de théâtre programmée le 14 novembre 2026 au Théâtre municipal de Fontainebleau.",
       "at": "2026-10-12"
     },
+    "EVT_2092208c64|EVT_796282c967": {
+      "same": false,
+      "reason": "Deux ateliers créatifs dans des communes et structures distinctes.",
+      "at": "2026-12-02"
+    },
     "EVT_20c093fdbc|EVT_377b8dffb1": {
       "same": true,
       "reason": "Même événement (même identifiant de fiche), dont une date est une journée incluse dans le marché de Noël.",
@@ -1872,6 +1922,11 @@
       "reason": "Même excursion botanique/bryologique organisée par l'ANVL au Mont Andart le 29 novembre 2026.",
       "at": "2026-10-03"
     },
+    "EVT_2b657dcc25|EVT_3c463783d8": {
+      "same": true,
+      "reason": "Même événement, mêmes date, lieu, horaires et lien.",
+      "at": "2026-12-02"
+    },
     "EVT_2b6b77902d|EVT_92e648a286": {
       "same": true,
       "reason": "Il s'agit de la même exposition d'art de Wawapod à la Galerie Artfontainebleau.",
@@ -1931,6 +1986,11 @@
       "same": true,
       "reason": "Même activité de découverte de l'église et carnet de dessin le 17 octobre 2026 à Larchant.",
       "at": "2026-09-24"
+    },
+    "EVT_2e29fba647|EVT_3e712b5c85": {
+      "same": true,
+      "reason": "Même concert de Thomas Hengelbrock au Château de Fontainebleau.",
+      "at": "2026-12-02"
     },
     "EVT_2e29fba647|EVT_90b49b66da": {
       "same": true,
@@ -2390,10 +2450,20 @@
       "reason": "Même brocante mensuelle du 15 novembre à Fontainebleau.",
       "at": "2026-10-15"
     },
+    "EVT_3d7dd3ebee|EVT_5d28c93abe": {
+      "same": false,
+      "reason": "Deux événements différents dans deux communes distinctes.",
+      "at": "2026-12-02"
+    },
     "EVT_3d7dd3ebee|EVT_765d7fa7b9": {
       "same": false,
       "reason": "Deux événements différents dans deux communes différentes.",
       "at": "2026-11-18"
+    },
+    "EVT_3d7dd3ebee|EVT_83378f7c04": {
+      "same": false,
+      "reason": "Deux activités distinctes dans des lieux différents la même journée.",
+      "at": "2026-12-02"
     },
     "EVT_3d7dd3ebee|EVT_caf114b4dd": {
       "same": false,
@@ -3382,6 +3452,16 @@
       "reason": "Il s'agit d'un cycle cinématographique au cinéma Ermitage et d'un concert musical.",
       "at": "2026-09-24"
     },
+    "EVT_5d28c93abe|EVT_765d7fa7b9": {
+      "same": false,
+      "reason": "Deux événements distincts dans deux communes différentes.",
+      "at": "2026-12-02"
+    },
+    "EVT_5d28c93abe|EVT_83378f7c04": {
+      "same": false,
+      "reason": "Deux événements différents dans deux communes distinctes.",
+      "at": "2026-12-02"
+    },
     "EVT_5d2991a5d8|EVT_69fdb9ce0a": {
       "same": true,
       "reason": "Même spectacle jeune public au théâtre de Fontainebleau à la même date, une fiche venant de recherche web.",
@@ -3531,6 +3611,11 @@
       "reason": "Événements organisés dans deux villes différentes (Melun et Fontainebleau).",
       "at": "2026-11-24"
     },
+    "EVT_63cfe6ce64|EVT_8561694d05": {
+      "same": true,
+      "reason": "Même événement (atelier de latin le 5 décembre 2026 à la Médiathèque de Milly-la-Forêt).",
+      "at": "2026-12-02"
+    },
     "EVT_63ec6f5317|EVT_821330a8b5": {
       "same": false,
       "reason": "Ce sont deux spectacles différents présentés pour la Saint-Sylvestre au Théâtre municipal.",
@@ -3672,6 +3757,11 @@
       "same": false,
       "reason": "L'une est un programme musical au Château et l'autre un cycle de projections au cinéma l'Ermitage.",
       "at": "2026-10-08"
+    },
+    "EVT_6899c8b796|EVT_f0809746a6": {
+      "same": false,
+      "reason": "Deux séances de yoga à des heures et dans des communes différentes.",
+      "at": "2026-12-02"
     },
     "EVT_690d7f7d6c|EVT_f94586058e": {
       "same": true,
@@ -3923,6 +4013,11 @@
       "reason": "Même randonnée guidée à Larchant le 9 octobre 2026.",
       "at": "2026-10-05"
     },
+    "EVT_765d7fa7b9|EVT_83378f7c04": {
+      "same": false,
+      "reason": "Deux événements distincts dans deux communes différentes.",
+      "at": "2026-12-02"
+    },
     "EVT_765d7fa7b9|EVT_a3994dd502": {
       "same": false,
       "reason": "Marchés de Noël dans deux communes différentes (Thomery vs Saint-Mammès).",
@@ -4047,6 +4142,11 @@
       "same": false,
       "reason": "Deux visites distinctes sur des sites d'entreprises situés dans deux communes différentes (La Grande-Paroisse vs Nemours).",
       "at": "2026-11-12"
+    },
+    "EVT_7cd51c51f8|EVT_df4d4c166a": {
+      "same": false,
+      "reason": "Deux apéros randonneurs organisés dans deux villes différentes (Melun et Fontainebleau).",
+      "at": "2026-12-02"
     },
     "EVT_7d4a47fcf3|EVT_af1a49c6c7": {
       "same": true,
@@ -4217,6 +4317,11 @@
       "same": false,
       "reason": "Téléthon général à Milly-la-Forêt vs Dîner-spectacle du Téléthon à Moret-sur-Loing.",
       "at": "2026-11-28"
+    },
+    "EVT_83378f7c04|EVT_caf114b4dd": {
+      "same": false,
+      "reason": "Deux animations différentes prévues à des heures et lieux différents.",
+      "at": "2026-12-02"
     },
     "EVT_845bf68381|EVT_ba96acfe80": {
       "same": true,
@@ -4419,6 +4524,11 @@
       "reason": "Deux événements distincts : une visite guidée des appartements et une installation temporaire de table de Noël.",
       "at": "2026-11-28",
       "v": 2
+    },
+    "EVT_8dbc8b3826|EVT_a3994dd502": {
+      "same": true,
+      "reason": "Même marché de Noël à Saint-Mammès le 13 décembre.",
+      "at": "2026-12-02"
     },
     "EVT_8dc9a77df7|EVT_e9b08ae25f": {
       "same": false,
@@ -4764,6 +4874,11 @@
       "same": true,
       "reason": "Même sortie mycologique organisée par l'ANVL aux mêmes horaires.",
       "at": "2026-10-15"
+    },
+    "EVT_ad8c00fff1|EVT_e5052a9be3": {
+      "same": true,
+      "reason": "Même festival de musique/opéra à Fontainebleau aux mêmes dates.",
+      "at": "2026-12-02"
     },
     "EVT_ad8c00fff1|EVT_f15d228a99": {
       "same": true,

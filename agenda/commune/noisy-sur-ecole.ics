@@ -3,11 +3,52 @@ VERSION:2.0
 PRODID:-//Fontainebleau Live//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:noisy-sur-ecole · Fontainebleau Live
+X-WR-CALNAME:Noisy-sur-École · Fontainebleau Live
 X-WR-CALDESC:Sport\, culture et nature autour de Fontainebleau. Mis à jour
   automatiquement : vérifiez auprès de l’organisateur avant de vous dé
  placer.
 X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:EVT_f9fd1b0735@fontainebleaulive.fr
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Rando de groupe — Bois-Rond\, un circuit pour le matin
+LOCATION:Départ du parcours « Bois-Rond\, un circuit pour le matin »\, N
+ oisy-sur-École
+DESCRIPTION:Randonnée en petit groupe entre célibataires qui aiment march
+ er : 10\,2 km\, 106 m de dénivelé positif\, niveau moyen. Inscription gr
+ atuite sur RandoDate.\n\nOrganisateur : https://openagenda.com/randodate/e
+ vents/rando-de-groupe-bois-rond-un-circuit-pour-le-matin\n\nFiche : https:
+ //fontainebleaulive.fr/evenements/rando-de-groupe-bois-rond-un-circuit-pou
+ r-le-matin-noisy-sur-ecole-f9fd1b0735/\n\nInformations collectées automat
+ iquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/rando-de-groupe-bois-rond-un-ci
+ rcuit-pour-le-matin-noisy-sur-ecole-f9fd1b0735/
+CATEGORIES:Nature & Environnement
+GEO:48.38756;2.56209
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_1305233987@fontainebleaulive.fr
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Rando-resto — Fontainebleau
+LOCATION:Départ du parcours « La Butte de Sucremont »\, Noisy-sur-École
+DESCRIPTION:Rando facile en petit groupe\, puis déjeuner ensemble au resta
+ urant. 8 places : 4 femmes et 4 hommes. Inscription gratuite\, chacun paie
+  son repas.\n\nOrganisateur : https://openagenda.com/randodate/events/rand
+ o-resto-fontainebleau-7082725\n\nFiche : https://fontainebleaulive.fr/even
+ ements/rando-resto-fontainebleau-noisy-sur-ecole-1305233987/\n\nInformatio
+ ns collectées automatiquement : vérifiez-les auprès de l’organisateur
+ .
+URL:https://fontainebleaulive.fr/evenements/rando-resto-fontainebleau-noisy
+ -sur-ecole-1305233987/
+CATEGORIES:Nature & Environnement
+GEO:48.40124;2.54689
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_8866ef8b54@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Marche nocturne
@@ -29,7 +29,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_44d6b49e54@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Randonnée nocturne / Marchez pour le téléthon
@@ -42,6 +42,24 @@ DESCRIPTION:Horaires : 18h30\n\nMarche nocturne organisée dans le cadre de
  collectées automatiquement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/randonnee-nocturne-marchez-pour
  -le-telethon-vernou-la-celle-sur-seine-44d6b49e54/
+CATEGORIES:Sport & Outdoor
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_6899c8b796@fontainebleaulive.fr
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Atelier Yoga
+LOCATION:CAC\, 2 rue du Clos Blanchet\, Moret-Loing-et-Orvanne\, Moret-Loin
+ g-et-Orvanne
+DESCRIPTION:Horaires : 10h à 11h\n\nSéance de yoga proposée par Julie.\n
+ \nOrganisateur : https://www.ccmsl.fr/actu-et-agendas/agenda.html#2026-12-
+ 05-atelieryoga\n\nFiche : https://fontainebleaulive.fr/evenements/atelier-
+ yoga-moret-loing-et-orvanne-6899c8b796/\n\nInformations collectées automa
+ tiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/atelier-yoga-moret-loing-et-orv
+ anne-6899c8b796/
 CATEGORIES:Sport & Outdoor
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -86,7 +104,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_f0809746a6@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Découverte du Yoga ( initiation solidaire au profit du Téléthon)
@@ -106,7 +124,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_5bdee13b52@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Laser run au profit du Téléthon
@@ -125,7 +143,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_27a0b94cf9@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Tous en en forme\, tous avec le Téléthon
@@ -144,7 +162,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_58d082e087@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Balade moto au profit du Téléthon
@@ -163,7 +181,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_c9fc3e02bc@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Ronde de capoeira au profit du Téléthon
@@ -187,13 +205,13 @@ DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Run & Bike de Milly-la-Forêt (Téléthon)
 LOCATION:Milly-la-Forêt\, Milly-la-Forêt
-DESCRIPTION:Horaires : Matinée\n\nTarif : Inscription payante au profit du
-  Téléthon\n\nÉpreuve de 16 km en duo alternant course à pied et VTT\, 
- avec une course enfants au profit du Téléthon.\n\nOrganisateur : https:/
- /milly-triathlon-81.webself.net/run--bike-2026\n\nFiche : https://fontaine
- bleaulive.fr/evenements/run-et-bike-de-milly-la-foret-telethon-1bf4d4afed/
- \n\nInformations collectées automatiquement : vérifiez-les auprès de l
- ’organisateur.
+DESCRIPTION:Horaires : Variable selon le départ\n\nTarif : Payant sur insc
+ ription\n\nÉpreuve de 16 km en duo alternant course à pied et VTT\, avec
+  une course enfants au profit du Téléthon.\n\nOrganisateur : https://mil
+ ly-triathlon-81.webself.net/run--bike-2026\n\nFiche : https://fontaineblea
+ ulive.fr/evenements/run-et-bike-de-milly-la-foret-telethon-1bf4d4afed/\n\n
+ Informations collectées automatiquement : vérifiez-les auprès de l’or
+ ganisateur.
 URL:https://fontainebleaulive.fr/evenements/run-et-bike-de-milly-la-foret-t
  elethon-1bf4d4afed/
 CATEGORIES:Sport & Outdoor
@@ -202,7 +220,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_599cf733fe@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Stage de Zumba – Club Mill’ Danses
@@ -220,7 +238,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_773dc2d1ea@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Les rendez-vous de la Solle – Courses d'obstacle
@@ -275,8 +293,27 @@ CATEGORIES:Sport & Outdoor
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_41a291448c@fontainebleaulive.fr
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Stage d’initiation au Heels – Club Mill’ Danses
+LOCATION:Salle Clovis Lelong\, Milly-la-Forêt
+DESCRIPTION:Horaires : 10h30 à 12h\n\nTarif : Payant sur inscription\n\nSt
+ age de danse pratiquée en talons\, mélant posture\, technique et express
+ ion scénique pour les plus de 16 ans.\n\nOrganisateur : https://www.milly
+ -la-foret.fr/2026/11/20/13-12-26-stage-dinitiation-au-heels-club-mill-dans
+ es/\n\nFiche : https://fontainebleaulive.fr/evenements/stage-d-initiation-
+ au-heels-club-mill-danses-milly-la-foret-41a291448c/\n\nInformations colle
+ ctées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/stage-d-initiation-au-heels-clu
+ b-mill-danses-milly-la-foret-41a291448c/
+CATEGORIES:Sport & Outdoor
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_6d9b7e1830@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Course de Noël de Samois-sur-Seine (12ᵉ édition)
@@ -313,7 +350,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_c6ecc3650f@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261225
 SUMMARY:Spectacle Jeune Public : Dans les Coulisses du Père Noël
@@ -487,7 +524,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_2eb6336494@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Initiation à l'escalade de bloc en forêt
@@ -506,7 +543,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_143a5d8345@fontainebleaulive.fr
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Nouveau ! Initiation au jeu de paume

@@ -11,8 +11,63 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:EVT_94ffbbde9f@fontainebleaulive.fr
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Prochain conseil municipal
+LOCATION:salle du conseil\, Saint-Mammès
+DESCRIPTION:Horaires : à 20h00\n\nRéunion du conseil municipal à la sall
+ e du conseil.\n\nOrganisateur : https://www.saint-mammes.com/prochain-cons
+ eil-municipal/\n\nFiche : https://fontainebleaulive.fr/evenements/prochain
+ -conseil-municipal-saint-mammes-94ffbbde9f/\n\nInformations collectées au
+ tomatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/prochain-conseil-municipal-sain
+ t-mammes-94ffbbde9f/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_8f817bf89a@fontainebleaulive.fr
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Atelier " relaxation au tambour chamanique et voix "
+LOCATION:42 rue Alfred PIerrard à Saint-Mammès\, Saint-Mammès
+DESCRIPTION:Horaires : 19h30\n\nAtelier dédié à la relaxation par le son
+  du tambour chamanique et la voix.\n\nOrganisateur : https://www.ccmsl.fr/
+ actu-et-agendas/agenda.html#2026-12-04-atelierrelaxationautambourchamaniqu
+ eetvo\n\nFiche : https://fontainebleaulive.fr/evenements/atelier-relaxatio
+ n-au-tambour-chamanique-et-voix-saint-mammes-8f817bf89a/\n\nInformations c
+ ollectées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/atelier-relaxation-au-tambour-c
+ hamanique-et-voix-saint-mammes-8f817bf89a/
+CATEGORIES:Culture & Ateliers
+GEO:48.38605;2.80755
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_b3b7343ac1@fontainebleaulive.fr
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Atelier " Toucher\, sentir\, danser "
+LOCATION:42 rue Alfred PIerrard à Saint-Mammès\, Saint-Mammès
+DESCRIPTION:Horaires : 10h à 12h30\n\nAtelier de danse et d'éveil somatiq
+ ue animé par Séverin Settier.\n\nOrganisateur : https://www.ccmsl.fr/act
+ u-et-agendas/agenda.html#2026-12-05-ateliertouchersentirdanser\n\nFiche : 
+ https://fontainebleaulive.fr/evenements/atelier-toucher-sentir-danser-sain
+ t-mammes-b3b7343ac1/\n\nInformations collectées automatiquement : vérifi
+ ez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/atelier-toucher-sentir-danser-s
+ aint-mammes-b3b7343ac1/
+CATEGORIES:Culture & Ateliers
+GEO:48.38605;2.80755
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_03662cfcf2@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Hommage du 5 décembre
@@ -28,8 +83,26 @@ CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_ffea724591@fontainebleaulive.fr
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Village Barnum
+LOCATION:place des Bollards\, Saint-Mammès
+DESCRIPTION:Horaires : de 10h à 12h\n\nMoment convivial avec les élus pou
+ r échanger sur tous les sujets qui vous intéressent.\n\nOrganisateur : h
+ ttps://www.saint-mammes.com/village-barnum/\n\nFiche : https://fontaineble
+ aulive.fr/evenements/village-barnum-saint-mammes-ffea724591/\n\nInformatio
+ ns collectées automatiquement : vérifiez-les auprès de l’organisateur
+ .
+URL:https://fontainebleaulive.fr/evenements/village-barnum-saint-mammes-ffe
+ a724591/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_ecd2283350@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Fête de la Saint Nicolas
@@ -48,7 +121,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_a3994dd502@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Marché de Noël de Saint-Mammès

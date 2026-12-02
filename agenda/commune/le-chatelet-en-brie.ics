@@ -11,8 +11,29 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:EVT_2c26be09e3@fontainebleaulive.fr
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Pause Aidant-Aidé
+LOCATION:Le Châtelet-en-Brie
+DESCRIPTION:Horaires : 14h à 16h30\n\nTarif : 15€ par famille\n\nLe CCAS
+  propose un lieu gratuit de soutien\, d’écoute et d’échanges à trav
+ ers des activités conviviales pour les aidants d'un parent atteint de la 
+ maladie d’Alzheimer\, Parkinson ou assimilées.\n\nOrganisateur : https:
+ //www.chatelet-en-brie.fr/index.php/Agenda?idpage=9&idmetacontenu=2948&idd
+ ossiercontenu=42&positioncontenu=A1\n\nFiche : https://fontainebleaulive.f
+ r/evenements/pause-aidant-aide-le-chatelet-en-brie-2c26be09e3/\n\nInformat
+ ions collectées automatiquement : vérifiez-les auprès de l’organisate
+ ur.
+URL:https://fontainebleaulive.fr/evenements/pause-aidant-aide-le-chatelet-e
+ n-brie-2c26be09e3/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_f71a214d6e@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Ciné jeunesse "La mission de chien Noël"
@@ -28,6 +49,68 @@ DESCRIPTION:Horaires : 14h30\n\nTarif : adultes 5€ | 12-17 ans 3€ | –
 URL:https://fontainebleaulive.fr/evenements/cine-jeunesse-la-mission-de-chi
  en-noel-le-chatelet-en-brie-f71a214d6e/
 CATEGORIES:Scène & Spectacles
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_d20490c775@fontainebleaulive.fr
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Feu d'artifice
+LOCATION:skate-park du complexe sportif\, Le Châtelet-en-Brie
+DESCRIPTION:Horaires : 18h\n\nPour terminer l’année en beauté et accuei
+ llir la nouvelle année comme il se doit\, venez profiter de notre feu d
+ ’artifice le 31 décembre au skate-park du complexe sportif !\n\nOrganis
+ ateur : https://www.chatelet-en-brie.fr/index.php/Agenda?idpage=9&idmetaco
+ ntenu=2949&iddossiercontenu=42&positioncontenu=A1\n\nFiche : https://fonta
+ inebleaulive.fr/evenements/feu-d-artifice-le-chatelet-en-brie-d20490c775/\
+ n\nInformations collectées automatiquement : vérifiez-les auprès de l
+ ’organisateur.
+URL:https://fontainebleaulive.fr/evenements/feu-d-artifice-le-chatelet-en-b
+ rie-d20490c775/
+CATEGORIES:Scène & Spectacles
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_bd45ab3823@fontainebleaulive.fr
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Pause Aidant-Aidé
+LOCATION:Le Châtelet-en-Brie
+DESCRIPTION:Horaires : 14h à 16h30\n\nTarif : 15€ par famille\n\nLe CCAS
+  propose un lieu gratuit de soutien\, d’écoute et d’échanges à trav
+ ers des activités conviviales pour les aidants d'un parent atteint de la 
+ maladie d’Alzheimer\, Parkinson ou assimilées.\n\nOrganisateur : https:
+ //www.chatelet-en-brie.fr/index.php/Agenda?idpage=9&idmetacontenu=2948&idd
+ ossiercontenu=42&positioncontenu=A1\n\nFiche : https://fontainebleaulive.f
+ r/evenements/pause-aidant-aide-le-chatelet-en-brie-bd45ab3823/\n\nInformat
+ ions collectées automatiquement : vérifiez-les auprès de l’organisate
+ ur.
+URL:https://fontainebleaulive.fr/evenements/pause-aidant-aide-le-chatelet-e
+ n-brie-bd45ab3823/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_512a2e8ad3@fontainebleaulive.fr
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Pause Aidant-Aidé
+LOCATION:Le Châtelet-en-Brie
+DESCRIPTION:Horaires : 14h à 16h30\n\nTarif : 15€ par famille\n\nLe CCAS
+  propose un lieu gratuit de soutien\, d’écoute et d’échanges à trav
+ ers des activités conviviales pour les aidants d'un parent atteint de la 
+ maladie d’Alzheimer\, Parkinson ou assimilées.\n\nOrganisateur : https:
+ //www.chatelet-en-brie.fr/index.php/Agenda?idpage=9&idmetacontenu=2948&idd
+ ossiercontenu=42&positioncontenu=A1\n\nFiche : https://fontainebleaulive.f
+ r/evenements/pause-aidant-aide-le-chatelet-en-brie-512a2e8ad3/\n\nInformat
+ ions collectées automatiquement : vérifiez-les auprès de l’organisate
+ ur.
+URL:https://fontainebleaulive.fr/evenements/pause-aidant-aide-le-chatelet-e
+ n-brie-512a2e8ad3/
+CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

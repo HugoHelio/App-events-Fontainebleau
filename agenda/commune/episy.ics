@@ -11,8 +11,28 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:EVT_77854a8f5d@fontainebleaulive.fr
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Rando célibataires — Episy-Ecuelles
+LOCATION:Départ du parcours « Episy-Ecuelles »\, Épisy
+DESCRIPTION:Randonnée en petit groupe entre célibataires qui aiment march
+ er : 8\,1 km\, 38 m de dénivelé positif\, niveau facile. Inscription gra
+ tuite sur RandoDate.\n\nOrganisateur : https://openagenda.com/randodate/ev
+ ents/rando-celibataires-episy-ecuelles\n\nFiche : https://fontainebleauliv
+ e.fr/evenements/rando-celibataires-episy-ecuelles-77854a8f5d/\n\nInformati
+ ons collectées automatiquement : vérifiez-les auprès de l’organisateu
+ r.
+URL:https://fontainebleaulive.fr/evenements/rando-celibataires-episy-ecuell
+ es-77854a8f5d/
+CATEGORIES:Nature & Environnement
+GEO:48.33398;2.78025
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_499cce4a82@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Marché de Noël d’Épisy

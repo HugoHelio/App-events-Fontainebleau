@@ -11,25 +11,8 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:EVT_47d1dad8c9@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Conseil Municipal
-LOCATION:Mairie - Salle du Conseil\, Bourron-Marlotte
-DESCRIPTION:Horaires : 20h00\n\nConseil Municipal à la Mairie - Salle du C
- onseil.\n\nOrganisateur : https://bourronmarlotte.fr/agenda/conseil-munici
- pal-7/\n\nFiche : https://fontainebleaulive.fr/evenements/conseil-municipa
- l-bourron-marlotte-47d1dad8c9/\n\nInformations collectées automatiquement
-  : vérifiez-les auprès de l’organisateur.
-URL:https://fontainebleaulive.fr/evenements/conseil-municipal-bourron-marlo
- tte-47d1dad8c9/
-CATEGORIES:Culture & Ateliers
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:EVT_a0096844bf@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Marché de Noël de Bourron-Marlotte
@@ -47,7 +30,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_96600fa1e6@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Marché de Noël du 6 décembre
@@ -85,7 +68,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_377b8dffb1@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261214
 SUMMARY:Marché de Noël
@@ -102,16 +85,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_86b6cbc35a@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:AFMTÉLÉTHON
 LOCATION:Espace Renoir\, Bourron-Marlotte
-DESCRIPTION:Horaires : à 16h00\n\nAFMTÉLÉTHON à l'Espace Renoir.\n\nOrg
- anisateur : https://bourronmarlotte.fr/agenda/afmtelethon/\n\nFiche : http
- s://fontainebleaulive.fr/evenements/afmtelethon-bourron-marlotte-86b6cbc35
- a/\n\nInformations collectées automatiquement : vérifiez-les auprès de 
- l’organisateur.
+DESCRIPTION:Horaires : à 16h00\n\nTarif : Non renseigné\n\nAFMTÉLÉTHON 
+ à l'Espace Renoir.\n\nOrganisateur : https://bourronmarlotte.fr/agenda/af
+ mtelethon/\n\nFiche : https://fontainebleaulive.fr/evenements/afmtelethon-
+ bourron-marlotte-86b6cbc35a/\n\nInformations collectées automatiquement :
+  vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/afmtelethon-bourron-marlotte-86
  b6cbc35a/
 CATEGORIES:Culture & Ateliers
@@ -119,7 +102,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_7b73c182c1@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261224
 SUMMARY:Marché de Noël
