@@ -1782,6 +1782,7 @@ Since v2.1 the file is an object (v1/v2 wrote a bare array; both are read by the
 | 2026-12-02 | **Le contrôle du flux de la Ville passe dans le scan** (chef de projet : « je croyais qu'on n'avait plus besoin de le faire depuis la réponse de la mairie ») | Le contrôle manuel (item 89) a encore trouvé deux spectacles du Théâtre municipal recopiés par Gemini le 02/12 : le flux de la Ville lu à chaque scan confirme les vraies fiches, mais ne retire pas les fausses. Comme la Ville publie toute la saison du théâtre et que le flux est lu depuis GitHub depuis le 21/11, le scan liste ces fiches dans son rapport (« 🎭 », seulement si le lecteur `ville-fontainebleau` a répondu) : fiche Gemini seule, lieu « Théâtre municipal », à Fontainebleau. Listées, jamais retirées seules : leçon du 28/10 (« La Dictée » était dans l'article des Impériales). La tâche manuelle tous les 15 jours s'arrête ; la revue 🧪 reste |
 | 2026-12-02 | **La page du Salon Impérial Chocolat gardée jusqu’au 31/12** (GoatCounter, semaine du 25/11 : 196 visites, +317 %, première page du site ; supprimée le 30/11, ses visiteurs tombaient sur la 404) | Un `page` d’`overrides.json` accepte un `until` facultatif : la page reste en ligne jusqu’à cette date au lieu de s’arrêter aux dates annoncées (`to`) ; passé `to`, le bandeau montre le week-end qui vient (« Ce week-end, autour de Fontainebleau ») au lieu des « jours-là ». Site de l’organisateur relu le 02/12 : toujours la 8e édition (28-30/11/2025), ni date nouvelle, ni report, ni annulation ; le château ne l’inscrit pas. Constat réécrit en date du 02/12. Toujours aucune date publiée qu’on ne tient pas |
 | 2026-12-02 | **`robots.txt` refuse les robots d'entraînement d'IA, pas ceux de recherche** (chef de projet, après GoatCounter : 43 visites de chatgpt.com, les réponses reprennent le site sans qu'on ait besoin de venir) | Refusés : GPTBot, Google-Extended, ClaudeBot, CCBot, Applebot-Extended, Meta-ExternalAgent, Bytespider. Admis : les robots de recherche des assistants (OAI-SearchBot, ChatGPT-User, Claude-SearchBot, PerplexityBot), qui citent le site avec un lien ; les bloquer ferait perdre ces visites et la mention de la marque sans empêcher les réponses (un fait ne se protège pas). Choix de principe, sans effet attendu sur le trafic. Suivi mensuel de `chatgpt.com` dans GoatCounter |
+| 2026-12-03 | **Rapport d'indexation et performances Search Console relus : rien à corriger, pages de Noël inchangées avant le marché** (chef de projet, après le courriel de Google : 1 180 pages indexées) | Pages non indexées : 404 des fiches passées (268), versions `?lang=en` rattachées à leur canonique (212), redirections `noindex` (24), 37 « explorées / détectées, non indexées », dont les JSON du site, `/mentions-legales/`, d'anciens `/?event=…` et `/foret/` (page saine, en ligne depuis le 02/11 : indexation à redemander). Aucune ne demande de changement. Noël sur 7 jours : pages en position 4,9 à 7,5 mais taux de clic de 0,8 à 2,1 %, alors que titres et descriptions donnent déjà dates et horaires ; l'écart vient vraisemblablement de ce que Google affiche au-dessus (sites officiels, carte, encarts). Retoucher un titre la semaine du pic ferait relire la page au pire moment : relevé à refaire après le 13/12 (item 106 (d)). Chiffres détaillés sous l'item 106 |
 
 ## 8. Risks & Open Questions
 
@@ -2167,7 +2168,7 @@ séance avec Claude tous les 15 jours (prochaine le 11/11), sans tâche planifi�
     10h-18h), appliqué au prochain scan avec la fusion (a). **Même jour (§7)** : `/sorties/marches-de-noel/`
     ouvre sur le marché de Fontainebleau (encart, deux questions calculées, description) et range
     les autres par week-end ; doublons faux du Noël du château masqués. **Suite** :
-    - [ ] (e) **Dès que le scan suivant le 21/11 est passé** (aucun depuis le 18/11 ; repère : la page
+    - [x] (e) **Fait le 21/11** (pages vérifiées après les runs du soir, indexation demandée par le chef de projet). **Dès que le scan suivant le 21/11 est passé** (aucun depuis le 18/11 ; repère : la page
       des marchés affiche « 10h à 20h » en tête) : 1. vérifier en séance que `/sorties/marches-de-noel/`
       montre l'encart, une seule fiche du marché de Fontainebleau et la liste par week-end, que
       les doublons du Noël du château ont disparu et que `…marche-de-noel-du-pays-de-fontainebleau-cdf020a3aa/`
@@ -2182,11 +2183,21 @@ séance avec Claude tous les 15 jours (prochaine le 11/11), sans tâche planifi�
     - [x] (f) **Page « Noël dans les châteaux » faite le 21/11** (`/sorties/noel-dans-les-chateaux/`, §7) :
       code et corrections poussés ; la page part avec le prochain scan (sinon elle listerait les
       doublons masqués et l'ancien tarif de Vaux).
-    - [ ] (f2) **Après ce scan** : vérifier la page en séance (3 châteaux, 5 sorties, Vaux à
+    - [x] (f2) **Fait le 21/11**, avec (e). **Après ce scan** : vérifier la page en séance (3 châteaux, 5 sorties, Vaux à
       25,90 €), puis, chef de projet, Search Console → « Inspection de l'URL » → « Tester l'URL en
       direct » → « Demander l'indexation » sur `https://fontainebleaulive.fr/sorties/noel-dans-les-chateaux/`
       (avec les deux adresses de (e)) ;
     (g) les illuminations sur `/sorties/noel/`, moins prioritaire.
+  - **Relevé du 03/12 (chef de projet + Claude, §7).** Search Console depuis le 21/09 : **3 830 clics,
+    53 100 impressions**, taux de clic 7,2 %, position moyenne 6,4 ; **1 180 pages indexées**.
+    Pages en tête : `/sorties/halloween/` 479 clics, Salon Impérial Chocolat 389 (page gardée,
+    §7 du 25/11 et du 02/12), brame 97, accueil 81. **Noël, 7 derniers jours** (filtre Page contient
+    « noel ») : fiche du marché `…marche-de-noel-a-fontainebleau-cdf020a3aa/` 23 clics, 2 770
+    impressions, 0,8 %, position 4,9 ; `/sorties/marches-de-noel/` 18 clics, 838 impressions, 2,1 %,
+    position 7,5 ; `/sorties/noel-dans-les-chateaux/` 5 clics, 379 impressions, 1,3 %, position 7,5 ;
+    l'ancienne fiche Gemini de la « Cité Impériale » (`EVT_de33599725`, masquée le 28/10, 404) :
+    0 impression. Titres et descriptions déjà datés avec les horaires : rien changé avant le marché
+    (11-13/12). **Suite** : (d) relevé après le 13/12, même filtre, pour comparer.
 - [ ] **111. Une fiche, une adresse (relevé du 17/11).** L'adresse d'une fiche est faite du titre
   et de l'id ; quand un scan reformule le titre, l'adresse change. **L'ancienne ne casse pas** :
   depuis le 24/09 (item 68), `build()` y écrit une page de redirection (`meta refresh`,
@@ -3068,6 +3079,10 @@ Le socle est posé pour le trafic à venir, pas pour couvrir les coûts tout de 
 - [ ] **68b. Search Console** : sitemap soumis (29/09). **07/10** : alertes d'indexation traitées (§7) ; **resoumettre le sitemap** une fois le correctif en ligne, ne **pas** lancer « Valider la correction » sur les raisons voulues (alternative canonique, 404, noindex), et vérifier dans les exemples que ce sont bien des `/?event=…` et des fiches passées. Restent : tester une fiche dans « Test des
   résultats enrichis », ouvrir une adresse inexistante pour voir la 404, suivre les rapports
   « Pages » et « Performances » — ce sont les chiffres de 80 et 81.
+  **03/12** : 1 180 pages indexées ; non indexées : 404 (268, fiches passées), alternative avec
+  canonique (212, `?lang=en` et paramètres), `noindex` (24, redirections), explorée non indexée (27),
+  détectée non indexée (10). Toutes voulues ; parmi les 27, seule `/foret/` est une page à vouloir
+  dans Google (dans le sitemap, sans défaut) : indexation à redemander, chef de projet.
 - [ ] **61c. Favicon dans Google** : indexation de l'accueil demandée le 29/09 ; vérifier sous
   quelques semaines que la feuille de chêne a remplacé le soleil Helioso dans les résultats.
 - [ ] **69. Tester l'abonnement `.ics` en vrai** (§3.Y) : Google Agenda → « Autres agendas » →
