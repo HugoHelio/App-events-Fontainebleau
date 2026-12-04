@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_631edf116e@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Apéro des randonneurs — Fontainebleau
@@ -32,7 +32,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_f082eacb33@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Apéro des randonneurs — Melun
@@ -70,7 +70,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_2a39a33cbc@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Rando célibataires — Des rochers de Cuvier Chatillon à Bois-le-
@@ -132,7 +132,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_f9fd1b0735@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Rando de groupe — Bois-Rond\, un circuit pour le matin
@@ -153,7 +153,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_cb003ffdbb@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Rando-resto — Étampes
@@ -173,7 +173,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_1305233987@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Rando-resto — Fontainebleau
@@ -193,7 +193,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_734a43c14d@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Sortie d'initiation à la bryologie en forêt de Fontainebleau
@@ -211,7 +211,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_0b91bc3857@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Apéro des randonneurs — Fontainebleau
@@ -231,7 +231,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_23c285d7b9@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Apéro des randonneurs — Melun
@@ -271,7 +271,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_7cd51c51f8@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Apéro des randonneurs — Fontainebleau
@@ -291,7 +291,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_df4d4c166a@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Apéro des randonneurs — Melun
@@ -346,7 +346,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_77854a8f5d@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Rando célibataires — Episy-Ecuelles
@@ -400,6 +400,46 @@ DESCRIPTION:Horaires : 14h00\n\nTarif : Adulte : 16 € | Enfant : 9 €\n\
 URL:https://fontainebleaulive.fr/evenements/visite-guidee-sur-la-trace-des-
  animaux-edition-decembre-fontainebleau-1de0024e70/
 CATEGORIES:Nature & Environnement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_d4cbc3fb2c@fontainebleaulive.fr
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Apéro des randonneurs — Fontainebleau
+LOCATION:Centre-ville de Fontainebleau\, Fontainebleau
+DESCRIPTION:Apéro entre randonneurs à Fontainebleau pour préparer une vr
+ aie sortie : itinéraires\, niveau\, covoiturage. Petit groupe (8 max). In
+ scription gratuite sur RandoDate.\n\nOrganisateur : https://openagenda.com
+ /randodate/events/apero-des-randonneurs-fontainebleau-1282688\n\nFiche : h
+ ttps://fontainebleaulive.fr/evenements/apero-des-randonneurs-fontainebleau
+ -d4cbc3fb2c/\n\nInformations collectées automatiquement : vérifiez-les a
+ uprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/apero-des-randonneurs-fontaineb
+ leau-d4cbc3fb2c/
+CATEGORIES:Nature & Environnement
+GEO:48.40908;2.70177
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_84b0373edf@fontainebleaulive.fr
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Apéro des randonneurs — Melun
+LOCATION:Centre-ville de Melun\, Melun
+DESCRIPTION:Apéro entre randonneurs à Melun pour préparer une vraie sort
+ ie : itinéraires\, niveau\, covoiturage. Petit groupe (8 max). Inscriptio
+ n gratuite sur RandoDate.\n\nOrganisateur : https://openagenda.com/randoda
+ te/events/apero-des-randonneurs-melun-7428364\n\nFiche : https://fontaineb
+ leaulive.fr/evenements/apero-des-randonneurs-melun-84b0373edf/\n\nInformat
+ ions collectées automatiquement : vérifiez-les auprès de l’organisate
+ ur.
+URL:https://fontainebleaulive.fr/evenements/apero-des-randonneurs-melun-84b
+ 0373edf/
+CATEGORIES:Nature & Environnement
+GEO:48.5457;2.65356
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -459,7 +499,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_66c606f1b4@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Rando-resto — Fontainebleau
@@ -479,7 +519,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_dcce56b10d@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Rando-resto — Melun
@@ -540,7 +580,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_f94adfc30b@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Ciné-Débat « Le vivant qui se défend » et exposition photos d'
@@ -619,7 +659,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_37607bbdca@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Stage photographique « Magie de la forêt »
@@ -639,7 +679,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_c46037153a@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Visite sur la trace des animaux en forêt de Fontainebleau
@@ -660,7 +700,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_70523848a9@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Visites guidées thématiques en forêt (Chemin des fontaines\, Tou

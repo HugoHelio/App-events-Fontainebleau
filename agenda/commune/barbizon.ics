@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_23a8889b67@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Atelier aquarelle botanique "carte de Noël"
@@ -31,7 +31,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_8ac7daf302@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 SUMMARY:Salon du livre Nature et Aventure
@@ -49,7 +49,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_573a44c82a@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Visites guidées du musée
@@ -68,7 +68,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_e42881c006@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Visite contée "Les Contes du chat perché"
@@ -87,7 +87,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_377db6838c@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Apéro piano au coin du feu
@@ -125,7 +125,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_6d56ffe688@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
 SUMMARY:Marché de Noel du 12 au 13 décembre 2026
@@ -143,28 +143,30 @@ CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:EVT_a9e057d74b@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+UID:EVT_418c4d3198@fontainebleaulive.fr
+DTSTAMP:20261028T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:Spectacle théâtral "Un voyage inattendu"
-LOCATION:Barbizon
-DESCRIPTION:Tarif : Plein tarif : 12 € (réduction et gratuité sur justi
- ficatif). Gratuit moins de 2…\n\nAssistez à la représentation théâtr
- ale Un voyage inattendu proposée dans la commune de Barbizon.\n\nOrganisa
- teur : https://www.fontainebleau-tourisme.com/fr/fiche/8037978/spectacle-t
- heatral-un-voyage-inattendu/\n\nFiche : https://fontainebleaulive.fr/evene
- ments/spectacle-theatral-un-voyage-inattendu-barbizon-a9e057d74b/\n\nInfor
- mations collectées automatiquement : vérifiez-les auprès de l’organis
- ateur.
+SUMMARY:Spectacle théâtral « Un voyage inattendu »
+LOCATION:Musée Départemental des Peintres de Barbizon (Auberge Ganne)\, B
+ arbizon
+DESCRIPTION:Horaires : Quatre séances de 30 min : 17h30\, 18h\, 18h30 et 1
+ 9h \; réservation au 01 60 66 22 27\n\nTarif : Plein tarif : 12 € (réd
+ uction et gratuité sur justificatif). Gratuit moins de 2…\n\nSpectacle 
+ théâtral à l’auberge Ganne : le couple Ganne accueille des peintres b
+ loqués par la neige en décembre.\n\nOrganisateur : https://www.fontaineb
+ leau-tourisme.com/fr/fiche/8037978/spectacle-theatral-un-voyage-inattendu/
+ \n\nFiche : https://fontainebleaulive.fr/evenements/spectacle-theatral-un-
+ voyage-inattendu-barbizon-418c4d3198/\n\nInformations collectées automati
+ quement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/spectacle-theatral-un-voyage-in
- attendu-barbizon-a9e057d74b/
+ attendu-barbizon-418c4d3198/
 CATEGORIES:Scène & Spectacles
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_17edeb2692@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Visites guidées du musée
@@ -183,7 +185,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_996e031f1d@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Atelier "couronne-arbre de Noël"
@@ -200,8 +202,31 @@ CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_47db016fd4@fontainebleaulive.fr
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Conférence de Jean VITTET "Marie-Antoinette et Louis XVI à Fontai
+ nebleau. Splendeur et douceur de vivre : les secrets d'une exposition maje
+ ure"
+LOCATION:Barbizon
+DESCRIPTION:Tarif : Tarif réduit : 5 € (Pour les adhérents du cercle de
+ s amis de Barbizon)\, Tarif u…\n\nJean Vittet présente une conférence 
+ sur Marie-Antoinette et Louis XVI à Fontainebleau.\n\nOrganisateur : http
+ s://www.fontainebleau-tourisme.com/fr/fiche/8084417/conference-de-jean-vit
+ tet-marie-antoinette-et-louis-xvi-a-fontainebleau-splendeur-et-douceur-de-
+ vivre-les-secrets-dune-exposition-majeure/\n\nFiche : https://fontaineblea
+ ulive.fr/evenements/conference-de-jean-vittet-marie-antoinette-et-louis-xv
+ i-a-fo-barbizon-47db016fd4/\n\nInformations collectées automatiquement : 
+ vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/conference-de-jean-vittet-marie
+ -antoinette-et-louis-xvi-a-fo-barbizon-47db016fd4/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_7ad3231533@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Les soirées de l'Esquisse
@@ -219,7 +244,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_af815ef7af@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Atelier "Lutins de la forêt"
@@ -238,7 +263,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_7fb1b701f9@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Visites guidées du musée
@@ -257,7 +282,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_15c67f23c5@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Atelier "Carte de vœux brodée"
@@ -276,7 +301,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_73de22621f@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Atelier aquarelle botanique "Au gui l'an neuf"
@@ -295,7 +320,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_5978341773@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Visites guidées du musée

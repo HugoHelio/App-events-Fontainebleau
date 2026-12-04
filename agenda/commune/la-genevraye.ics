@@ -12,11 +12,11 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_0817cd9c12@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Marché de Noël
-LOCATION:8 rue du Bourg à la Genevraye\, La Genevraye
+LOCATION:8 rue du Bourg\, La Genevraye
 DESCRIPTION:Horaires : 10h à 19h\n\nVenez découvrir le marché de Noël 
  à la Genevraye en entrée libre.\n\nOrganisateur : https://www.ccmsl.fr/a
  ctu-et-agendas/agenda.html#2026-12-12-marchedenoel\n\nFiche : https://font
@@ -26,6 +26,7 @@ DESCRIPTION:Horaires : 10h à 19h\n\nVenez découvrir le marché de Noël
 URL:https://fontainebleaulive.fr/evenements/marche-de-noel-la-genevraye-081
  7cd9c12/
 CATEGORIES:Culture & Ateliers
+GEO:48.32058;2.74556
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

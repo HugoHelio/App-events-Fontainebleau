@@ -12,18 +12,18 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_5d85a2a14f@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Boutique éphèmère de Noël
 LOCATION:Maison Lesage\, 28 rue Grande à Moret-sur-Loing\, Moret-Loing-et-
  Orvanne
-DESCRIPTION:Horaires : 10h30 à 18h\n\nVente éphémère de produits pour l
- es fêtes de fin d'année.\n\nOrganisateur : https://www.ccmsl.fr/actu-et-
- agendas/agenda.html#2026-12-04-boutiqueephemeredenoel\n\nFiche : https://f
- ontainebleaulive.fr/evenements/boutique-ephemere-de-noel-moret-loing-et-or
- vanne-5d85a2a14f/\n\nInformations collectées automatiquement : vérifiez-
- les auprès de l’organisateur.
+DESCRIPTION:Horaires : 10h30 à 18h\n\nTarif : Non précisé\n\nVente éph
+ émère de produits pour les fêtes de fin d'année.\n\nOrganisateur : htt
+ ps://www.ccmsl.fr/actu-et-agendas/agenda.html#2026-12-04-boutiqueephemered
+ enoel\n\nFiche : https://fontainebleaulive.fr/evenements/boutique-ephemere
+ -de-noel-moret-loing-et-orvanne-5d85a2a14f/\n\nInformations collectées au
+ tomatiquement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/boutique-ephemere-de-noel-moret
  -loing-et-orvanne-5d85a2a14f/
 CATEGORIES:Culture & Ateliers
@@ -48,7 +48,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_09f908dd5c@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Animations dans le cadre du Téléthon
@@ -67,7 +67,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_abb222a724@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Atelier créatif " Mon coeur cheval "
@@ -87,7 +87,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_0322627f24@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Atelier Furoshiki pour un noël zéro déchet
@@ -107,7 +107,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_6899c8b796@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Atelier Yoga
@@ -124,31 +124,33 @@ CATEGORIES:Sport & Outdoor
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:EVT_906cbea39d@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+UID:EVT_8b91d6b05c@fontainebleaulive.fr
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:Dîner spectacle pour l'AFM Téléthon
-LOCATION:Moret-Loing-et-Orvanne
-DESCRIPTION:Horaires : 19h30\n\nUn dîner-spectacle solidaire organisé au 
- profit de l'AFM Téléthon.\n\nOrganisateur : https://www.ccmsl.fr/actu-et
- -agendas/agenda.html#2026-12-05-dinerspectaclepourlafmtelethon\n\nFiche : 
- https://fontainebleaulive.fr/evenements/diner-spectacle-pour-l-afm-teletho
- n-moret-loing-et-orvanne-906cbea39d/\n\nInformations collectées automatiq
- uement : vérifiez-les auprès de l’organisateur.
-URL:https://fontainebleaulive.fr/evenements/diner-spectacle-pour-l-afm-tele
- thon-moret-loing-et-orvanne-906cbea39d/
+SUMMARY:Cinéma documentaire : projection de Queendom à Moret-sur-Loing
+LOCATION:Salle Marquis de Roys\, Moret-Loing-et-Orvanne
+DESCRIPTION:Horaires : 19h30\n\nTarif : 5 € (gratuit pour les moins de 26
+  ans)\n\nProjection du documentaire Queendom réalisé par Agniia Galdanov
+ a\, suivant l'artiste performeuse russe Gena Marvin.\n\nOrganisateur : htt
+ ps://moretloingetorvanne.fr/events/cinema-documentaire-projection-de-queen
+ dom-a-moret-sur-loing/\n\nFiche : https://fontainebleaulive.fr/evenements/
+ cinema-documentaire-projection-de-queendom-a-moret-sur-loing-moret-loing-e
+ t-orvanne-8b91d6b05c/\n\nInformations collectées automatiquement : vérif
+ iez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/cinema-documentaire-projection-
+ de-queendom-a-moret-sur-loing-moret-loing-et-orvanne-8b91d6b05c/
 CATEGORIES:Scène & Spectacles
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_88fa306bda@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Fête des Lumières
-LOCATION:Place de l'Hôtel et façade François 1er\, Moret-sur-Loing\, Mor
- et-Loing-et-Orvanne
+LOCATION:Façade François Iᵉʳ\, place de l’Hôtel-de-Ville\, Moret-Lo
+ ing-et-Orvanne
 DESCRIPTION:Horaires : 18h à 20h\n\nTarif : gratuit\n\nCélébration festi
  ve et lumineuse se déroulant devant la façade François 1er de la mairie
  .\n\nOrganisateur : https://www.ccmsl.fr/actu-et-agendas/agenda.html#2026-
@@ -162,12 +164,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_30be07276a@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 SUMMARY:Marché de Noël du CMPA
-LOCATION:Maison des Associations\, 25 Ter rue du Port\, Veneux-Les Sablons\
- , Moret-Loing-et-Orvanne\, Moret-Loing-et-Orvanne
+LOCATION:Maison des Associations\, 25 Ter rue du Port (Veneux-Les Sablons)\
+ , Moret-Loing-et-Orvanne
 DESCRIPTION:Horaires : 10h00–18h30 (animations de 14h à 17h30)\n\nTarif 
  : Entrée libre\n\nMarché festif pour préparer les fêtes de fin d'anné
  e.\n\nOrganisateur : https://www.ccmsl.fr/actu-et-agendas/agenda.html#2026
@@ -181,7 +183,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_0fed51746d@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Atelier créatif de cartes de Noël et de bonne année
@@ -202,7 +204,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_796282c967@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Atelier créatif cartes de Noël et de bonne année
@@ -223,7 +225,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_ab7dc7f38f@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Atelier Albertine " lecture performance "
@@ -242,8 +244,31 @@ CATEGORIES:Scène & Spectacles
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_bd948981b4@fontainebleaulive.fr
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Animation de Noël à Veneux-les-Sablons : participez au jeu « Qui
+  est-ce ? »
+LOCATION:91 avenue de Fontainebleau\, Veneux-les-Sablons\, Moret-Loing-et-O
+ rvanne
+DESCRIPTION:Horaires : 9h30 à 12h30\n\nTarif : Gratuit\n\nAnimation de No
+ ël ludique inspirée du jeu « Qui est-ce ? » avec de nombreux lots à g
+ agner chez les commerçants.\n\nOrganisateur : https://moretloingetorvanne
+ .fr/events/animation-de-noel-a-veneux-les-sablons-participez-au-jeu-qui-es
+ t-ce/\n\nFiche : https://fontainebleaulive.fr/evenements/animation-de-noel
+ -a-veneux-les-sablons-participez-au-jeu-qui-moret-loing-et-orvanne-bd94898
+ 1b4/\n\nInformations collectées automatiquement : vérifiez-les auprès d
+ e l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/animation-de-noel-a-veneux-les-
+ sablons-participez-au-jeu-qui-moret-loing-et-orvanne-bd948981b4/
+CATEGORIES:Culture & Ateliers
+GEO:48.37701;2.79411
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_da0c707be7@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Atelier tricot
@@ -262,7 +287,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_83378f7c04@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Chorale de Noël
@@ -282,46 +307,66 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_3d7dd3ebee@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:Noël des enfants
+SUMMARY:Noël pour les enfants de 3 à 8 ans
 LOCATION:Maison des Associations\, 25 Ter rue du Port ( Veneux-Les Sablons)
   à Moret-Loing-et-Orvanne\, Moret-Loing-et-Orvanne
-DESCRIPTION:Horaires : 14h – 17h\n\nÉvénement festif spécialement déd
- ié aux enfants de 3 à 8 ans.\n\nOrganisateur : https://www.ccmsl.fr/actu
- -et-agendas/agenda.html#2026-12-12-noeldesenfants\n\nFiche : https://fonta
- inebleaulive.fr/evenements/noel-des-enfants-moret-loing-et-orvanne-3d7dd3e
- bee/\n\nInformations collectées automatiquement : vérifiez-les auprès d
- e l’organisateur.
-URL:https://fontainebleaulive.fr/evenements/noel-des-enfants-moret-loing-et
- -orvanne-3d7dd3ebee/
+DESCRIPTION:Horaires : 14h à 17h\n\nTarif : Gratuit (sur réservation)\n\n
+ Événement festif spécialement dédié aux enfants de 3 à 8 ans.\n\nOrg
+ anisateur : https://www.ccmsl.fr/actu-et-agendas/agenda.html#2026-12-12-no
+ eldesenfants\n\nFiche : https://fontainebleaulive.fr/evenements/noel-pour-
+ les-enfants-de-3-a-8-ans-moret-loing-et-orvanne-3d7dd3ebee/\n\nInformation
+ s collectées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/noel-pour-les-enfants-de-3-a-8-
+ ans-moret-loing-et-orvanne-3d7dd3ebee/
 CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_caf114b4dd@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:Spectacle les lutins de Noël " Dragon de feu"
+SUMMARY:Spectacle de Noël à Écuelles : les Lutins de Noël présentent 
+ « Dragon de feu »
 LOCATION:Place de l'Eglise à Ecuelles\, Moret-Loing-et-Orvanne
-DESCRIPTION:Horaires : 17h30 (spectacle à 18h30)\n\nSpectacle familial sur
-  le thème de Noël mettant en scène des lutins et un dragon de feu.\n\nO
- rganisateur : https://www.ccmsl.fr/actu-et-agendas/agenda.html#2026-12-12-
- spectacleleslutinsdenoeldragondefeu\n\nFiche : https://fontainebleaulive.f
- r/evenements/spectacle-les-lutins-de-noel-dragon-de-feu-moret-loing-et-orv
- anne-caf114b4dd/\n\nInformations collectées automatiquement : vérifiez-l
- es auprès de l’organisateur.
-URL:https://fontainebleaulive.fr/evenements/spectacle-les-lutins-de-noel-dr
- agon-de-feu-moret-loing-et-orvanne-caf114b4dd/
+DESCRIPTION:Horaires : 17h30 (animations)\, 18h30 (spectacle)\n\nTarif : Gr
+ atuit\n\nSpectacle familial sur le thème de Noël mettant en scène des l
+ utins et un dragon de feu.\n\nOrganisateur : https://www.ccmsl.fr/actu-et-
+ agendas/agenda.html#2026-12-12-spectacleleslutinsdenoeldragondefeu\n\nFich
+ e : https://fontainebleaulive.fr/evenements/spectacle-de-noel-a-ecuelles-l
+ es-lutins-de-noel-presentent-d-moret-loing-et-orvanne-caf114b4dd/\n\nInfor
+ mations collectées automatiquement : vérifiez-les auprès de l’organis
+ ateur.
+URL:https://fontainebleaulive.fr/evenements/spectacle-de-noel-a-ecuelles-le
+ s-lutins-de-noel-presentent-d-moret-loing-et-orvanne-caf114b4dd/
 CATEGORIES:Scène & Spectacles
 GEO:48.35339;2.82067
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_598df3a3ec@fontainebleaulive.fr
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Le Bruit qui Pense
+LOCATION:Moret-Loing-et-Orvanne
+DESCRIPTION:Public : Dès 6 ans\n\nAtelier musical participatif pour décou
+ vrir les sons et jouer ensemble\, animé par Mayu Sato et Franck Sibold.\n
+ \nOrganisateur : https://www.ccmsl.fr/actu-et-agendas/agenda.html#2026-12-
+ 16-lebruitquipense\n\nFiche : https://fontainebleaulive.fr/evenements/le-b
+ ruit-qui-pense-moret-loing-et-orvanne-598df3a3ec/\n\nInformations collect
+ ées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/le-bruit-qui-pense-moret-loing-
+ et-orvanne-598df3a3ec/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_2717715ec6@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Marché de Noël
@@ -357,7 +402,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_d3e57063ae@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261223
 SUMMARY:Marché de Noël artisanal de Moret-sur-Loing
@@ -375,8 +420,27 @@ GEO:48.37226;2.81721
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_9b5f6a9e44@fontainebleaulive.fr
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Projection gratuite du film Santa & Cie
+LOCATION:Salle des Amis de Moret\, Moret-Loing-et-Orvanne
+DESCRIPTION:Horaires : 16h30\n\nTarif : Gratuit\n\nProjection gratuite du f
+ ilm Santa & Cie réalisé par Alain Chabat.\n\nOrganisateur : https://more
+ tloingetorvanne.fr/events/noel-moret-loing-et-orvanne-2026/\n\nFiche : htt
+ ps://fontainebleaulive.fr/evenements/projection-gratuite-du-film-santa-et-
+ cie-moret-loing-et-orvanne-9b5f6a9e44/\n\nInformations collectées automat
+ iquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/projection-gratuite-du-film-san
+ ta-et-cie-moret-loing-et-orvanne-9b5f6a9e44/
+CATEGORIES:Scène & Spectacles
+GEO:48.37261;2.8154
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_ee57373bbe@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Marché de Noël "Episy fête Noël"

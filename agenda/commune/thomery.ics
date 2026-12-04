@@ -12,11 +12,11 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_04c64f73cf@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 SUMMARY:Marché de Noël du Château Rosa Bonheur
-LOCATION:Château Rosa Bonheur\, 12 rue Rosa Bonheur\, Thomery\, Thomery
+LOCATION:Château Rosa Bonheur\, Thomery
 DESCRIPTION:Horaires : 2026-12-05 : 10h–19h \; 2026-12-06 : 10h–18h\n\n
  Tarif : Entrée libre\n\nMarché de Noël organisé au sein du château Ro
  sa Bonheur.\n\nOrganisateur : https://www.ccmsl.fr/actu-et-agendas/agenda.
@@ -27,11 +27,12 @@ DESCRIPTION:Horaires : 2026-12-05 : 10h–19h \; 2026-12-06 : 10h–18h\n\n
 URL:https://fontainebleaulive.fr/evenements/marche-de-noel-du-chateau-rosa-
  bonheur-thomery-04c64f73cf/
 CATEGORIES:Culture & Ateliers
+GEO:48.394;2.78514
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_eae639ede3@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Conférence " Lire " le livre dans tous ses états
@@ -49,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_765d7fa7b9@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
 SUMMARY:Marché de Noël de Thomery
@@ -87,7 +88,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_fa55d203f8@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Rayss Bek

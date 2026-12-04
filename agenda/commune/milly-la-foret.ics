@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_cf57824562@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261207
 SUMMARY:Téléthon
@@ -52,7 +52,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_b30114cd44@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Marché de Noël Solidaire
@@ -70,7 +70,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_18062a504e@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:16ᵉ Salon Multi-collections & Bourse au profit du Téléthon
@@ -89,7 +89,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_42fa5cdce0@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Inauguration Exposition photographique : Pour une forêt vivante
@@ -129,7 +129,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_c99987f9d0@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Stage de danse contemporain floorwork – Club Mill’ Danses
@@ -150,7 +150,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_599cf733fe@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Stage de Zumba – Club Mill’ Danses
@@ -189,6 +189,25 @@ CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_a00e6209bb@fontainebleaulive.fr
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Rencontre santé – Atelier « cœur de femmes »
+LOCATION:Maison des associations\, Milly-la-Forêt
+DESCRIPTION:Horaires : De 10h à 12h\n\nTarif : Gratuit\n\nAtelier de sensi
+ bilisation sur une alimentation plus saine et plus durable au quotidien po
+ ur la santé cardiovasculaire.\n\nOrganisateur : https://www.milly-la-fore
+ t.fr/2026/11/06/09-12-26-rencontre-sante-atelier-coeur-de-femmes/\n\nFiche
+  : https://fontainebleaulive.fr/evenements/rencontre-sante-atelier-coeur-d
+ e-femmes-milly-la-foret-a00e6209bb/\n\nInformations collectées automatiqu
+ ement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/rencontre-sante-atelier-coeur-d
+ e-femmes-milly-la-foret-a00e6209bb/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_0a3aa75a31@fontainebleaulive.fr
 DTSTAMP:20261012T000000Z
 DTSTART;VALUE=DATE:20261213
@@ -208,7 +227,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_0b74c618b1@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Stage chorégraphies mythiques – Claude François
@@ -228,7 +247,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_41a291448c@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Stage d’initiation au Heels – Club Mill’ Danses
@@ -247,20 +266,40 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_8772659a96@fontainebleaulive.fr
-DTSTAMP:20261106T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Atelier lanternes – Médiathèque
 LOCATION:Médiathèque du Moustier – 43 rue Langlois\, Milly-la-Forêt
-DESCRIPTION:Horaires : 10h30 à 12h (5-7 ans) / 14h à 16h (8-10 ans)\n\nPu
- blic : 5–10 ans\n\nAtelier créatif pour fabriquer sa propre lanterne de
-  Noël (5-7 ans le matin\, 8-10 ans l'après-midi).\n\nOrganisateur : http
- s://www.milly-la-foret.fr/2026/01/26/16-12-26-atelier-lanternes-mediathequ
- e-2/\n\nFiche : https://fontainebleaulive.fr/evenements/atelier-lanternes-
- mediatheque-milly-la-foret-8772659a96/\n\nInformations collectées automat
- iquement : vérifiez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : 10h30 à 12h (5-7 ans) / 14h à 16h (8-10 ans)\n\nTa
+ rif : Sur inscription\n\nPublic : 5–10 ans\n\nAtelier créatif pour fabr
+ iquer sa propre lanterne de Noël (5-7 ans le matin\, 8-10 ans l'après-mi
+ di).\n\nOrganisateur : https://www.milly-la-foret.fr/2026/01/26/16-12-26-a
+ telier-lanternes-mediatheque-2/\n\nFiche : https://fontainebleaulive.fr/ev
+ enements/atelier-lanternes-mediatheque-milly-la-foret-8772659a96/\n\nInfor
+ mations collectées automatiquement : vérifiez-les auprès de l’organis
+ ateur.
 URL:https://fontainebleaulive.fr/evenements/atelier-lanternes-mediatheque-m
  illy-la-foret-8772659a96/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_6225872f22@fontainebleaulive.fr
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Rencontre santé – Atelier « cœur de femmes »
+LOCATION:Maison des associations\, Milly-la-Forêt
+DESCRIPTION:Horaires : De 10h à 12h\n\nTarif : Gratuit\n\nAtelier d'inform
+ ation sur l'activité physique comme atout pour la santé du cœur chez la
+  femme.\n\nOrganisateur : https://www.milly-la-foret.fr/2026/11/06/16-12-2
+ 6-rencontre-sante-atelier-coeur-de-femmes/\n\nFiche : https://fontaineblea
+ ulive.fr/evenements/rencontre-sante-atelier-coeur-de-femmes-milly-la-foret
+ -6225872f22/\n\nInformations collectées automatiquement : vérifiez-les a
+ uprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/rencontre-sante-atelier-coeur-d
+ e-femmes-milly-la-foret-6225872f22/
 CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -271,13 +310,13 @@ DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Le latin retrouvé – Médiathèque
 LOCATION:Médiathèque de Milly-la-Forêt\, Milly-la-Forêt
-DESCRIPTION:Horaires : De 10h à 12h\n\nAtelier de découverte et lecture d
- e textes latins autour du thème : Virgile\, Énéide 4 – Les tourments 
- de trois grandes déesses.\n\nOrganisateur : https://www.milly-la-foret.fr
- /2026/11/20/05-12-26-le-latin-retrouve-mediatheque/\n\nFiche : https://fon
- tainebleaulive.fr/evenements/le-latin-retrouve-mediatheque-milly-la-foret-
- 9235a96d0e/\n\nInformations collectées automatiquement : vérifiez-les au
- près de l’organisateur.
+DESCRIPTION:Horaires : De 10h à 12h\n\nTarif : Gratuit\n\nAtelier de déco
+ uverte et lecture de textes latins autour du thème : Virgile\, Énéide 4
+  – Les tourments de trois grandes déesses.\n\nOrganisateur : https://ww
+ w.milly-la-foret.fr/2026/11/20/05-12-26-le-latin-retrouve-mediatheque/\n\n
+ Fiche : https://fontainebleaulive.fr/evenements/le-latin-retrouve-mediathe
+ que-milly-la-foret-9235a96d0e/\n\nInformations collectées automatiquement
+  : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/le-latin-retrouve-mediatheque-m
  illy-la-foret-9235a96d0e/
 CATEGORIES:Culture & Ateliers
@@ -310,13 +349,13 @@ DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Le latin retrouvé – Médiathèque
 LOCATION:Médiathèque de Milly-la-Forêt\, Milly-la-Forêt
-DESCRIPTION:Horaires : De 10h à 12h\n\nAtelier de découverte et lecture d
- e textes latins autour du thème : Tacite\, Annales 1 – D’Auguste à T
- ibère.\n\nOrganisateur : https://www.milly-la-foret.fr/2026/11/20/05-12-2
- 6-le-latin-retrouve-mediatheque/\n\nFiche : https://fontainebleaulive.fr/e
- venements/le-latin-retrouve-mediatheque-milly-la-foret-e5b13a67b8/\n\nInfo
- rmations collectées automatiquement : vérifiez-les auprès de l’organi
- sateur.
+DESCRIPTION:Horaires : De 10h à 12h\n\nTarif : Gratuit\n\nAtelier de déco
+ uverte et lecture de textes latins autour du thème : Tacite\, Annales 1 
+ – D’Auguste à Tibère.\n\nOrganisateur : https://www.milly-la-foret.f
+ r/2026/11/20/05-12-26-le-latin-retrouve-mediatheque/\n\nFiche : https://fo
+ ntainebleaulive.fr/evenements/le-latin-retrouve-mediatheque-milly-la-foret
+ -e5b13a67b8/\n\nInformations collectées automatiquement : vérifiez-les a
+ uprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/le-latin-retrouve-mediatheque-m
  illy-la-foret-e5b13a67b8/
 CATEGORIES:Culture & Ateliers
@@ -329,13 +368,13 @@ DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Le latin retrouvé – Médiathèque
 LOCATION:Médiathèque de Milly-la-Forêt\, Milly-la-Forêt
-DESCRIPTION:Horaires : De 10h à 12h\n\nAtelier de découverte et lecture d
- e textes latins autour du thème : Tacite\, Annales 2 – Fin de Livie et 
- de Tibère.\n\nOrganisateur : https://www.milly-la-foret.fr/2026/11/20/05-
- 12-26-le-latin-retrouve-mediatheque/\n\nFiche : https://fontainebleaulive.
- fr/evenements/le-latin-retrouve-mediatheque-milly-la-foret-240c082ac1/\n\n
- Informations collectées automatiquement : vérifiez-les auprès de l’or
- ganisateur.
+DESCRIPTION:Horaires : De 10h à 12h\n\nTarif : Gratuit\n\nAtelier de déco
+ uverte et lecture de textes latins autour du thème : Tacite\, Annales 2 
+ – Fin de Livie et de Tibère.\n\nOrganisateur : https://www.milly-la-for
+ et.fr/2026/11/20/05-12-26-le-latin-retrouve-mediatheque/\n\nFiche : https:
+ //fontainebleaulive.fr/evenements/le-latin-retrouve-mediatheque-milly-la-f
+ oret-240c082ac1/\n\nInformations collectées automatiquement : vérifiez-l
+ es auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/le-latin-retrouve-mediatheque-m
  illy-la-foret-240c082ac1/
 CATEGORIES:Culture & Ateliers
