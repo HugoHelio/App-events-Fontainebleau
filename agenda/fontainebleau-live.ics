@@ -74,7 +74,8 @@ DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 SUMMARY:Marché de Noël : soutenez les projets des élèves de l’école 
  Alexandre Chevrier
-LOCATION:Maison des associations\, Moret-Loing-et-Orvanne
+LOCATION:Maison des Associations\, 25 Ter rue du Port (Veneux-Les Sablons)\
+ , Moret-Loing-et-Orvanne
 DESCRIPTION:Horaires : 10h à 18h\n\nTarif : gratuit\n\nStand solidaire des
   élèves de CM1 proposant des gâteaux\, créations et décorations de No
  ël au profit de leur classe découverte.\n\nOrganisateur : https://moretl
@@ -169,8 +170,8 @@ DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:16ᵉ Salon Multi-collections & Bourse au profit du Téléthon
-LOCATION:Maison des Associations & Gymnase (rue de l'Hermite)\, Milly-la-Fo
- rêt
+LOCATION:Maison des Associations – 1\, rue du Colonel Arnaud Beltrame\, M
+ illy-la-Forêt
 DESCRIPTION:Horaires : 10h00–17h00\n\nTarif : Entrée libre\n\nSalon mult
  i-collections et bourse organisés au profit du Téléthon.\n\nOrganisateu
  r : https://brocabrac.fr/91/milly-la-foret/\n\nFiche : https://fontaineble
@@ -180,6 +181,7 @@ DESCRIPTION:Horaires : 10h00–17h00\n\nTarif : Entrée libre\n\nSalon mult
 URL:https://fontainebleaulive.fr/evenements/16-salon-multi-collections-et-b
  ourse-au-profit-du-telethon-milly-la-foret-18062a504e/
 CATEGORIES:Culture & Ateliers
+GEO:48.40105;2.46633
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -340,7 +342,8 @@ DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Inauguration Exposition photographique : Pour une forêt vivante
-LOCATION:Espace culturel Paul Bédu\, Milly-la-Forêt
+LOCATION:Espace culturel Paul Bédu – 8 bis rue Farnault\, Milly-la-Forê
+ t\, Milly-la-Forêt
 DESCRIPTION:Horaires : à 11h\n\nTarif : Entrée libre\n\nVernissage de l'e
  xposition photographique consacrée à la faune sauvage de la forêt de Fo
  ntainebleau.\n\nOrganisateur : https://www.milly-la-foret.fr/2026/11/10/06
@@ -1551,6 +1554,30 @@ GEO:48.54257;2.63584
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_27a2f68fb8@fontainebleaulive.fr
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Les Coquettes - Nouveau Spectacle
+LOCATION:L'Escale\, Melun
+DESCRIPTION:Tarif : De 29 € à 39\,40 €\n\nLes CoquettesEn tournée Et 
+ si la joie n’était pas qu’un sentiment mais un acte de résistance ? 
+ Et s’il ne nous restait plus que ça ? Comment on fait pour continuer à
+  cultiver sa joie quand elle est la première à se faire la malle quand r
+ ien ne va ? Avec ce nouveau spectacle musical\, on cherche ensemble le che
+ min vers la joie collective. Pas pour fuir le monde Ni pour le sauver Mais
+  plutôt pour le…\n\nOrganisateur : https://www.fnacspectacles.com/artis
+ t/les-coquettes/les-coquettes-nouveau-spectacle-tournee-4139277/\n\nFiche 
+ : https://fontainebleaulive.fr/evenements/les-coquettes-nouveau-spectacle-
+ melun-27a2f68fb8/\n\nInformations collectées automatiquement : vérifiez-
+ les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/les-coquettes-nouveau-spectacle
+ -melun-27a2f68fb8/
+CATEGORIES:Scène & Spectacles
+GEO:48.5296;2.66378
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_0817cd9c12@fontainebleaulive.fr
 DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261212
@@ -1628,6 +1655,26 @@ GEO:48.44505;2.60615
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_99443a33d4@fontainebleaulive.fr
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Marché de Noël de Noisy-sur-École
+LOCATION:Parvis de la mairie\, Noisy-sur-École
+DESCRIPTION:Horaires : 16:00 — 21:00\n\nTarif : Gratuit.\n\nPremier march
+ é de Noël de Noisy-sur-École\, en plein air sur le parvis de la mairie 
+ : artisans\, producteurs et créateurs locaux\, huîtres\, vin chaud et do
+ uceurs\, et la visite du Père Noël.\n\nOrganisateur : https://noisyenfet
+ e.fr/agenda.php\n\nFiche : https://fontainebleaulive.fr/evenements/marche-
+ de-noel-de-noisy-sur-ecole-99443a33d4/\n\nInformations collectées automat
+ iquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/marche-de-noel-de-noisy-sur-eco
+ le-99443a33d4/
+CATEGORIES:Culture & Ateliers
+GEO:48.37346;2.49595
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_765d7fa7b9@fontainebleaulive.fr
 DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261212
@@ -1680,24 +1727,6 @@ DESCRIPTION:Tarif : Accès libre.\n\nDécouvrez le marché de Noël dans le
  organisateur.
 URL:https://fontainebleaulive.fr/evenements/marche-de-noel-du-12-au-13-dece
  mbre-2026-barbizon-6d56ffe688/
-CATEGORIES:Culture & Ateliers
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:EVT_99443a33d4@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Marché de Noël du 12 décembre
-LOCATION:Mairie de Noisy-Sur-Ecole\, Noisy-sur-École
-DESCRIPTION:Horaires : 16:00 — 21:00\n\nTarif : Gratuit.\n\nVenez découv
- rir les stands et l'ambiance festive du marché de Noël à Noisy-sur-Éco
- le.\n\nOrganisateur : https://noisyenfete.fr/agenda.php\n\nFiche : https:/
- /fontainebleaulive.fr/evenements/marche-de-noel-du-12-decembre-noisy-sur-e
- cole-99443a33d4/\n\nInformations collectées automatiquement : vérifiez-l
- es auprès de l’organisateur.
-URL:https://fontainebleaulive.fr/evenements/marche-de-noel-du-12-decembre-n
- oisy-sur-ecole-99443a33d4/
 CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2888,6 +2917,24 @@ GEO:48.54238;2.67597
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_9235a96d0e@fontainebleaulive.fr
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Le latin retrouvé – Médiathèque
+LOCATION:Médiathèque de Milly-la-Forêt\, Milly-la-Forêt
+DESCRIPTION:Horaires : 10h à 12h\n\nRencontre autour de la lecture de text
+ es latins (Virgile\, Énéide).\n\nOrganisateur : https://www.milly-la-for
+ et.fr/2026/11/20/19-12-26-le-latin-retrouve-mediatheque/\n\nFiche : https:
+ //fontainebleaulive.fr/evenements/le-latin-retrouve-mediatheque-milly-la-f
+ oret-9235a96d0e/\n\nInformations collectées automatiquement : vérifiez-l
+ es auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/le-latin-retrouve-mediatheque-m
+ illy-la-foret-9235a96d0e/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_73c768adc2@fontainebleaulive.fr
 DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261219
@@ -3945,18 +3992,18 @@ DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:The Music of Hans Zimmer & Others - A Celebration of Film Music
 LOCATION:L'Escale\, Melun
-DESCRIPTION:Horaires : 20h00\n\nTarif : À partir de 49\,99 €\n\nThe Musi
- c of Hans Zimmer & Others – A Celebration of Film Music« Le Roi Lion »
-  \, « Dune »\, « Pirates des Caraïbes »\, « Gladiator »\, « The Da
- rk Knight »\, « Man of Steel »\, « Spiderman »\, « Inception »\, «
-  Interstellar »\, « Dunkerque » et plus encore … !Hans Zimmer est rec
- onnu mondialement comme l’un des talents musicaux les plus innovants d
- ’Hollywood. Aucun autre compositeur n’a autant influencé le…\n\nOrg
- anisateur : https://www.fnacspectacles.com/artist/themusicofhanszimmerothe
- rs/the-music-of-hans-zimmer-a-symphonic-experience-3617700/\n\nFiche : htt
- ps://fontainebleaulive.fr/evenements/the-music-of-hans-zimmer-et-others-a-
- celebration-of-film-mus-melun-52e67e12f3/\n\nInformations collectées auto
- matiquement : vérifiez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : 20h00\n\nTarif : De 49\,99 € à 79\,99 €\n\nThe 
+ Music of Hans Zimmer & Others – A Celebration of Film Music« Le Roi Lio
+ n » \, « Dune »\, « Pirates des Caraïbes »\, « Gladiator »\, « Th
+ e Dark Knight »\, « Man of Steel »\, « Spiderman »\, « Inception »\
+ , « Interstellar »\, « Dunkerque » et plus encore … !Hans Zimmer est
+  reconnu mondialement comme l’un des talents musicaux les plus innovants
+  d’Hollywood. Aucun autre compositeur n’a autant influencé le…\n\nO
+ rganisateur : https://www.fnacspectacles.com/artist/themusicofhanszimmerot
+ hers/the-music-of-hans-zimmer-a-symphonic-experience-3617700/\n\nFiche : h
+ ttps://fontainebleaulive.fr/evenements/the-music-of-hans-zimmer-et-others-
+ a-celebration-of-film-mus-melun-52e67e12f3/\n\nInformations collectées au
+ tomatiquement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/the-music-of-hans-zimmer-et-oth
  ers-a-celebration-of-film-mus-melun-52e67e12f3/
 CATEGORIES:Scène & Spectacles
@@ -4008,6 +4055,24 @@ URL:https://fontainebleaulive.fr/evenements/danse-classique-victoria-dauber
  ville-classique-un-ballet-pas-dammarie-les-lys-75c25ef44a/
 CATEGORIES:Scène & Spectacles
 GEO:48.5185;2.62419
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_e5b13a67b8@fontainebleaulive.fr
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Le latin retrouvé – Médiathèque
+LOCATION:Médiathèque de Milly-la-Forêt\, Milly-la-Forêt
+DESCRIPTION:Horaires : 10h à 12h\n\nRencontre autour de la lecture de text
+ es latins (Tacite\, Annales 1).\n\nOrganisateur : https://www.milly-la-for
+ et.fr/2026/11/20/16-01-27-le-latin-retrouve-mediatheque/\n\nFiche : https:
+ //fontainebleaulive.fr/evenements/le-latin-retrouve-mediatheque-milly-la-f
+ oret-e5b13a67b8/\n\nInformations collectées automatiquement : vérifiez-l
+ es auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/le-latin-retrouve-mediatheque-m
+ illy-la-foret-e5b13a67b8/
+CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4618,6 +4683,24 @@ URL:https://fontainebleaulive.fr/evenements/dirty-dancing-le-tribute-melun-
  26c11ea4a7/
 CATEGORIES:Scène & Spectacles
 GEO:48.5296;2.66378
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_240c082ac1@fontainebleaulive.fr
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Le latin retrouvé – Médiathèque
+LOCATION:Médiathèque de Milly-la-Forêt\, Milly-la-Forêt
+DESCRIPTION:Horaires : 10h à 12h\n\nRencontre autour de la lecture de text
+ es latins (Tacite\, Annales 2).\n\nOrganisateur : https://www.milly-la-for
+ et.fr/2026/11/20/30-01-27-le-latin-retrouve-mediatheque/\n\nFiche : https:
+ //fontainebleaulive.fr/evenements/le-latin-retrouve-mediatheque-milly-la-f
+ oret-240c082ac1/\n\nInformations collectées automatiquement : vérifiez-l
+ es auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/le-latin-retrouve-mediatheque-m
+ illy-la-foret-240c082ac1/
+CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5270,10 +5353,11 @@ LOCATION:Théâtre municipal de Fontainebleau\, 9 rue Denecourt\, Fontaineb
 DESCRIPTION:Horaires : 9h\, 9h30\, 10h\, 11h\, 13h\, 14h\, 15h\, 17h\, 19h\
  , 20h\n\nTarif : Variable selon le spectacle\n\nFestival dédié aux arts 
  de l'opéra se déroulant à Fontainebleau.\n\nOrganisateur : https://www.
- fontainebleau.fr/\n\nFiche : https://fontainebleaulive.fr/evenements/le-fe
- stival-des-arts-de-l-opera-a-fontainebleau-cadences-lib-e5052a9be3/\n\nInf
- ormations collectées automatiquement : vérifiez-les auprès de l’organ
- isateur.
+ fontainebleau.fr/index.php?id=133&no_cache=1&L=0&tx_news_pi1%5Bnews%5D=572
+ 1&cHash=e8e04970cb97ff7aaf9e4e15b64dcbbb\n\nFiche : https://fontainebleaul
+ ive.fr/evenements/le-festival-des-arts-de-l-opera-a-fontainebleau-cadences
+ -lib-e5052a9be3/\n\nInformations collectées automatiquement : vérifiez-l
+ es auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/le-festival-des-arts-de-l-opera
  -a-fontainebleau-cadences-lib-e5052a9be3/
 CATEGORIES:Scène & Spectacles

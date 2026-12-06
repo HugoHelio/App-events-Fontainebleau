@@ -74,7 +74,8 @@ DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 SUMMARY:Marché de Noël : soutenez les projets des élèves de l’école 
  Alexandre Chevrier
-LOCATION:Maison des associations\, Moret-Loing-et-Orvanne
+LOCATION:Maison des Associations\, 25 Ter rue du Port (Veneux-Les Sablons)\
+ , Moret-Loing-et-Orvanne
 DESCRIPTION:Horaires : 10h à 18h\n\nTarif : gratuit\n\nStand solidaire des
   élèves de CM1 proposant des gâteaux\, créations et décorations de No
  ël au profit de leur classe découverte.\n\nOrganisateur : https://moretl
@@ -169,8 +170,8 @@ DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:16ᵉ Salon Multi-collections & Bourse au profit du Téléthon
-LOCATION:Maison des Associations & Gymnase (rue de l'Hermite)\, Milly-la-Fo
- rêt
+LOCATION:Maison des Associations – 1\, rue du Colonel Arnaud Beltrame\, M
+ illy-la-Forêt
 DESCRIPTION:Horaires : 10h00–17h00\n\nTarif : Entrée libre\n\nSalon mult
  i-collections et bourse organisés au profit du Téléthon.\n\nOrganisateu
  r : https://brocabrac.fr/91/milly-la-foret/\n\nFiche : https://fontaineble
@@ -180,6 +181,7 @@ DESCRIPTION:Horaires : 10h00–17h00\n\nTarif : Entrée libre\n\nSalon mult
 URL:https://fontainebleaulive.fr/evenements/16-salon-multi-collections-et-b
  ourse-au-profit-du-telethon-milly-la-foret-18062a504e/
 CATEGORIES:Culture & Ateliers
+GEO:48.40105;2.46633
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -245,7 +247,8 @@ DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Inauguration Exposition photographique : Pour une forêt vivante
-LOCATION:Espace culturel Paul Bédu\, Milly-la-Forêt
+LOCATION:Espace culturel Paul Bédu – 8 bis rue Farnault\, Milly-la-Forê
+ t\, Milly-la-Forêt
 DESCRIPTION:Horaires : à 11h\n\nTarif : Entrée libre\n\nVernissage de l'e
  xposition photographique consacrée à la faune sauvage de la forêt de Fo
  ntainebleau.\n\nOrganisateur : https://www.milly-la-foret.fr/2026/11/10/06
@@ -880,6 +883,26 @@ GEO:48.44505;2.60615
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_99443a33d4@fontainebleaulive.fr
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Marché de Noël de Noisy-sur-École
+LOCATION:Parvis de la mairie\, Noisy-sur-École
+DESCRIPTION:Horaires : 16:00 — 21:00\n\nTarif : Gratuit.\n\nPremier march
+ é de Noël de Noisy-sur-École\, en plein air sur le parvis de la mairie 
+ : artisans\, producteurs et créateurs locaux\, huîtres\, vin chaud et do
+ uceurs\, et la visite du Père Noël.\n\nOrganisateur : https://noisyenfet
+ e.fr/agenda.php\n\nFiche : https://fontainebleaulive.fr/evenements/marche-
+ de-noel-de-noisy-sur-ecole-99443a33d4/\n\nInformations collectées automat
+ iquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/marche-de-noel-de-noisy-sur-eco
+ le-99443a33d4/
+CATEGORIES:Culture & Ateliers
+GEO:48.37346;2.49595
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_765d7fa7b9@fontainebleaulive.fr
 DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261212
@@ -932,24 +955,6 @@ DESCRIPTION:Tarif : Accès libre.\n\nDécouvrez le marché de Noël dans le
  organisateur.
 URL:https://fontainebleaulive.fr/evenements/marche-de-noel-du-12-au-13-dece
  mbre-2026-barbizon-6d56ffe688/
-CATEGORIES:Culture & Ateliers
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:EVT_99443a33d4@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Marché de Noël du 12 décembre
-LOCATION:Mairie de Noisy-Sur-Ecole\, Noisy-sur-École
-DESCRIPTION:Horaires : 16:00 — 21:00\n\nTarif : Gratuit.\n\nVenez découv
- rir les stands et l'ambiance festive du marché de Noël à Noisy-sur-Éco
- le.\n\nOrganisateur : https://noisyenfete.fr/agenda.php\n\nFiche : https:/
- /fontainebleaulive.fr/evenements/marche-de-noel-du-12-decembre-noisy-sur-e
- cole-99443a33d4/\n\nInformations collectées automatiquement : vérifiez-l
- es auprès de l’organisateur.
-URL:https://fontainebleaulive.fr/evenements/marche-de-noel-du-12-decembre-n
- oisy-sur-ecole-99443a33d4/
 CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1514,6 +1519,24 @@ GEO:48.54238;2.67597
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_9235a96d0e@fontainebleaulive.fr
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Le latin retrouvé – Médiathèque
+LOCATION:Médiathèque de Milly-la-Forêt\, Milly-la-Forêt
+DESCRIPTION:Horaires : 10h à 12h\n\nRencontre autour de la lecture de text
+ es latins (Virgile\, Énéide).\n\nOrganisateur : https://www.milly-la-for
+ et.fr/2026/11/20/19-12-26-le-latin-retrouve-mediatheque/\n\nFiche : https:
+ //fontainebleaulive.fr/evenements/le-latin-retrouve-mediatheque-milly-la-f
+ oret-9235a96d0e/\n\nInformations collectées automatiquement : vérifiez-l
+ es auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/le-latin-retrouve-mediatheque-m
+ illy-la-foret-9235a96d0e/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_73c768adc2@fontainebleaulive.fr
 DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261219
@@ -1971,6 +1994,24 @@ CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_e5b13a67b8@fontainebleaulive.fr
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Le latin retrouvé – Médiathèque
+LOCATION:Médiathèque de Milly-la-Forêt\, Milly-la-Forêt
+DESCRIPTION:Horaires : 10h à 12h\n\nRencontre autour de la lecture de text
+ es latins (Tacite\, Annales 1).\n\nOrganisateur : https://www.milly-la-for
+ et.fr/2026/11/20/16-01-27-le-latin-retrouve-mediatheque/\n\nFiche : https:
+ //fontainebleaulive.fr/evenements/le-latin-retrouve-mediatheque-milly-la-f
+ oret-e5b13a67b8/\n\nInformations collectées automatiquement : vérifiez-l
+ es auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/le-latin-retrouve-mediatheque-m
+ illy-la-foret-e5b13a67b8/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_6d309d70b5@fontainebleaulive.fr
 DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20270116
@@ -2121,6 +2162,24 @@ DESCRIPTION:Horaires : De 11h00 à 19h00\n\nTarif : Gratuit\n\nExposition d
  rifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/exposition-de-peinture-edmond-v
  erstraeten-peintre-luministe-barbizon-d47f7fe9f6/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_240c082ac1@fontainebleaulive.fr
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Le latin retrouvé – Médiathèque
+LOCATION:Médiathèque de Milly-la-Forêt\, Milly-la-Forêt
+DESCRIPTION:Horaires : 10h à 12h\n\nRencontre autour de la lecture de text
+ es latins (Tacite\, Annales 2).\n\nOrganisateur : https://www.milly-la-for
+ et.fr/2026/11/20/30-01-27-le-latin-retrouve-mediatheque/\n\nFiche : https:
+ //fontainebleaulive.fr/evenements/le-latin-retrouve-mediatheque-milly-la-f
+ oret-240c082ac1/\n\nInformations collectées automatiquement : vérifiez-l
+ es auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/le-latin-retrouve-mediatheque-m
+ illy-la-foret-240c082ac1/
 CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
