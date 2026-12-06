@@ -261,6 +261,16 @@
       "maxFollow": 4,
       "keep": "no[eë]l|nativit[eé]|veill[eé]e|minuit",
       "note": "Added 19/11 (project lead: Christmas without the Christmas Eve mass times is a pity). The parishes of Fontainebleau, Avon and the villages around publish their Christmas masses here in December (page « horaires des messes » and Christmas news articles). Only Christmas dates are kept (`keep`): the weekly masses are recurring, not outings (decision of 20/09). robots.txt allows everything (Crawl-delay 10; at most 6 pages read per run). Messes.info has the same times but is not ours to copy."
+    },
+    {
+      "id": "noisy-en-fete",
+      "name": "Noisy en Fête (association, Noisy-sur-École)",
+      "type": "page",
+      "urls": [
+        "https://noisyenfete.fr/agenda.php"
+      ],
+      "city": "Noisy-sur-École",
+      "note": "Added 06/12: the association wrote to us to announce its first Christmas market (12/12/2026, 16h-21h, parvis de la mairie). The agenda page gives date, hours and place in plain HTML (PHP site); robots.txt only disallows /admin/, /includes/, /vendor/. The posters sent by e-mail are not used (no images on event pages)."
     }
   ]
 }
