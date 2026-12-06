@@ -12,12 +12,12 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_a0096844bf@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Marché de Noël de Bourron-Marlotte
 LOCATION:Espace Jean Renoir\, Bourron-Marlotte
-DESCRIPTION:Horaires : 10h00–18h59\n\nTarif : Gratuit\n\nAnimations festi
+DESCRIPTION:Horaires : 10h00–18h00\n\nTarif : Gratuit\n\nAnimations festi
  ves et stands de créateurs au marché de Noël de Bourron-Marlotte.\n\nOr
  ganisateur : https://bourronmarlotte.fr/agenda/marche-de-noel/\n\nFiche : 
  https://fontainebleaulive.fr/evenements/marche-de-noel-de-bourron-marlotte
@@ -30,7 +30,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_56ab579a68@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Atelier "Les Petites Mains du Patrimoine – Petites mains\, grande
@@ -54,19 +54,37 @@ UID:EVT_3484645f8a@fontainebleaulive.fr
 DTSTAMP:20261128T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-SUMMARY:Balade à la Mare aux Fées et ses environs
+SUMMARY:Balade guidée « À la Mare aux Fées et ses environs »
 LOCATION:Site naturel de la Mare aux Fées\, forêt de Fontainebleau\, Bour
  ron-Marlotte
-DESCRIPTION:Horaires : 14h30–16h00\n\nTarif : Gratuit ou adhésion\n\nBal
- ade découverte botanique et artistique sur les traces des peintres de Bar
- bizon et Marlotte.\n\nOrganisateur : https://www.aaff.fr/event/balade-a-la
- -mare-aux-fees-et-ses-environs/\n\nFiche : https://fontainebleaulive.fr/ev
- enements/balade-a-la-mare-aux-fees-et-ses-environs-bourron-marlotte-348464
- 5f8a/\n\nInformations collectées automatiquement : vérifiez-les auprès 
- de l’organisateur.
-URL:https://fontainebleaulive.fr/evenements/balade-a-la-mare-aux-fees-et-se
- s-environs-bourron-marlotte-3484645f8a/
+DESCRIPTION:Horaires : 14h30 à 16h00\n\nTarif : Gratuit\n\nBalade découve
+ rte botanique et artistique sur les traces des peintres de Barbizon et Mar
+ lotte.\n\nOrganisateur : https://www.aaff.fr/event/balade-a-la-mare-aux-fe
+ es-et-ses-environs/\n\nFiche : https://fontainebleaulive.fr/evenements/bal
+ ade-guidee-a-la-mare-aux-fees-et-ses-environs-bourron-marlotte-3484645f8a/
+ \n\nInformations collectées automatiquement : vérifiez-les auprès de l
+ ’organisateur.
+URL:https://fontainebleaulive.fr/evenements/balade-guidee-a-la-mare-aux-fee
+ s-et-ses-environs-bourron-marlotte-3484645f8a/
 CATEGORIES:Nature & Environnement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_ef027ac84f@fontainebleaulive.fr
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Marché de Noël du 11 au 13 et du 18 au 23 décembre
+LOCATION:Bourron-Marlotte\, Bourron-Marlotte
+DESCRIPTION:Tarif : Gratuit.\n\nUn marché traditionnel pour célébrer les
+  fêtes de fin d'année.\n\nOrganisateur : https://www.fontainebleau-touri
+ sme.com/fr/fiche/8050980/marche-de-noel-du-11-au-13-et-du-18-au-23-decembr
+ e/\n\nFiche : https://fontainebleaulive.fr/evenements/marche-de-noel-du-11
+ -au-13-et-du-18-au-23-decembre-bourron-marlotte-ef027ac84f/\n\nInformation
+ s collectées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/marche-de-noel-du-11-au-13-et-d
+ u-18-au-23-decembre-bourron-marlotte-ef027ac84f/
+CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -87,8 +105,44 @@ CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_755fe6e98c@fontainebleaulive.fr
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Marché de Noël du 11 au 13 et du 18 au 23 décembre
+LOCATION:Bourron-Marlotte\, Bourron-Marlotte
+DESCRIPTION:Tarif : Gratuit.\n\nUn marché traditionnel pour célébrer les
+  fêtes de fin d'année.\n\nOrganisateur : https://www.fontainebleau-touri
+ sme.com/fr/fiche/8050980/marche-de-noel-du-11-au-13-et-du-18-au-23-decembr
+ e/\n\nFiche : https://fontainebleaulive.fr/evenements/marche-de-noel-du-11
+ -au-13-et-du-18-au-23-decembre-bourron-marlotte-755fe6e98c/\n\nInformation
+ s collectées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/marche-de-noel-du-11-au-13-et-d
+ u-18-au-23-decembre-bourron-marlotte-755fe6e98c/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_29ec5e3127@fontainebleaulive.fr
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Marché de Noël du 11 au 13 et du 18 au 23 décembre
+LOCATION:Bourron-Marlotte\, Bourron-Marlotte
+DESCRIPTION:Tarif : Gratuit.\n\nUn marché traditionnel pour célébrer les
+  fêtes de fin d'année.\n\nOrganisateur : https://www.fontainebleau-touri
+ sme.com/fr/fiche/8050980/marche-de-noel-du-11-au-13-et-du-18-au-23-decembr
+ e/\n\nFiche : https://fontainebleaulive.fr/evenements/marche-de-noel-du-11
+ -au-13-et-du-18-au-23-decembre-bourron-marlotte-29ec5e3127/\n\nInformation
+ s collectées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/marche-de-noel-du-11-au-13-et-d
+ u-18-au-23-decembre-bourron-marlotte-29ec5e3127/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_13c90b10a5@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Atelier "Les Petites Mains du Patrimoine – Petites mains\, grande
@@ -104,23 +158,6 @@ DESCRIPTION:Tarif : Enfant : 20 €. Enfants de 5 à 12 ans. 5 € par enfa
   automatiquement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/atelier-les-petites-mains-du-pa
  trimoine-petites-mains-grande-bourron-marlotte-13c90b10a5/
-CATEGORIES:Culture & Ateliers
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:EVT_7b73c182c1@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261224
-SUMMARY:Marché de Noël
-LOCATION:Bourron-Marlotte\, Bourron-Marlotte
-DESCRIPTION:Tarif : Gratuit.\n\nMarché de Noël organisé à Bourron-Marlo
- tte.\n\nOrganisateur : https://www.fontainebleau-tourisme.com/fr/fiche/805
- 0980/marche-de-noel/\n\nFiche : https://fontainebleaulive.fr/evenements/ma
- rche-de-noel-bourron-marlotte-7b73c182c1/\n\nInformations collectées auto
- matiquement : vérifiez-les auprès de l’organisateur.
-URL:https://fontainebleaulive.fr/evenements/marche-de-noel-bourron-marlotte
- -7b73c182c1/
 CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT

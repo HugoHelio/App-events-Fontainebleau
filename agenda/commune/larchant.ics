@@ -3,11 +3,30 @@ VERSION:2.0
 PRODID:-//Fontainebleau Live//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:larchant · Fontainebleau Live
+X-WR-CALNAME:Larchant · Fontainebleau Live
 X-WR-CALDESC:Sport\, culture et nature autour de Fontainebleau. Mis à jour
   automatiquement : vérifiez auprès de l’organisateur avant de vous dé
  placer.
 X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:EVT_91a27e9454@fontainebleaulive.fr
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Rando-resto — Fontainebleau
+LOCATION:Départ du parcours « Circuit autour de Larchant »\, Larchant
+DESCRIPTION:Rando facile en petit groupe\, puis déjeuner ensemble au resta
+ urant. 8 places : 4 femmes et 4 hommes. Inscription gratuite\, chacun paie
+  son repas.\n\nOrganisateur : https://openagenda.com/randodate/events/rand
+ o-resto-fontainebleau-119500\n\nFiche : https://fontainebleaulive.fr/evene
+ ments/rando-resto-fontainebleau-larchant-91a27e9454/\n\nInformations colle
+ ctées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/rando-resto-fontainebleau-larch
+ ant-91a27e9454/
+CATEGORIES:Nature & Environnement
+GEO:48.30348;2.59891
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

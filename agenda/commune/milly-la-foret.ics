@@ -33,7 +33,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_18062a504e@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:16ᵉ Salon Multi-collections & Bourse au profit du Téléthon
@@ -52,7 +52,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_42fa5cdce0@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Inauguration Exposition photographique : Pour une forêt vivante
@@ -77,13 +77,13 @@ DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Run & Bike de Milly-la-Forêt (Téléthon)
 LOCATION:Milly-la-Forêt\, Milly-la-Forêt
-DESCRIPTION:Horaires : Variable selon le départ\n\nTarif : Payant sur insc
- ription\n\nÉpreuve de 16 km en duo alternant course à pied et VTT\, avec
-  une course enfants au profit du Téléthon.\n\nOrganisateur : https://mil
- ly-triathlon-81.webself.net/run--bike-2026\n\nFiche : https://fontaineblea
- ulive.fr/evenements/run-et-bike-de-milly-la-foret-telethon-1bf4d4afed/\n\n
- Informations collectées automatiquement : vérifiez-les auprès de l’or
- ganisateur.
+DESCRIPTION:Horaires : Départs en matinée (selon catégories)\n\nTarif : 
+ Variable selon la catégorie et la course\n\nÉpreuve de 16 km en duo alte
+ rnant course à pied et VTT\, avec une course enfants au profit du Télét
+ hon.\n\nOrganisateur : https://milly-triathlon-81.webself.net/run--bike-20
+ 26\n\nFiche : https://fontainebleaulive.fr/evenements/run-et-bike-de-milly
+ -la-foret-telethon-1bf4d4afed/\n\nInformations collectées automatiquement
+  : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/run-et-bike-de-milly-la-foret-t
  elethon-1bf4d4afed/
 CATEGORIES:Sport & Outdoor
@@ -92,7 +92,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_c99987f9d0@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Stage de danse contemporain floorwork – Club Mill’ Danses
@@ -113,7 +113,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_599cf733fe@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Stage de Zumba – Club Mill’ Danses
@@ -131,7 +131,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_c0ecb39c4c@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Téléthon – Inscriptions bourse aux jouets et à la puéricultur
@@ -153,7 +153,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_a00e6209bb@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Rencontre santé – Atelier « cœur de femmes »
@@ -190,7 +190,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_0b74c618b1@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Stage chorégraphies mythiques – Claude François
@@ -210,7 +210,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_41a291448c@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Stage d’initiation au Heels – Club Mill’ Danses
@@ -229,7 +229,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_8772659a96@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Atelier lanternes – Médiathèque
@@ -249,7 +249,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_6225872f22@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Rencontre santé – Atelier « cœur de femmes »
@@ -267,27 +267,8 @@ CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:EVT_9235a96d0e@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Le latin retrouvé – Médiathèque
-LOCATION:Médiathèque de Milly-la-Forêt\, Milly-la-Forêt
-DESCRIPTION:Horaires : De 10h à 12h\n\nTarif : Gratuit\n\nAtelier de déco
- uverte et lecture de textes latins autour du thème : Virgile\, Énéide 4
-  – Les tourments de trois grandes déesses.\n\nOrganisateur : https://ww
- w.milly-la-foret.fr/2026/11/20/05-12-26-le-latin-retrouve-mediatheque/\n\n
- Fiche : https://fontainebleaulive.fr/evenements/le-latin-retrouve-mediathe
- que-milly-la-foret-9235a96d0e/\n\nInformations collectées automatiquement
-  : vérifiez-les auprès de l’organisateur.
-URL:https://fontainebleaulive.fr/evenements/le-latin-retrouve-mediatheque-m
- illy-la-foret-9235a96d0e/
-CATEGORIES:Culture & Ateliers
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:EVT_2b657dcc25@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Participez au défilé de traîneaux de Noël !
@@ -303,44 +284,6 @@ URL:https://fontainebleaulive.fr/evenements/participez-au-defile-de-trainea
  ux-de-noel-milly-la-foret-2b657dcc25/
 CATEGORIES:Culture & Ateliers
 GEO:48.40274;2.46628
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:EVT_e5b13a67b8@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
-SUMMARY:Le latin retrouvé – Médiathèque
-LOCATION:Médiathèque de Milly-la-Forêt\, Milly-la-Forêt
-DESCRIPTION:Horaires : De 10h à 12h\n\nTarif : Gratuit\n\nAtelier de déco
- uverte et lecture de textes latins autour du thème : Tacite\, Annales 1 
- – D’Auguste à Tibère.\n\nOrganisateur : https://www.milly-la-foret.f
- r/2026/11/20/05-12-26-le-latin-retrouve-mediatheque/\n\nFiche : https://fo
- ntainebleaulive.fr/evenements/le-latin-retrouve-mediatheque-milly-la-foret
- -e5b13a67b8/\n\nInformations collectées automatiquement : vérifiez-les a
- uprès de l’organisateur.
-URL:https://fontainebleaulive.fr/evenements/le-latin-retrouve-mediatheque-m
- illy-la-foret-e5b13a67b8/
-CATEGORIES:Culture & Ateliers
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:EVT_240c082ac1@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
-SUMMARY:Le latin retrouvé – Médiathèque
-LOCATION:Médiathèque de Milly-la-Forêt\, Milly-la-Forêt
-DESCRIPTION:Horaires : De 10h à 12h\n\nTarif : Gratuit\n\nAtelier de déco
- uverte et lecture de textes latins autour du thème : Tacite\, Annales 2 
- – Fin de Livie et de Tibère.\n\nOrganisateur : https://www.milly-la-for
- et.fr/2026/11/20/05-12-26-le-latin-retrouve-mediatheque/\n\nFiche : https:
- //fontainebleaulive.fr/evenements/le-latin-retrouve-mediatheque-milly-la-f
- oret-240c082ac1/\n\nInformations collectées automatiquement : vérifiez-l
- es auprès de l’organisateur.
-URL:https://fontainebleaulive.fr/evenements/le-latin-retrouve-mediatheque-m
- illy-la-foret-240c082ac1/
-CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

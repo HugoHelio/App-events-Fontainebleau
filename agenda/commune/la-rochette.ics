@@ -3,11 +3,30 @@ VERSION:2.0
 PRODID:-//Fontainebleau Live//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:la-rochette · Fontainebleau Live
+X-WR-CALNAME:La Rochette · Fontainebleau Live
 X-WR-CALDESC:Sport\, culture et nature autour de Fontainebleau. Mis à jour
   automatiquement : vérifiez auprès de l’organisateur avant de vous dé
  placer.
 X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:EVT_4697e8841e@fontainebleaulive.fr
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Le Grand Monde du Petit Chat - La Rochette (77)
+LOCATION:école maternelle Henri Matisse\, La Rochette
+DESCRIPTION:Public : Dès 3 ans\n\nEn route pour le voyage poétique d’un
+  petit chat sur une terre pleine de secrets et de surprises\n\nOrganisateu
+ r : https://openagenda.com/rncap/events/le-grand-monde-du-petit-chat-la-ro
+ chette-77\n\nFiche : https://fontainebleaulive.fr/evenements/le-grand-mond
+ e-du-petit-chat-la-rochette-77-4697e8841e/\n\nInformations collectées aut
+ omatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/le-grand-monde-du-petit-chat-la
+ -rochette-77-4697e8841e/
+CATEGORIES:Culture & Ateliers
+GEO:48.52133;2.65798
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

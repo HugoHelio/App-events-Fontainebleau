@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_58d082e087@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Balade moto au profit du Téléthon
@@ -31,7 +31,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_ec52c216a5@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Course et marche solidaires pour le Téléthon
@@ -51,7 +51,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_c9fc3e02bc@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Ronde de capoeira au profit du Téléthon
@@ -75,13 +75,13 @@ DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Run & Bike de Milly-la-Forêt (Téléthon)
 LOCATION:Milly-la-Forêt\, Milly-la-Forêt
-DESCRIPTION:Horaires : Variable selon le départ\n\nTarif : Payant sur insc
- ription\n\nÉpreuve de 16 km en duo alternant course à pied et VTT\, avec
-  une course enfants au profit du Téléthon.\n\nOrganisateur : https://mil
- ly-triathlon-81.webself.net/run--bike-2026\n\nFiche : https://fontaineblea
- ulive.fr/evenements/run-et-bike-de-milly-la-foret-telethon-1bf4d4afed/\n\n
- Informations collectées automatiquement : vérifiez-les auprès de l’or
- ganisateur.
+DESCRIPTION:Horaires : Départs en matinée (selon catégories)\n\nTarif : 
+ Variable selon la catégorie et la course\n\nÉpreuve de 16 km en duo alte
+ rnant course à pied et VTT\, avec une course enfants au profit du Télét
+ hon.\n\nOrganisateur : https://milly-triathlon-81.webself.net/run--bike-20
+ 26\n\nFiche : https://fontainebleaulive.fr/evenements/run-et-bike-de-milly
+ -la-foret-telethon-1bf4d4afed/\n\nInformations collectées automatiquement
+  : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/run-et-bike-de-milly-la-foret-t
  elethon-1bf4d4afed/
 CATEGORIES:Sport & Outdoor
@@ -90,7 +90,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_599cf733fe@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Stage de Zumba – Club Mill’ Danses
@@ -108,7 +108,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_773dc2d1ea@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Les rendez-vous de la Solle – Courses d'obstacle
@@ -146,7 +146,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_87b3976e7c@fontainebleaulive.fr
-DTSTAMP:20261121T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Run and Bike Souvenir John Hochart
@@ -164,7 +164,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_41a291448c@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Stage d’initiation au Heels – Club Mill’ Danses
@@ -183,18 +183,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_6d9b7e1830@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Course de Noël de Samois-sur-Seine (12ᵉ édition)
 LOCATION:Bords de Seine et centre-ville\, Samois-sur-Seine
-DESCRIPTION:Horaires : Matinée\n\nTarif : 10 € (5 km adulte)\, 1 € (co
- urses enfants)\n\nCourse pédestre festive de fin d'année proposant des p
- arcours de 800 m\, 1\,6 km et 5 km au bord de la Seine.\n\nOrganisateur : 
- https://samois-sur-seine.fr/evenement/course-de-noel/\n\nFiche : https://f
- ontainebleaulive.fr/evenements/course-de-noel-de-samois-sur-seine-12-editi
- on-6d9b7e1830/\n\nInformations collectées automatiquement : vérifiez-les
-  auprès de l’organisateur.
+DESCRIPTION:Horaires : 18h00 (départ du 5 km adultes)\n\nTarif : 10 € (5
+  km adulte)\, 1 € (courses et animations jeunes)\n\nCourse pédestre fes
+ tive de fin d'année proposant des parcours de 800 m\, 1\,6 km et 5 km au 
+ bord de la Seine.\n\nOrganisateur : https://samois-sur-seine.fr/evenement/
+ course-de-noel/\n\nFiche : https://fontainebleaulive.fr/evenements/course-
+ de-noel-de-samois-sur-seine-12-edition-6d9b7e1830/\n\nInformations collect
+ ées automatiquement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/course-de-noel-de-samois-sur-se
  ine-12-edition-6d9b7e1830/
 CATEGORIES:Sport & Outdoor
@@ -220,7 +220,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_c6ecc3650f@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261225
 SUMMARY:Spectacle Jeune Public : Dans les Coulisses du Père Noël
@@ -296,24 +296,6 @@ CATEGORIES:Sport & Outdoor
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:EVT_fabc0110e8@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:Initiation à la cuisine sauvage d'hiver
-LOCATION:Forêt de Fontainebleau au départ de Bois-le-Roi\, Bois-le-Roi
-DESCRIPTION:Horaires : Matinée / journée\n\nTarif : Payant\n\nRandonnée 
- botanique guidée avec initiation à la cuisine sauvage d'hiver.\n\nOrgani
- sateur : https://www.econature.fr/\n\nFiche : https://fontainebleaulive.fr
- /evenements/initiation-a-la-cuisine-sauvage-d-hiver-bois-le-roi-fabc0110e8
- /\n\nInformations collectées automatiquement : vérifiez-les auprès de l
- ’organisateur.
-URL:https://fontainebleaulive.fr/evenements/initiation-a-la-cuisine-sauvage
- -d-hiver-bois-le-roi-fabc0110e8/
-CATEGORIES:Sport & Outdoor
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:EVT_b12bb08232@fontainebleaulive.fr
 DTSTAMP:20261112T000000Z
 DTSTART;VALUE=DATE:20270123
@@ -337,18 +319,38 @@ UID:EVT_974a0b9859@fontainebleaulive.fr
 DTSTAMP:20261027T000000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:La Nocturne du Pays de Nemours
+SUMMARY:La Nocturne du Pays de Nemours (5ᵉ édition - Spéciale Néon)
 LOCATION:Stade Intercommunal de Saint-Pierre-lès-Nemours\, Saint-Pierre-l
  ès-Nemours
-DESCRIPTION:Horaires : 19h00\n\nTarif : 10 € à 12 €\n\nTrail nocturne 
- semi-urbain et nature de 11 km traversant la Forêt du Gréau et Nemours.\
- n\nOrganisateur : https://cdr77.fr/\n\nFiche : https://fontainebleaulive.f
- r/evenements/la-nocturne-du-pays-de-nemours-saint-pierre-les-nemours-974a0
- b9859/\n\nInformations collectées automatiquement : vérifiez-les auprès
-  de l’organisateur.
+DESCRIPTION:Horaires : Retrait des dossards dès 17h45\, départ en soirée
+ \n\nTarif : 14 €\n\nTrail nocturne semi-urbain et nature de 11 km traver
+ sant la Forêt du Gréau et Nemours.\n\nOrganisateur : https://cdr77.fr/\n
+ \nFiche : https://fontainebleaulive.fr/evenements/la-nocturne-du-pays-de-n
+ emours-5-edition-speciale-neon-saint-pierre-les-nemours-974a0b9859/\n\nInf
+ ormations collectées automatiquement : vérifiez-les auprès de l’organ
+ isateur.
 URL:https://fontainebleaulive.fr/evenements/la-nocturne-du-pays-de-nemours-
- saint-pierre-les-nemours-974a0b9859/
+ 5-edition-speciale-neon-saint-pierre-les-nemours-974a0b9859/
 CATEGORIES:Sport & Outdoor
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_be58c3ac92@fontainebleaulive.fr
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:Cani Trophy Fontainebleau 2027
+LOCATION:Stade Équestre du Grand Parquet\, Fontainebleau
+DESCRIPTION:Horaires : Départs en vagues à partir de 9h00\n\nTarif : À p
+ artir de 10 €\n\nÉvénement de sports canins et canicross (Canicross\, 
+ CaniVTT\, Canipédicycle\, Canitrail\, Canimarche).\n\nOrganisateur : http
+ s://grandparquetendurance.com/\n\nFiche : https://fontainebleaulive.fr/eve
+ nements/cani-trophy-fontainebleau-2027-be58c3ac92/\n\nInformations collect
+ ées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/cani-trophy-fontainebleau-2027-
+ be58c3ac92/
+CATEGORIES:Sport & Outdoor
+GEO:48.39283;2.67347
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -358,12 +360,13 @@ DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Trail des Carriers (Fontainebleau Outdoor Festival)
 LOCATION:Stade Équestre du Grand Parquet\, Fontainebleau
-DESCRIPTION:Horaires : Départs dès 13h25\n\nTarif : 17 € (TdC15)\, 23 
- € (TdC20)\n\nTrail nature de 15 km et 20 km à travers la forêt\, les G
- orges de Franchard et la Faisanderie.\n\nOrganisateur : https://grandparqu
- etendurance.com/\n\nFiche : https://fontainebleaulive.fr/evenements/trail-
- des-carriers-fontainebleau-outdoor-festival-d042b64d77/\n\nInformations co
- llectées automatiquement : vérifiez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : Départs vers 13h30 - 14h00\n\nTarif : 17 € (14\,8
+  km) à 23 € (20\,5 km)\n\nTrail nature de 15 km et 20 km à travers la 
+ forêt\, les Gorges de Franchard et la Faisanderie.\n\nOrganisateur : http
+ s://grandparquetendurance.com/\n\nFiche : https://fontainebleaulive.fr/eve
+ nements/trail-des-carriers-fontainebleau-outdoor-festival-d042b64d77/\n\nI
+ nformations collectées automatiquement : vérifiez-les auprès de l’org
+ anisateur.
 URL:https://fontainebleaulive.fr/evenements/trail-des-carriers-fontaineblea
  u-outdoor-festival-d042b64d77/
 CATEGORIES:Sport & Outdoor
@@ -394,7 +397,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_2eb6336494@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Initiation à l'escalade de bloc en forêt
@@ -413,7 +416,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_143a5d8345@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Nouveau ! Initiation au jeu de paume
@@ -429,6 +432,26 @@ URL:https://fontainebleaulive.fr/evenements/nouveau-initiation-au-jeu-de-pa
  ume-fontainebleau-143a5d8345/
 CATEGORIES:Sport & Outdoor
 GEO:48.40168;2.70086
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_27ffec68c5@fontainebleaulive.fr
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Fontainebleau l'ouverture (CSO)
+LOCATION:Le Grand Parquet\, Stade Equestre du Grand Parquet Route d'Orléan
+ s\, Fontainebleau\, 77300\, France\, Fontainebleau
+DESCRIPTION:Horaires : Épreuves en journée (dès le matin)\n\nTarif : Ent
+ rée gratuite\n\nConcours de Saut d'obstacles Amateur & Pro au Stade Éque
+ stre du Grand Parquet.\n\nOrganisateur : https://www.grandparquet.com/even
+ t/fontainebleau-louverture/\n\nFiche : https://fontainebleaulive.fr/evenem
+ ents/fontainebleau-l-ouverture-cso-27ffec68c5/\n\nInformations collectées
+  automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/fontainebleau-l-ouverture-cso-2
+ 7ffec68c5/
+CATEGORIES:Sport & Outdoor
+GEO:48.39283;2.67347
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

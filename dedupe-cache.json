@@ -16,6 +16,12 @@
       "reason": "L'une est une exposition patrimoniale et l'autre est une série de concerts.",
       "at": "2026-10-11"
     },
+    "ACT_002|EVT_177c0cb190": {
+      "same": true,
+      "reason": "Même exposition au Château de Fontainebleau sur la même période avec une fiche issue de recherche web.",
+      "at": "2026-12-06",
+      "v": 2
+    },
     "ACT_002|EVT_1cd450b6b9": {
       "same": false,
       "reason": "Une fiche annonce une exposition patrimoniale et l'autre un programme de concerts.",
@@ -507,6 +513,12 @@
       "at": "2026-11-03",
       "v": 2
     },
+    "ACT_022|EVT_c37c4b3bc2": {
+      "same": true,
+      "reason": "Même spectacle immersif de Noël au Château de Blandy-les-Tours, la fiche B étant issue de la recherche web.",
+      "at": "2026-12-06",
+      "v": 2
+    },
     "EVT_01502bfb93|EVT_3764bc5d64": {
       "same": true,
       "reason": "Il s'agit de la même promenade guidée à Larchant le 9 octobre 2026 organisée par l'AAFF.",
@@ -527,6 +539,17 @@
       "reason": "Même promenade guidée à Larchant organisée le même jour et aux mêmes horaires.",
       "at": "2026-10-05"
     },
+    "EVT_01a25fc444|EVT_11b6e2784d": {
+      "same": false,
+      "reason": "Deux expositions de peinture d'artistes différents dans des communes et lieux distincts.",
+      "at": "2026-12-06"
+    },
+    "EVT_01a25fc444|EVT_90244cb0dc": {
+      "same": false,
+      "reason": "Lieux d'exposition différents à Barbizon (La Passerelle des Arts vs La Muse Galerie) et organisateurs distincts.",
+      "at": "2026-12-06",
+      "v": 2
+    },
     "EVT_023370d623|EVT_368d533a60": {
       "same": false,
       "reason": "La fiche A décrit le programme/l'événement général du Rendez-vous de la forme, tandis que la fiche B est une séance spécifique (Dancehall) de ce programme.",
@@ -536,6 +559,16 @@
       "same": false,
       "reason": "La fiche A concerne la journée globale du Téléthon par la mairie, tandis que la fiche B concerne un atelier spécifique (Dancehall) organisé par le FLC.",
       "at": "2026-11-24"
+    },
+    "EVT_02b7305235|EVT_116280168f": {
+      "same": true,
+      "reason": "Même marché de Noël à Veneux-les-Sablons (commune rattachée à Moret-Loing-et-Orvanne).",
+      "at": "2026-12-06"
+    },
+    "EVT_02b7305235|EVT_5bdbb38d9b": {
+      "same": false,
+      "reason": "Marchés de Noël dans deux communes différentes.",
+      "at": "2026-12-06"
     },
     "EVT_0317a64cbc|EVT_fcf3ac200d": {
       "same": true,
@@ -694,6 +727,12 @@
       "same": true,
       "reason": "Il s'agit du même spectacle de clown joué aux mêmes dates à l'Âne Vert Théâtre.",
       "at": "2026-10-21"
+    },
+    "EVT_06994ed697|EVT_73c768adc2": {
+      "same": true,
+      "reason": "Même prestation de visite en petit train du parc et domaine du Château de Fontainebleau avec fiche web.",
+      "at": "2026-12-06",
+      "v": 2
     },
     "EVT_06a1dae273|EVT_a88ff9e678": {
       "same": false,
@@ -1217,6 +1256,11 @@
       "reason": "Deux rando-restos distinctes avec des lieux de départ et parcours différents.",
       "at": "2026-12-02"
     },
+    "EVT_1377caba79|EVT_d57239dcfe": {
+      "same": false,
+      "reason": "Deux événements différents (Le Printemps des Poètes et le Salon de Printemps) sur deux communes différentes.",
+      "at": "2026-12-06"
+    },
     "EVT_13b2cb72ac|EVT_28f83599a6": {
       "same": false,
       "reason": "Deux événements différents dans deux lieux distincts (le Château vs le Jardin des Arts).",
@@ -1400,6 +1444,17 @@
       "reason": "Même Murder Party théâtralisée organisée au Château de Blandy-les-Tours le 31 octobre.",
       "at": "2026-10-31"
     },
+    "EVT_177c0cb190|EVT_47db016fd4": {
+      "same": false,
+      "reason": "L'un est une conférence à Barbizon par Jean Vittet, l'autre est l'exposition elle-même au Château de Fontainebleau.",
+      "at": "2026-12-06"
+    },
+    "EVT_177c0cb190|EVT_5cb728f120": {
+      "same": false,
+      "reason": "L'un est un parcours guidé thématique, l'autre est une exposition temporaire au château.",
+      "at": "2026-12-06",
+      "v": 2
+    },
     "EVT_179cf27a23|EVT_69fdb9ce0a": {
       "same": true,
       "reason": "Même spectacle jeune public « Sous la neige » au Théâtre Municipal le 31 janvier (avec recherche web).",
@@ -1549,6 +1604,12 @@
       "reason": "L'un est une épreuve sportive (Run & Bike) au sein du programme global du Téléthon.",
       "at": "2026-11-12"
     },
+    "EVT_1bf4d4afed|EVT_d3cc8ec4e9": {
+      "same": true,
+      "reason": "Même événement sportif Run & Bike organisé par Milly Triathlon à Milly-la-Forêt.",
+      "at": "2026-12-06",
+      "v": 2
+    },
     "EVT_1cd450b6b9|EVT_5cb728f120": {
       "same": false,
       "reason": "Il s'agit d'une visite guidée d'un côté et d'un événement musical de l'autre.",
@@ -1664,6 +1725,17 @@
       "same": true,
       "reason": "Même visite guidée sur la trace des animaux le même jour à 14h, l'une des fiches provenant de la recherche web.",
       "at": "2026-11-03",
+      "v": 2
+    },
+    "EVT_1e3bc5d7d9|EVT_1e3bc5d7d9": {
+      "same": true,
+      "reason": "Strictement la même fiche et la même visite guidée à la même date.",
+      "at": "2026-12-06"
+    },
+    "EVT_1e3bc5d7d9|EVT_8a280f7a4f": {
+      "same": true,
+      "reason": "Même visite faune aux mêmes dates à Fontainebleau.",
+      "at": "2026-12-06",
       "v": 2
     },
     "EVT_1e5b20088c|EVT_412d65949f": {
@@ -1919,6 +1991,11 @@
       "reason": "Il s'agit de la même excursion bryologique organisée au Mont Andart à la même date et aux mêmes horaires.",
       "at": "2026-10-03"
     },
+    "EVT_29ec5e3127|EVT_6d56ffe688": {
+      "same": false,
+      "reason": "Marchés de Noël dans deux communes différentes (Barbizon vs Bourron-Marlotte).",
+      "at": "2026-12-06"
+    },
     "EVT_2abfc0a126|EVT_3d0681976d": {
       "same": true,
       "reason": "Même brocante mensuelle d'antiquités sur la Place de l'Aigle Noir le 15 novembre 2026.",
@@ -2011,6 +2088,12 @@
       "same": true,
       "reason": "Il s'agit de la même série de concerts des Vêpres de Monteverdi au Château de Fontainebleau.",
       "at": "2026-10-12"
+    },
+    "EVT_2d3f1b4efd|EVT_70523848a9": {
+      "same": true,
+      "reason": "Même visite guidée thématique en forêt à la Tour Denecourt le même jour (une fiche recherche web).",
+      "at": "2026-12-06",
+      "v": 2
     },
     "EVT_2e255f251c|EVT_372df50cf5": {
       "same": true,
@@ -2142,6 +2225,12 @@
       "reason": "L'une est une exposition et l'autre une visite guidée spécifique dans le château.",
       "at": "2026-11-21"
     },
+    "EVT_30423f4689|EVT_9ad5ecc3e1": {
+      "same": true,
+      "reason": "Même concert hommage à Pink Floyd par le groupe Friends of Floyd à la salle L'Escale de Melun.",
+      "at": "2026-12-06",
+      "v": 2
+    },
     "EVT_30423f4689|EVT_9e0c209802": {
       "same": true,
       "reason": "Même concert hommage à Pink Floyd, même lieu, même date et tarifs identiques.",
@@ -2176,6 +2265,11 @@
       "same": false,
       "reason": "Marchés de Noël dans deux communes différentes.",
       "at": "2026-11-06"
+    },
+    "EVT_30be07276a|EVT_b6f4e41123": {
+      "same": false,
+      "reason": "Deux stands/marchés de Noël distincts d'organisateurs différents se tenant à la Maison des Associations.",
+      "at": "2026-12-06"
     },
     "EVT_3219b927d1|EVT_bac6c34a35": {
       "same": true,
@@ -2274,6 +2368,11 @@
       "reason": "Il s'agit du même concours hippique d'obstacles organisé par l'École Militaire d'Équitation aux mêmes dates.",
       "at": "2026-09-24"
     },
+    "EVT_377b8dffb1|EVT_7b73c182c1": {
+      "same": true,
+      "reason": "Même marché de Noël à Bourron-Marlotte sur des plages de dates qui se chevauchent.",
+      "at": "2026-12-06"
+    },
     "EVT_377b8dffb1|EVT_fa67e35f12": {
       "same": true,
       "reason": "Même événement (même identifiant de fiche), décliné sur l'une de ses journées.",
@@ -2283,6 +2382,12 @@
       "same": false,
       "reason": "Deux cérémonies distinctes organisées dans des communes différentes (Fontainebleau à 9h vs Samois-sur-Seine à 11h).",
       "at": "2026-11-28"
+    },
+    "EVT_38d79a3361|EVT_9ad5ecc3e1": {
+      "same": false,
+      "reason": "Deux concerts distincts du même groupe le même soir (l'un centré sur The Dark Side of the Moon, l'autre sur The Wall).",
+      "at": "2026-12-06",
+      "v": 2
     },
     "EVT_38d79a3361|EVT_9e0c209802": {
       "same": false,
@@ -2459,6 +2564,12 @@
       "reason": "L'une est l'exposition spécifique Marie-Antoinette et Louis XVI, l'autre est un regroupement général de plusieurs expositions.",
       "at": "2026-11-28"
     },
+    "EVT_3d03f9bf09|EVT_cdf020a3aa": {
+      "same": false,
+      "reason": "L'un est le marché de Noël global sur 3 jours, l'autre est spécifiquement la grande parade lumineuse du samedi.",
+      "at": "2026-12-06",
+      "v": 2
+    },
     "EVT_3d0681976d|EVT_98a3288487": {
       "same": true,
       "reason": "Même brocante d'antiquités mensuelle organisée à Fontainebleau le 15 novembre.",
@@ -2556,6 +2667,12 @@
       "same": false,
       "reason": "L'un est une Murder Party en soirée et l'autre un programme d'animations de journée.",
       "at": "2026-09-24"
+    },
+    "EVT_3e712b5c85|EVT_512f04e1ed": {
+      "same": true,
+      "reason": "Même concert de Noël interprétant les Vêpres de Monteverdi dans la Salle de Bal du château (une fiche recherche web).",
+      "at": "2026-12-06",
+      "v": 2
     },
     "EVT_3ef0c3b106|EVT_4210174723": {
       "same": true,
@@ -2808,6 +2925,11 @@
       "at": "2026-11-28",
       "v": 2
     },
+    "EVT_479850846f|EVT_5d2777de3c": {
+      "same": true,
+      "reason": "Même exposition de Pascal Genevois à la Maison des Associations FLC aux mêmes dates (fiches avec provenance web).",
+      "at": "2026-12-06"
+    },
     "EVT_47d645660b|EVT_66bddc0508": {
       "same": false,
       "reason": "Les lieux d'observation indiqués sont différents (massif forestier de Fontainebleau vs Réserve Naturelle des Seiglats à Moret).",
@@ -2827,6 +2949,12 @@
       "same": false,
       "reason": "L'une des fiches concerne le programme global de la semaine et l'autre une animation jeu spécifique (Circularoulette).",
       "at": "2026-10-24"
+    },
+    "EVT_488f9c102a|EVT_cf3e39c11c": {
+      "same": false,
+      "reason": "L'un est le programme global des Féeries de Noël du château, l'autre une animation spécifique (Table de Noël).",
+      "at": "2026-12-06",
+      "v": 2
     },
     "EVT_488f9c102a|EVT_ded0ad2c0d": {
       "same": false,
@@ -3139,6 +3267,12 @@
       "reason": "Il s'agit de la même représentation d'opéra au théâtre municipal.",
       "at": "2026-10-18"
     },
+    "EVT_55f29c675e|EVT_69e76bb4d4": {
+      "same": true,
+      "reason": "Même activité de visite guidée du château/domaine en petit train aux mêmes dates (une provenance recherche web).",
+      "at": "2026-12-06",
+      "v": 2
+    },
     "EVT_55f29c675e|EVT_b6e11c9714": {
       "same": false,
       "reason": "L'un est un parcours en petit train et l'autre est une visite guidée d'intérieur.",
@@ -3310,6 +3444,16 @@
       "same": true,
       "reason": "Il s'agit du même concours équestre militaire au Grand Parquet du 8 au 11 octobre 2026.",
       "at": "2026-09-30"
+    },
+    "EVT_5b224e43d1|EVT_d56bc6097f": {
+      "same": true,
+      "reason": "Même brocante mensuelle d'antiquités à Fontainebleau à la même date (une fiche provenance recherche web seule).",
+      "at": "2026-12-06"
+    },
+    "EVT_5bdbb38d9b|EVT_b6f4e41123": {
+      "same": false,
+      "reason": "Marchés de Noël dans deux communes différentes.",
+      "at": "2026-12-06"
     },
     "EVT_5bdee13b52|EVT_882e85fd77": {
       "same": false,
@@ -3809,6 +3953,11 @@
       "reason": "Même pièce de théâtre à la même date et au même endroit.",
       "at": "2026-11-12"
     },
+    "EVT_69e76bb4d4|EVT_b6e11c9714": {
+      "same": false,
+      "reason": "Activités complètement différentes : visite guidée des appartements vs balade en petit train.",
+      "at": "2026-12-06"
+    },
     "EVT_69fdb9ce0a|EVT_87b3fc0efb": {
       "same": true,
       "reason": "Même spectacle jeune public au théâtre de Fontainebleau le 31 janvier 2027, une fiche étant issue de recherche web.",
@@ -3824,6 +3973,16 @@
       "same": true,
       "reason": "Même représentation théâtrale de la pièce 4211 km programmée le 14 novembre 2026 à Fontainebleau.",
       "at": "2026-10-12"
+    },
+    "EVT_6d56ffe688|EVT_755fe6e98c": {
+      "same": false,
+      "reason": "Marchés de Noël dans deux communes différentes (Barbizon vs Bourron-Marlotte).",
+      "at": "2026-12-06"
+    },
+    "EVT_6d56ffe688|EVT_99443a33d4": {
+      "same": false,
+      "reason": "Marchés de Noël dans deux communes différentes (Barbizon vs Noisy-sur-École).",
+      "at": "2026-12-06"
     },
     "EVT_6d56ffe688|EVT_e4eb2af270": {
       "same": false,
@@ -3859,6 +4018,11 @@
       "same": false,
       "reason": "Les deux événements se déroulent dans des lieux et communes différents (Thomery et Fontainebleau).",
       "at": "2026-10-12"
+    },
+    "EVT_6dca7790d3|EVT_ef2548d8be": {
+      "same": true,
+      "reason": "Même exposition d'aquarelles de l'artiste Jeanne Papa à Samois-sur-Seine aux mêmes dates.",
+      "at": "2026-12-06"
     },
     "EVT_6e2e5ac2ff|EVT_98f38db7db": {
       "same": true,
@@ -4064,6 +4228,16 @@
       "reason": "Même randonnée guidée à Larchant le 9 octobre 2026.",
       "at": "2026-10-05"
     },
+    "EVT_755fe6e98c|EVT_99443a33d4": {
+      "same": false,
+      "reason": "Deux marchés de Noël dans deux communes différentes.",
+      "at": "2026-12-06"
+    },
+    "EVT_755fe6e98c|EVT_e4eb2af270": {
+      "same": false,
+      "reason": "Marchés de Noël dans deux communes différentes (Fontainebleau vs Bourron-Marlotte).",
+      "at": "2026-12-06"
+    },
     "EVT_765d7fa7b9|EVT_83378f7c04": {
       "same": false,
       "reason": "Deux événements distincts dans deux communes différentes.",
@@ -4132,6 +4306,12 @@
       "same": true,
       "reason": "Même spectacle au Théâtre Municipal le 12 décembre à 17h30 (dont une fiche issue de recherche web seule).",
       "at": "2026-10-31",
+      "v": 2
+    },
+    "EVT_7a7730f977|EVT_eaa1892a3d": {
+      "same": true,
+      "reason": "Même spectacle jeune public au Théâtre de l'Âne Vert aux mêmes dates.",
+      "at": "2026-12-06",
       "v": 2
     },
     "EVT_7b2a5f2ea8|EVT_9959a69b21": {
@@ -4263,6 +4443,12 @@
       "at": "2026-11-03",
       "v": 2
     },
+    "EVT_812094c047|EVT_c02025417f": {
+      "same": true,
+      "reason": "Même animation/espace d'éveil 'Les P'tites Mains' à la Médiathèque de Fontainebleau aux mêmes dates (une fiche recherche web).",
+      "at": "2026-12-06",
+      "v": 2
+    },
     "EVT_8193908330|EVT_8cd503182f": {
       "same": false,
       "reason": "Deux événements totalement distincts : un cycle de films au cinéma Ermitage et des promenades musicales au château.",
@@ -4373,6 +4559,11 @@
       "same": false,
       "reason": "Deux animations différentes prévues à des heures et lieux différents.",
       "at": "2026-12-02"
+    },
+    "EVT_83beb12f5f|EVT_f621558f88": {
+      "same": true,
+      "reason": "Même promenade guidée 'De l'eau sur notre chemin' organisée par l'AAFF le même jour.",
+      "at": "2026-12-06"
     },
     "EVT_845bf68381|EVT_ba96acfe80": {
       "same": true,
@@ -4575,6 +4766,11 @@
       "reason": "Deux visites guidées distinctes sur des thèmes, horaires et périodes différents.",
       "at": "2026-11-28"
     },
+    "EVT_8d601b8498|EVT_cf3e39c11c": {
+      "same": false,
+      "reason": "L'une est une visite guidée des appartements royaux, l'autre est une installation d'exposition des arts de la table.",
+      "at": "2026-12-06"
+    },
     "EVT_8d601b8498|EVT_fa5c46c5da": {
       "same": false,
       "reason": "Deux événements distincts : une visite guidée des appartements et une installation temporaire de table de Noël.",
@@ -4590,6 +4786,12 @@
       "same": false,
       "reason": "L'une des fiches présente l'ensemble du festival tandis que l'autre est axée sur un concert précis.",
       "at": "2026-10-08"
+    },
+    "EVT_8dda6c7770|EVT_98cedea51e": {
+      "same": true,
+      "reason": "Même événement de théâtre Fonact aux mêmes dates et lieu, avec une fiche provenance recherche web.",
+      "at": "2026-12-06",
+      "v": 2
     },
     "EVT_8ddede138b|EVT_c8ed07cbb2": {
       "same": false,
@@ -4720,6 +4922,11 @@
       "reason": "Même programme d'animations de Noël pour les familles au Château de Fontainebleau aux mêmes dates.",
       "at": "2026-10-28"
     },
+    "EVT_99443a33d4|EVT_e4eb2af270": {
+      "same": false,
+      "reason": "Marchés de Noël dans deux communes différentes (Fontainebleau vs Noisy-sur-École).",
+      "at": "2026-12-06"
+    },
     "EVT_99b337a3a7|EVT_a5c21898e7": {
       "same": false,
       "reason": "Deux festivités d'Halloween dans des communes différentes.",
@@ -4749,6 +4956,18 @@
       "same": false,
       "reason": "Deux soirées d'Halloween distinctes dans deux communes différentes (Thomery et Montigny-sur-Loing).",
       "at": "2026-10-12"
+    },
+    "EVT_9ad5ecc3e1|EVT_9e0c209802": {
+      "same": true,
+      "reason": "Même concert hommage à Pink Floyd par Friends of Floyd le même jour à l'Escale Melun (une fiche recherche web).",
+      "at": "2026-12-06",
+      "v": 2
+    },
+    "EVT_9ad5ecc3e1|EVT_f04cdbf72d": {
+      "same": false,
+      "reason": "Artistes ou programmes de concerts hommage à Pink Floyd distincts à la même date.",
+      "at": "2026-12-06",
+      "v": 2
     },
     "EVT_9babe1b007|EVT_c6ecc3650f": {
       "same": true,
@@ -4858,6 +5077,11 @@
       "same": true,
       "reason": "Les deux fiches décrivent le même jeu de piste d'Halloween au Théâtre municipal le 28 octobre 2026.",
       "at": "2026-10-04"
+    },
+    "EVT_a708d476ff|EVT_ac19642dfe": {
+      "same": false,
+      "reason": "Deux villes différentes (Fontainebleau vs Melun) pour deux événements distincts de la même série.",
+      "at": "2026-12-06"
     },
     "EVT_a72e495862|EVT_e9b08ae25f": {
       "same": true,
@@ -5296,6 +5520,12 @@
       "reason": "Les deux fiches décrivent le même concours équestre aux mêmes dates au Stade Équestre du Grand Parquet.",
       "at": "2026-10-08"
     },
+    "EVT_cf3e39c11c|EVT_fa5c46c5da": {
+      "same": true,
+      "reason": "Même installation temporaire dans la Salle des Gardes du Château de Fontainebleau, avec une provenance recherche web.",
+      "at": "2026-12-06",
+      "v": 2
+    },
     "EVT_cf57824562|EVT_ec52c216a5": {
       "same": false,
       "reason": "L'un est le Téléthon global à Milly, l'autre une course/marche spécifique à Fontainebleau.",
@@ -5438,6 +5668,12 @@
       "reason": "Il s'agit du même spectacle d'enquête théâtrale/murder party proposé au Château de Blandy.",
       "at": "2026-10-08"
     },
+    "EVT_e010cd1c81|EVT_f903891e42": {
+      "same": true,
+      "reason": "Même visite guidée thématique en forêt de Fontainebleau à la même date et heure (une provenance recherche web seule).",
+      "at": "2026-12-06",
+      "v": 2
+    },
     "EVT_e030dba4a1|EVT_efb85434ee": {
       "same": true,
       "reason": "Il s'agit du même concert de la Garde républicaine célébrant les 20 ans de l'association aux mêmes date et heure.",
@@ -5539,6 +5775,12 @@
       "same": true,
       "reason": "Il s'agit du même marché d'antiquités mensuel organisé le même jour sur la même place.",
       "at": "2026-09-24"
+    },
+    "EVT_fe1df2ed03|EVT_fff83c3576": {
+      "same": true,
+      "reason": "Même spectacle de comédie musicale improvisée NEW au Théâtre municipal à la même date et heure.",
+      "at": "2026-12-06",
+      "v": 2
     }
   }
 }

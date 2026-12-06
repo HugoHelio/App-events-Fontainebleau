@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_23c285d7b9@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Apéro des randonneurs — Melun
@@ -32,7 +32,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_df4d4c166a@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Apéro des randonneurs — Melun
@@ -51,32 +51,8 @@ GEO:48.5457;2.65356
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:EVT_27a2f68fb8@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Les Coquettes - Nouveau Spectacle
-LOCATION:L'Escale\, Melun
-DESCRIPTION:Tarif : De 29 € à 39\,40 €\n\nLes CoquettesEn tournéeLe n
- ouveau spectacle d’un duo qui chante\, charme et désarme dans la bonne 
- humeur !Les Coquettes c’est Lola et Marie\, deux chanteuses qui cultiven
- t un humour décalé et impertinent. Leurs spectacles\, mêlant chansons e
- ngagées\, répliques piquantes et interactions avec le public\, restent l
- e meilleur des antidotes contre la déprime. Que ce soit dans leurs vidéo
- s « Les petites cha…\n\nOrganisateur : https://www.fnacspectacles.com/a
- rtist/les-coquettes/les-coquettes-nouveau-spectacle-tournee-4139277/\n\nFi
- che : https://fontainebleaulive.fr/evenements/les-coquettes-nouveau-specta
- cle-melun-27a2f68fb8/\n\nInformations collectées automatiquement : vérif
- iez-les auprès de l’organisateur.
-URL:https://fontainebleaulive.fr/evenements/les-coquettes-nouveau-spectacle
- -melun-27a2f68fb8/
-CATEGORIES:Scène & Spectacles
-GEO:48.5296;2.66378
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:EVT_84b0373edf@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Apéro des randonneurs — Melun
@@ -95,8 +71,47 @@ GEO:48.5457;2.65356
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_ab90840415@fontainebleaulive.fr
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Concert de Noël : Quintette de cuivres de la Musique de la Gendarm
+ erie Mobile
+LOCATION:Musée de la Gendarmerie Nationale\, Melun
+DESCRIPTION:Horaires : 19h00\n\nTarif : Gratuit (Inclus avec l'accès au mu
+ sée)\n\nConcert festif interprété par le quintette de cuivres militaire
+ .\n\nOrganisateur : https://www.melunvaldeseine-tourisme.com/\n\nFiche : h
+ ttps://fontainebleaulive.fr/evenements/concert-de-noel-quintette-de-cuivre
+ s-de-la-musique-de-la-gen-melun-ab90840415/\n\nInformations collectées au
+ tomatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/concert-de-noel-quintette-de-cu
+ ivres-de-la-musique-de-la-gen-melun-ab90840415/
+CATEGORIES:Scène & Spectacles
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_ac19642dfe@fontainebleaulive.fr
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Apéro des randonneurs — Melun
+LOCATION:Centre-ville de Melun\, Melun
+DESCRIPTION:Apéro entre randonneurs à Melun pour préparer une vraie sort
+ ie : itinéraires\, niveau\, covoiturage. Petit groupe (8 max). Inscriptio
+ n gratuite sur RandoDate.\n\nOrganisateur : https://openagenda.com/randoda
+ te/events/apero-des-randonneurs-melun-1775259\n\nFiche : https://fontaineb
+ leaulive.fr/evenements/apero-des-randonneurs-melun-ac19642dfe/\n\nInformat
+ ions collectées automatiquement : vérifiez-les auprès de l’organisate
+ ur.
+URL:https://fontainebleaulive.fr/evenements/apero-des-randonneurs-melun-ac1
+ 9642dfe/
+CATEGORIES:Nature & Environnement
+GEO:48.5457;2.65356
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_c2544a035d@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Histoires de nains\, géants et farfadets
@@ -113,32 +128,8 @@ GEO:48.54238;2.67597
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:EVT_275dc9ff4b@fontainebleaulive.fr
-DTSTAMP:20261115T000000Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:Le Seigneur des Anneaux & Le Hobbit - En Concert
-LOCATION:L'Escale\, Melun
-DESCRIPTION:Tarif : De 49\,99 € à 79\,99 €\n\nLancelot Productions pr
- ésente « LE SEIGNEUR DES ANNEAUX ET LE HOBBIT » arrivent ! Découvrez l
- ’univers musical exceptionnel de J.R.R. Tolkien lors d’un concert avec
-  un orchestre et un cœur\, des sonorités menaçantes de Mordor et des at
- taques stridentes des Cavaliers Noirs aux magnifiques mélodies lyriques d
- es Elfes ! Ce spectacle n’est pas un ciné-concert. Les images des films
-  ne seront pas diffusé…\n\nOrganisateur : https://www.fnacspectacles.co
- m/artist/leseigneurdesanneauxlehobbit/\n\nFiche : https://fontainebleauliv
- e.fr/evenements/le-seigneur-des-anneaux-et-le-hobbit-en-concert-melun-275d
- c9ff4b/\n\nInformations collectées automatiquement : vérifiez-les auprè
- s de l’organisateur.
-URL:https://fontainebleaulive.fr/evenements/le-seigneur-des-anneaux-et-le-h
- obbit-en-concert-melun-275dc9ff4b/
-CATEGORIES:Scène & Spectacles
-GEO:48.5296;2.66378
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:EVT_ea0b1a2959@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:The Lord of the Rings & The Hobbit – A Symphonic Experience
@@ -167,18 +158,18 @@ DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:The Music of Hans Zimmer & Others - A Celebration of Film Music
 LOCATION:L'Escale\, Melun
-DESCRIPTION:Horaires : 20h00\n\nTarif : De 49\,99 € à 79\,99 €\n\nThe 
- Music of Hans Zimmer & Others – A Celebration of Film Music« Le Roi Lio
- n » \, « Dune »\, « Pirates des Caraïbes »\, « Gladiator »\, « Th
- e Dark Knight »\, « Man of Steel »\, « Spiderman »\, « Inception »\
- , « Interstellar »\, « Dunkerque » et plus encore … !Hans Zimmer est
-  reconnu mondialement comme l’un des talents musicaux les plus innovants
-  d’Hollywood. Aucun autre compositeur n’a autant influencé le…\n\nO
- rganisateur : https://www.fnacspectacles.com/artist/themusicofhanszimmerot
- hers/the-music-of-hans-zimmer-a-symphonic-experience-3617700/\n\nFiche : h
- ttps://fontainebleaulive.fr/evenements/the-music-of-hans-zimmer-et-others-
- a-celebration-of-film-mus-melun-52e67e12f3/\n\nInformations collectées au
- tomatiquement : vérifiez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : 20h00\n\nTarif : À partir de 49\,99 €\n\nThe Musi
+ c of Hans Zimmer & Others – A Celebration of Film Music« Le Roi Lion »
+  \, « Dune »\, « Pirates des Caraïbes »\, « Gladiator »\, « The Da
+ rk Knight »\, « Man of Steel »\, « Spiderman »\, « Inception »\, «
+  Interstellar »\, « Dunkerque » et plus encore … !Hans Zimmer est rec
+ onnu mondialement comme l’un des talents musicaux les plus innovants d
+ ’Hollywood. Aucun autre compositeur n’a autant influencé le…\n\nOrg
+ anisateur : https://www.fnacspectacles.com/artist/themusicofhanszimmerothe
+ rs/the-music-of-hans-zimmer-a-symphonic-experience-3617700/\n\nFiche : htt
+ ps://fontainebleaulive.fr/evenements/the-music-of-hans-zimmer-et-others-a-
+ celebration-of-film-mus-melun-52e67e12f3/\n\nInformations collectées auto
+ matiquement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/the-music-of-hans-zimmer-et-oth
  ers-a-celebration-of-film-mus-melun-52e67e12f3/
 CATEGORIES:Scène & Spectacles
@@ -192,18 +183,19 @@ DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:The Dark Side of the Moon - En concert
 LOCATION:L'Escale\, Melun
-DESCRIPTION:Tarif : De 49\,99 € à 79\,99 €\n\nTHE DARK SIDE OF THE MOO
- NConcert Hommage au Groupe Mythique Pink Floyd 50 ans de Pink Floyd 𝗧
- 𝗵𝗲 𝗗𝗮𝗿𝗸 𝗦𝗶𝗱𝗲 𝗼𝗳 𝘁𝗵𝗲 𝗠𝗼
- 𝗼𝗻 - 𝗟𝗶𝘃𝗲 𝗶𝗻 𝗖𝗼𝗻𝗰𝗲𝗿𝘁 : L'albu
- m le plus vendu de Pink Floyd EN DIRECT ! Great Gig in the Sky« \, “Mon
- ey”\, »Us and Them« \, »Time" - plongez dans l'univers sonore intempo
- rel qui a remodelé la musique rock. Des mélodies uniques et envoûtantes
- \, des paroles…\n\nOrganisateur : https://www.fnacspectacles.com/artist/
- the-dark-side-ofthe-moon/the-dark-side-of-the-moon-performed-by-friends-of
- -floyd-3990954/\n\nFiche : https://fontainebleaulive.fr/evenements/the-dar
- k-side-of-the-moon-en-concert-melun-30423f4689/\n\nInformations collectée
- s automatiquement : vérifiez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : 18h00 et 21h00\n\nTarif : De 49\,99 € à 79\,99 
+ €\n\nTHE DARK SIDE OF THE MOONConcert Hommage au Groupe Mythique Pink Fl
+ oyd 50 ans de Pink Floyd 𝗧𝗵𝗲 𝗗𝗮𝗿𝗸 𝗦𝗶𝗱𝗲 
+ 𝗼𝗳 𝘁𝗵𝗲 𝗠𝗼𝗼𝗻 - 𝗟𝗶𝘃𝗲 𝗶𝗻 𝗖
+ 𝗼𝗻𝗰𝗲𝗿𝘁 : L'album le plus vendu de Pink Floyd EN DIRECT !
+  Great Gig in the Sky« \, “Money”\, »Us and Them« \, »Time" - plon
+ gez dans l'univers sonore intemporel qui a remodelé la musique rock. Des 
+ mélodies uniques et envoûtantes\, des paroles…\n\nOrganisateur : https
+ ://www.fnacspectacles.com/artist/the-dark-side-ofthe-moon/the-dark-side-of
+ -the-moon-performed-by-friends-of-floyd-3990954/\n\nFiche : https://fontai
+ nebleaulive.fr/evenements/the-dark-side-of-the-moon-en-concert-melun-30423
+ f4689/\n\nInformations collectées automatiquement : vérifiez-les auprès
+  de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/the-dark-side-of-the-moon-en-co
  ncert-melun-30423f4689/
 CATEGORIES:Scène & Spectacles
@@ -254,21 +246,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_26c11ea4a7@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Dirty Dancing - Le Tribute
 LOCATION:L'Escale\, Melun
-DESCRIPTION:Tarif : 49 €\n\nPrésenté LDC (V-R-2021-008069/71)\, AS et S
- ARAH PROD. DIRTY DANCING LE TRIBUTE CONCERT : Un peu d’histoire… L’i
- ntrigue se déroule à l'été 1963. Baby Houseman (Jennifer Grey) et sa f
- amille passent des vacances au Kellerman's\, une magnifique station balné
- aire des Catskills. Intriguée par le professeur de danse de l'équipe\, J
- ohnny Castle (Patrick Swayze)\, et par le mode de vie très différent des
-  autr…\n\nOrganisateur : https://www.fnacspectacles.com/artist/dirty-dan
- cing-le-tribute/\n\nFiche : https://fontainebleaulive.fr/evenements/dirty-
- dancing-le-tribute-melun-26c11ea4a7/\n\nInformations collectées automatiq
- uement : vérifiez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : 20h00\n\nTarif : À partir de 39 €\n\nPrésenté L
+ DC (V-R-2021-008069/71)\, AS et SARAH PROD. DIRTY DANCING LE TRIBUTE CONCE
+ RT : Un peu d’histoire… L’intrigue se déroule à l'été 1963. Baby
+  Houseman (Jennifer Grey) et sa famille passent des vacances au Kellerman'
+ s\, une magnifique station balnéaire des Catskills. Intriguée par le pro
+ fesseur de danse de l'équipe\, Johnny Castle (Patrick Swayze)\, et par le
+  mode de vie très différent des autr…\n\nOrganisateur : https://www.fn
+ acspectacles.com/artist/dirty-dancing-le-tribute/\n\nFiche : https://fonta
+ inebleaulive.fr/evenements/dirty-dancing-le-tribute-melun-26c11ea4a7/\n\nI
+ nformations collectées automatiquement : vérifiez-les auprès de l’org
+ anisateur.
 URL:https://fontainebleaulive.fr/evenements/dirty-dancing-le-tribute-melun-
  26c11ea4a7/
 CATEGORIES:Scène & Spectacles
@@ -305,14 +298,13 @@ DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270214
 SUMMARY:Festival Jeune Public : L’Escale des Mômes
 LOCATION:L'Escale\, Avenue de la 7ᵉ Division Blindée Américaine\, Melun
-DESCRIPTION:Horaires : 2027-02-10 et 2027-02-11 : 10h00 – 17h00 \; 2027-0
- 2-13 : 11h00 – 22h00\n\nTarif : 7 € (spectacle seul)\, 3 € (animatio
- ns)\, 12 € (pack 1j)\, 20 € (pack 2j)\, 15 € à…\n\nFestival dédi
- é au jeune public avec spectacles\, ateliers créatifs et animations en f
- amille.\n\nOrganisateur : https://sortiramelun.fr/evenement/lescale-des-mo
- mes/\n\nFiche : https://fontainebleaulive.fr/evenements/festival-jeune-pub
- lic-l-escale-des-momes-melun-9e64884917/\n\nInformations collectées autom
- atiquement : vérifiez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : 2027-02-13 : 11h00 à 22h00\n\nTarif : De 7 € à 2
+ 5 €\n\nFestival dédié au jeune public avec spectacles\, ateliers créa
+ tifs et animations en famille.\n\nOrganisateur : https://sortiramelun.fr/e
+ venement/lescale-des-momes/\n\nFiche : https://fontainebleaulive.fr/evenem
+ ents/festival-jeune-public-l-escale-des-momes-melun-9e64884917/\n\nInforma
+ tions collectées automatiquement : vérifiez-les auprès de l’organisat
+ eur.
 URL:https://fontainebleaulive.fr/evenements/festival-jeune-public-l-escale-
  des-momes-melun-9e64884917/
 CATEGORIES:Scène & Spectacles
@@ -321,7 +313,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_739f3fbe60@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Cine-Bal
@@ -343,7 +335,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_91086014b2@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Cine-Bal
@@ -365,25 +357,141 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_f16eed1e47@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Les Fortune Tellers
 LOCATION:L'Escale\, Melun
-DESCRIPTION:Tarif : 32\,10 €\n\nUn chanteur « Performer et Jaggerien en 
- diable ».Un duo de guitaristes qui\, à eux deux sont imbattables… (com
- me le dirait Keith Richards)La section rythmique et le clavier portent hau
- t les couleurs du Rock’n’roll et de ce phénomène que sont Les ROLLIN
- G STONES.C’est certainement le meilleur TRIBUTE ROLLING STONES circulant
-  en France.Les FORTUNE TELLERS\, c’est le « mythe » des Rolling Stones
-  avec u…\n\nOrganisateur : https://www.fnacspectacles.com/artist/les-for
- tune-tellers/les-fortune-tellers-4258988/\n\nFiche : https://fontainebleau
- live.fr/evenements/les-fortune-tellers-melun-f16eed1e47/\n\nInformations c
- ollectées automatiquement : vérifiez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : 20h30\n\nTarif : À partir de 32\,10 €\n\nUn chant
+ eur « Performer et Jaggerien en diable ».Un duo de guitaristes qui\, à 
+ eux deux sont imbattables… (comme le dirait Keith Richards)La section ry
+ thmique et le clavier portent haut les couleurs du Rock’n’roll et de c
+ e phénomène que sont Les ROLLING STONES.C’est certainement le meilleur
+  TRIBUTE ROLLING STONES circulant en France.Les FORTUNE TELLERS\, c’est 
+ le « mythe » des Rolling Stones avec u…\n\nOrganisateur : https://www.
+ fnacspectacles.com/artist/les-fortune-tellers/les-fortune-tellers-4258988/
+ \n\nFiche : https://fontainebleaulive.fr/evenements/les-fortune-tellers-me
+ lun-f16eed1e47/\n\nInformations collectées automatiquement : vérifiez-le
+ s auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/les-fortune-tellers-melun-f16ee
  d1e47/
 CATEGORIES:Scène & Spectacles
 GEO:48.5296;2.66378
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_d37d42ab6b@fontainebleaulive.fr
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Connaissance de l'Art Contemporain
+LOCATION:Espace Saint-Jean\, Melun
+DESCRIPTION:Horaires : 18h00–19h30\n\nConférence d'initiation et de déc
+ ryptage de l'art contemporain.\n\nOrganisateur : https://sortiramelun.fr/\
+ n\nFiche : https://fontainebleaulive.fr/evenements/connaissance-de-l-art-c
+ ontemporain-melun-d37d42ab6b/\n\nInformations collectées automatiquement 
+ : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/connaissance-de-l-art-contempor
+ ain-melun-d37d42ab6b/
+CATEGORIES:Scène & Spectacles
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_575e24f10e@fontainebleaulive.fr
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:À la trace
+LOCATION:Espace Saint-Jean\, Melun
+DESCRIPTION:Horaires : 15h30\n\nConférence illustrée par Damien Noury d'a
+ près l'œuvre de Baptiste Morizot.\n\nOrganisateur : https://sortiramelun
+ .fr/\n\nFiche : https://fontainebleaulive.fr/evenements/a-la-trace-melun-5
+ 75e24f10e/\n\nInformations collectées automatiquement : vérifiez-les aup
+ rès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/a-la-trace-melun-575e24f10e/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_53143c9452@fontainebleaulive.fr
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:200 ans après … la photographie\, c’est quoi ?
+LOCATION:Espace saint-jean\, Melun
+DESCRIPTION:Exposition photographique dans une autre salle d’expositions 
+ suite à un appel à candidature interrogeant les artistes à explorer les
+  mutations contemporaines de la photographie à l’ère du numérique.…
+ \n\nOrganisateur : https://openagenda.com/bicentenaire-photographie-fr/eve
+ nts/art-contemporain-la-photographie-daujourdhui\n\nFiche : https://fontai
+ nebleaulive.fr/evenements/200-ans-apres-la-photographie-c-est-quoi-melun-5
+ 3143c9452/\n\nInformations collectées automatiquement : vérifiez-les aup
+ rès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/200-ans-apres-la-photographie-c
+ -est-quoi-melun-53143c9452/
+CATEGORIES:Scène & Spectacles
+GEO:48.53935;2.66321
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_c052f19193@fontainebleaulive.fr
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:LUMEN : Photographie 2027 : entre réel et génération
+LOCATION:Cité administrative de Melun\, Melun
+DESCRIPTION:À l’occasion du Bicentenaire de la Photographie\, résultat 
+ projeté d’un appel à candidatures sur les pratiques photographiques co
+ ntemporaines.\n\nOrganisateur : https://openagenda.com/bicentenaire-photog
+ raphie-fr/events/lumen-photographie-2027-entre-reel-et-generation\n\nFiche
+  : https://fontainebleaulive.fr/evenements/lumen-photographie-2027-entre-r
+ eel-et-generation-melun-c052f19193/\n\nInformations collectées automatiqu
+ ement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/lumen-photographie-2027-entre-r
+ eel-et-generation-melun-c052f19193/
+CATEGORIES:Scène & Spectacles
+GEO:48.53597;2.64916
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_c7125e0006@fontainebleaulive.fr
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:200 ans après … la photographie\, c’est quoi ?
+LOCATION:Espace saint-jean\, Melun
+DESCRIPTION:Exposition photographique dans une autre salle d’expositions 
+ suite à un appel à candidature interrogeant les artistes à explorer les
+  mutations contemporaines de la photographie à l’ère du numérique.…
+ \n\nOrganisateur : https://openagenda.com/bicentenaire-photographie-fr/eve
+ nts/art-contemporain-la-photographie-daujourdhui\n\nFiche : https://fontai
+ nebleaulive.fr/evenements/200-ans-apres-la-photographie-c-est-quoi-melun-c
+ 7125e0006/\n\nInformations collectées automatiquement : vérifiez-les aup
+ rès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/200-ans-apres-la-photographie-c
+ -est-quoi-melun-c7125e0006/
+CATEGORIES:Scène & Spectacles
+GEO:48.53935;2.66321
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_0e4c7a2a57@fontainebleaulive.fr
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:LUMEN : Photographie 2027 : entre réel et génération
+LOCATION:Cité administrative de Melun\, Melun
+DESCRIPTION:À l’occasion du Bicentenaire de la Photographie\, résultat 
+ projeté d’un appel à candidatures sur les pratiques photographiques co
+ ntemporaines.\n\nOrganisateur : https://openagenda.com/bicentenaire-photog
+ raphie-fr/events/lumen-photographie-2027-entre-reel-et-generation\n\nFiche
+  : https://fontainebleaulive.fr/evenements/lumen-photographie-2027-entre-r
+ eel-et-generation-melun-0e4c7a2a57/\n\nInformations collectées automatiqu
+ ement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/lumen-photographie-2027-entre-r
+ eel-et-generation-melun-0e4c7a2a57/
+CATEGORIES:Scène & Spectacles
+GEO:48.53597;2.64916
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

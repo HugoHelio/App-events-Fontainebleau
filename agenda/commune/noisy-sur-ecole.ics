@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_f9fd1b0735@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Rando de groupe — Bois-Rond\, un circuit pour le matin
@@ -33,7 +33,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_1305233987@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Rando-resto — Fontainebleau
@@ -49,6 +49,47 @@ URL:https://fontainebleaulive.fr/evenements/rando-resto-fontainebleau-noisy
  -sur-ecole-1305233987/
 CATEGORIES:Nature & Environnement
 GEO:48.40124;2.54689
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_99443a33d4@fontainebleaulive.fr
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Marché de Noël du 12 décembre
+LOCATION:Mairie de Noisy-Sur-Ecole\, Noisy-sur-École
+DESCRIPTION:Horaires : 16:00 — 21:00\n\nTarif : Gratuit.\n\nVenez découv
+ rir les stands et l'ambiance festive du marché de Noël à Noisy-sur-Éco
+ le.\n\nOrganisateur : https://noisyenfete.fr/agenda.php\n\nFiche : https:/
+ /fontainebleaulive.fr/evenements/marche-de-noel-du-12-decembre-noisy-sur-e
+ cole-99443a33d4/\n\nInformations collectées automatiquement : vérifiez-l
+ es auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/marche-de-noel-du-12-decembre-n
+ oisy-sur-ecole-99443a33d4/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_a3ee05f7b8@fontainebleaulive.fr
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Rando célibataires — Un grand tour dans le Massif des Trois Pign
+ ons
+LOCATION:Départ du parcours « Un grand tour dans le Massif des Trois Pign
+ ons »\, Noisy-sur-École
+DESCRIPTION:Randonnée en petit groupe entre célibataires qui aiment march
+ er : 21 km\, 337 m de dénivelé positif\, niveau difficile. Inscription g
+ ratuite sur RandoDate.\n\nOrganisateur : https://openagenda.com/randodate/
+ events/rando-celibataires-un-grand-tour-dans-le-massif-des-trois-pignons\n
+ \nFiche : https://fontainebleaulive.fr/evenements/rando-celibataires-un-gr
+ and-tour-dans-le-massif-des-trois-pi-noisy-sur-ecole-a3ee05f7b8/\n\nInform
+ ations collectées automatiquement : vérifiez-les auprès de l’organisa
+ teur.
+URL:https://fontainebleaulive.fr/evenements/rando-celibataires-un-grand-tou
+ r-dans-le-massif-des-trois-pi-noisy-sur-ecole-a3ee05f7b8/
+CATEGORIES:Nature & Environnement
+GEO:48.39048;2.5526
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_8ac7daf302@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 SUMMARY:Salon du livre Nature et Aventure
@@ -30,7 +30,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_e42881c006@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Visite contée "Les Contes du chat perché"
@@ -49,7 +49,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_377db6838c@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Apéro piano au coin du feu
@@ -87,7 +87,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_6d56ffe688@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
 SUMMARY:Marché de Noel du 12 au 13 décembre 2026
@@ -106,21 +106,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_418c4d3198@fontainebleaulive.fr
-DTSTAMP:20261028T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Spectacle théâtral « Un voyage inattendu »
 LOCATION:Musée Départemental des Peintres de Barbizon (Auberge Ganne)\, B
  arbizon
 DESCRIPTION:Horaires : Quatre séances de 30 min : 17h30\, 18h\, 18h30 et 1
- 9h \; réservation au 01 60 66 22 27\n\nTarif : Plein tarif : 12 € (réd
- uction et gratuité sur justificatif). Gratuit moins de 2…\n\nSpectacle 
- théâtral à l’auberge Ganne : le couple Ganne accueille des peintres b
- loqués par la neige en décembre.\n\nOrganisateur : https://www.fontaineb
- leau-tourisme.com/fr/fiche/8037978/spectacle-theatral-un-voyage-inattendu/
- \n\nFiche : https://fontainebleaulive.fr/evenements/spectacle-theatral-un-
- voyage-inattendu-barbizon-418c4d3198/\n\nInformations collectées automati
- quement : vérifiez-les auprès de l’organisateur.
+ 9h \; réservation au 01 60 66 22 27\n\nTarif : 12 €\n\nSpectacle théâ
+ tral à l’auberge Ganne : le couple Ganne accueille des peintres bloqué
+ s par la neige en décembre.\n\nOrganisateur : https://www.musee-peintres-
+ barbizon.fr/fr/fiche-evenement/spectacle-theatral-un-voyage-inattendu\n\nF
+ iche : https://fontainebleaulive.fr/evenements/spectacle-theatral-un-voyag
+ e-inattendu-barbizon-418c4d3198/\n\nInformations collectées automatiqueme
+ nt : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/spectacle-theatral-un-voyage-in
  attendu-barbizon-418c4d3198/
 CATEGORIES:Scène & Spectacles
@@ -128,7 +127,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_17edeb2692@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Visites guidées du musée
@@ -147,7 +146,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_996e031f1d@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Atelier "couronne-arbre de Noël"
@@ -165,7 +164,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_47db016fd4@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Conférence de Jean VITTET "Marie-Antoinette et Louis XVI à Fontai
@@ -187,8 +186,29 @@ CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_24fb6ca380@fontainebleaulive.fr
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Les grands chefs-d'œuvre de l'Art qui nous racontent l'histoire de
+  Noël
+LOCATION:Hôtel culturel L'Esquisse\, Barbizon
+DESCRIPTION:Horaires : 18h30\n\nTarif : Gratuit\n\nConférence-spectacle an
+ imée par Jean-Michel Mahenc sur les représentations de Noël dans l'art.
+ \n\nOrganisateur : https://www.fontainebleau-tourisme.com/fr/fiche/8087685
+ /conference-spectacle-de-jean-michel-mahenc-les-grands-chefs-doeuvre-de-la
+ rt-qui-nous-racontent-lhistoire-de-noel/\n\nFiche : https://fontainebleaul
+ ive.fr/evenements/les-grands-chefs-d-oeuvre-de-l-art-qui-nous-racontent-l-
+ hist-barbizon-24fb6ca380/\n\nInformations collectées automatiquement : v
+ érifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/les-grands-chefs-d-oeuvre-de-l-
+ art-qui-nous-racontent-l-hist-barbizon-24fb6ca380/
+CATEGORIES:Scène & Spectacles
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_7ad3231533@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Les soirées de l'Esquisse
@@ -206,7 +226,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_af815ef7af@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Atelier "Lutins de la forêt"
@@ -225,7 +245,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_7fb1b701f9@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Visites guidées du musée
@@ -244,7 +264,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_15c67f23c5@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Atelier "Carte de vœux brodée"
@@ -263,7 +283,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_73de22621f@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Atelier aquarelle botanique "Au gui l'an neuf"
@@ -281,8 +301,26 @@ CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_93c5ecee15@fontainebleaulive.fr
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Histoire intime et secrète du Musée des Peintres
+LOCATION:Musée départemental des Peintres de Barbizon\, Barbizon
+DESCRIPTION:Horaires : 14h30\n\nTarif : 5 € + droit d'entrée (Gratuit < 
+ 18 ans)\n\nVisite guidée thématique révélant les coulisses et secrets 
+ du musée.\n\nOrganisateur : https://www.musee-peintres-barbizon.fr/\n\nFi
+ che : https://fontainebleaulive.fr/evenements/histoire-intime-et-secrete-d
+ u-musee-des-peintres-barbizon-93c5ecee15/\n\nInformations collectées auto
+ matiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/histoire-intime-et-secrete-du-m
+ usee-des-peintres-barbizon-93c5ecee15/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_5978341773@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Visites guidées du musée

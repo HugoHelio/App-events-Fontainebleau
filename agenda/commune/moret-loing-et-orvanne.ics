@@ -11,8 +11,29 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:EVT_b6f4e41123@fontainebleaulive.fr
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261207
+SUMMARY:Marché de Noël : soutenez les projets des élèves de l’école 
+ Alexandre Chevrier
+LOCATION:Maison des associations\, Moret-Loing-et-Orvanne
+DESCRIPTION:Horaires : 10h à 18h\n\nTarif : gratuit\n\nStand solidaire des
+  élèves de CM1 proposant des gâteaux\, créations et décorations de No
+ ël au profit de leur classe découverte.\n\nOrganisateur : https://moretl
+ oingetorvanne.fr/events/marche-de-noel-soutenez-les-projets-des-eleves-de-
+ lecole-alexandre-chevrier/\n\nFiche : https://fontainebleaulive.fr/eveneme
+ nts/marche-de-noel-soutenez-les-projets-des-eleves-de-l-ecole-al-moret-loi
+ ng-et-orvanne-b6f4e41123/\n\nInformations collectées automatiquement : v
+ érifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/marche-de-noel-soutenez-les-pro
+ jets-des-eleves-de-l-ecole-al-moret-loing-et-orvanne-b6f4e41123/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_30be07276a@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 SUMMARY:Marché de Noël du CMPA
@@ -31,7 +52,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_0fed51746d@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Atelier créatif de cartes de Noël et de bonne année
@@ -52,7 +73,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_796282c967@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Atelier créatif cartes de Noël et de bonne année
@@ -73,7 +94,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_ab7dc7f38f@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Atelier Albertine " lecture performance "
@@ -93,7 +114,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_bd948981b4@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Animation de Noël à Veneux-les-Sablons : participez au jeu « Qui
@@ -116,7 +137,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_da0c707be7@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Atelier tricot
@@ -135,7 +156,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_83378f7c04@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Chorale de Noël
@@ -174,20 +195,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_caf114b4dd@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Spectacle de Noël à Écuelles : les Lutins de Noël présentent 
  « Dragon de feu »
 LOCATION:Place de l'Eglise à Ecuelles\, Moret-Loing-et-Orvanne
-DESCRIPTION:Horaires : 17h30 (animations)\, 18h30 (spectacle)\n\nTarif : Gr
- atuit\n\nSpectacle familial sur le thème de Noël mettant en scène des l
- utins et un dragon de feu.\n\nOrganisateur : https://www.ccmsl.fr/actu-et-
- agendas/agenda.html#2026-12-12-spectacleleslutinsdenoeldragondefeu\n\nFich
- e : https://fontainebleaulive.fr/evenements/spectacle-de-noel-a-ecuelles-l
- es-lutins-de-noel-presentent-d-moret-loing-et-orvanne-caf114b4dd/\n\nInfor
- mations collectées automatiquement : vérifiez-les auprès de l’organis
- ateur.
+DESCRIPTION:Horaires : 17h30 (spectacle à 18h30)\n\nTarif : Gratuit\n\nSpe
+ ctacle familial sur le thème de Noël mettant en scène des lutins et un 
+ dragon de feu.\n\nOrganisateur : https://www.ccmsl.fr/actu-et-agendas/agen
+ da.html#2026-12-12-spectacleleslutinsdenoeldragondefeu\n\nFiche : https://
+ fontainebleaulive.fr/evenements/spectacle-de-noel-a-ecuelles-les-lutins-de
+ -noel-presentent-d-moret-loing-et-orvanne-caf114b4dd/\n\nInformations coll
+ ectées automatiquement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/spectacle-de-noel-a-ecuelles-le
  s-lutins-de-noel-presentent-d-moret-loing-et-orvanne-caf114b4dd/
 CATEGORIES:Scène & Spectacles
@@ -196,7 +216,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_598df3a3ec@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Le Bruit qui Pense
@@ -214,7 +234,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_2717715ec6@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Marché de Noël
@@ -250,7 +270,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_d3e57063ae@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261223
 SUMMARY:Marché de Noël artisanal de Moret-sur-Loing
@@ -288,7 +308,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_ee57373bbe@fontainebleaulive.fr
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Marché de Noël "Episy fête Noël"

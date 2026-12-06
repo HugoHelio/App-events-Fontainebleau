@@ -32,7 +32,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_87b3976e7c@fontainebleaulive.fr
-DTSTAMP:20261121T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Run and Bike Souvenir John Hochart
@@ -53,18 +53,37 @@ UID:EVT_974a0b9859@fontainebleaulive.fr
 DTSTAMP:20261027T000000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:La Nocturne du Pays de Nemours
+SUMMARY:La Nocturne du Pays de Nemours (5ᵉ édition - Spéciale Néon)
 LOCATION:Stade Intercommunal de Saint-Pierre-lès-Nemours\, Saint-Pierre-l
  ès-Nemours
-DESCRIPTION:Horaires : 19h00\n\nTarif : 10 € à 12 €\n\nTrail nocturne 
- semi-urbain et nature de 11 km traversant la Forêt du Gréau et Nemours.\
- n\nOrganisateur : https://cdr77.fr/\n\nFiche : https://fontainebleaulive.f
- r/evenements/la-nocturne-du-pays-de-nemours-saint-pierre-les-nemours-974a0
- b9859/\n\nInformations collectées automatiquement : vérifiez-les auprès
-  de l’organisateur.
+DESCRIPTION:Horaires : Retrait des dossards dès 17h45\, départ en soirée
+ \n\nTarif : 14 €\n\nTrail nocturne semi-urbain et nature de 11 km traver
+ sant la Forêt du Gréau et Nemours.\n\nOrganisateur : https://cdr77.fr/\n
+ \nFiche : https://fontainebleaulive.fr/evenements/la-nocturne-du-pays-de-n
+ emours-5-edition-speciale-neon-saint-pierre-les-nemours-974a0b9859/\n\nInf
+ ormations collectées automatiquement : vérifiez-les auprès de l’organ
+ isateur.
 URL:https://fontainebleaulive.fr/evenements/la-nocturne-du-pays-de-nemours-
- saint-pierre-les-nemours-974a0b9859/
+ 5-edition-speciale-neon-saint-pierre-les-nemours-974a0b9859/
 CATEGORIES:Sport & Outdoor
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_a67cdade98@fontainebleaulive.fr
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Atelier botanique & nature : Gemmothérapie en forêt
+LOCATION:Forêt de Saint-Pierre-lès-Nemours\, Saint-Pierre-lès-Nemours
+DESCRIPTION:Horaires : 16h00\n\nTarif : Indiqué lors de l'inscription\n\nA
+ telier et promenade botanique consacrés aux bourgeons des arbres et à le
+ urs propriétés.\n\nOrganisateur : https://www.eco-nature.org/\n\nFiche :
+  https://fontainebleaulive.fr/evenements/atelier-botanique-et-nature-gemmo
+ therapie-en-foret-saint-pierre-les-nemours-a67cdade98/\n\nInformations col
+ lectées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/atelier-botanique-et-nature-gem
+ motherapie-en-foret-saint-pierre-les-nemours-a67cdade98/
+CATEGORIES:Nature & Environnement
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
