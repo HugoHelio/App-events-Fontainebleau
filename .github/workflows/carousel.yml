@@ -106,7 +106,8 @@ jobs:
 
       - name: Pas de carrousel cette semaine
         if: steps.build.outputs.count == '0'
-        run: echo "::notice::Moins de 3 sorties confirmées pour le week-end du ${{ steps.build.outputs.sat }} : pas de carrousel."
+        run: |
+          echo "::notice::Moins de 3 sorties confirmées pour le week-end du ${{ steps.build.outputs.sat }} : pas de carrousel."
 
   publier:
     if: (github.event_name == 'schedule' && github.event.schedule == '41 9 * * 4') || (github.event_name == 'workflow_dispatch' && inputs.etape != 'fabriquer')
@@ -145,7 +146,8 @@ jobs:
 
       - name: Rien à publier
         if: steps.find.outputs.number == ''
-        run: echo "::notice::Aucun aperçu ouvert pour un week-end à venir (annulé, ou pas fabriqué) : rien n'est publié."
+        run: |
+          echo "::notice::Aucun aperçu ouvert pour un week-end à venir (annulé, ou pas fabriqué) : rien n'est publié."
 
       - name: Publication
         id: post
