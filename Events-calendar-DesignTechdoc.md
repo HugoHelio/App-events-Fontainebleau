@@ -2472,7 +2472,7 @@ séance avec Claude tous les 15 jours (prochaine le 11/11), sans tâche planifi�
   selon le chef de projet : une story « aujourd'hui », un visuel par commune pour les groupes
   (`/publier/`), une vidéo verticale (script + plans à filmer), une voix ou une mascotte (un
   animal du bestiaire), du contenu plus personnel (coup de cœur de la semaine, photo prise sur
-  place) ; (d) **publication automatique avec droit de veto (06/12, §7 ; remplace le clic prévu le 21/11)** — réglages Meta faits le 06/12 (app publiée, jeton de la page dans `META_PAGE_TOKEN`), `carousel.yml` et `scripts/publish-social.js` écrits le même jour (§3.AC) ; reste un essai (`essai`) puis le premier jeudi automatique — historique : publication semi-automatique (21/11, chef de projet : créer une page Facebook et
+  place) ; (d) **publication automatique avec droit de veto (06/12, §7 ; remplace le clic prévu le 21/11)** — réglages Meta faits le 06/12 (app publiée, jeton de la page dans `META_PAGE_TOKEN`), `carousel.yml` et `scripts/publish-social.js` écrits le même jour (§3.AC) . **Essai réussi le 06/12** (aperçu du 12/12 fabriqué, images envoyées à Instagram et à Facebook sans publier). Premier jeudi automatique : le 10/12, sauf si l'aperçu est fermé — historique : publication semi-automatique (21/11, chef de projet : créer une page Facebook et
   un compte Instagram professionnel « Fontainebleau Live ») : quelques jeudis publiés à la main
   d'abord, puis un workflow qui fabrique le carrousel le mercredi, envoie l'aperçu, et publie le
   jeudi **sur un clic** (API Instagram Graph : app Meta en mode développement, jeton longue durée
