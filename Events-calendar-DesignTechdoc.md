@@ -1339,6 +1339,27 @@ a date. The organisers' section says that being listed is free and will stay so 
 - Entry points: a box under the widget box of every commune page, a box on `/ce-week-end/` (FR/EN
   by `data-en`), one line at the bottom of every event page (« Vous organisez cet événement ? »).
 
+**Automatic posting (item 115 d, December 6, 2026).** Workflow `carousel.yml`. Wednesday
+16:23 UTC: `carousel.js --publier` prints the slides as JPEG with Chrome on the runner (Chromium
+writes a real JPEG when the file name ends in `.jpg`; the Instagram API refuses PNG) into
+`carrousel/<saturday>/` with `post.json` (ids, alt texts, both captions), commits them (the site
+serves them: Instagram fetches images by URL), and opens a preview issue labelled `carrousel`
+that mentions the repository owner (images, captions, other confirmed outings with their ids).
+File names carry a build stamp, so a rebuild with `pick` is never served from a cache; a new
+preview for the same weekend closes the old one. Thursday 09:41 UTC: `publish-social.js` posts
+the open preview of a weekend not yet past — Instagram (one container per image, a CAROUSEL
+container, wait for `FINISHED`, `media_publish`), then the Facebook page (unpublished photos,
+then one `feed` post with `attached_media`) — comments the links and closes the issue.
+**Veto: closing the issue before.** No open preview, nothing posted. One network failing does not
+stop the other; labels `publie-instagram` / `publie-facebook` record what went out, so a rerun
+(« publier ») sends only what failed. `essai` uploads without publishing (item containers expire
+after 24 h, unpublished photos stay hidden). Alt texts are sent; if Meta refuses the field, the
+image goes without it. Meta side: app « Fontainebleau Live Publication » (use cases « Manage
+everything on your Page » and Instagram « API setup with Facebook login », marked legacy by Meta
+but working; switch to « unified login » if Meta retires it), published (live); page token that
+never expires (from a 60-day user token) in the `META_PAGE_TOKEN` secret; page and Instagram ids
+in the workflow (not secret). Folders older than four weeks are pruned.
+
 **Carousel engine (item 115).** `scripts/carousel.js`, local like `guides-pdf.js`: reads
 `data.json`, writes the coming weekend's slides as HTML and prints them as PNG with headless Edge
 (`--screenshot`), 1080×1350 (feed) or 1080×1920 (`--story`), into `reports/carrousel/<saturday>/`
@@ -2451,7 +2472,7 @@ séance avec Claude tous les 15 jours (prochaine le 11/11), sans tâche planifi�
   selon le chef de projet : une story « aujourd'hui », un visuel par commune pour les groupes
   (`/publier/`), une vidéo verticale (script + plans à filmer), une voix ou une mascotte (un
   animal du bestiaire), du contenu plus personnel (coup de cœur de la semaine, photo prise sur
-  place) ; (d) **publication automatique avec droit de veto (06/12, §7 ; remplace le clic prévu le 21/11)** — historique : publication semi-automatique (21/11, chef de projet : créer une page Facebook et
+  place) ; (d) **publication automatique avec droit de veto (06/12, §7 ; remplace le clic prévu le 21/11)** — réglages Meta faits le 06/12 (app publiée, jeton de la page dans `META_PAGE_TOKEN`), `carousel.yml` et `scripts/publish-social.js` écrits le même jour (§3.AC) ; reste un essai (`essai`) puis le premier jeudi automatique — historique : publication semi-automatique (21/11, chef de projet : créer une page Facebook et
   un compte Instagram professionnel « Fontainebleau Live ») : quelques jeudis publiés à la main
   d'abord, puis un workflow qui fabrique le carrousel le mercredi, envoie l'aperçu, et publie le
   jeudi **sur un clic** (API Instagram Graph : app Meta en mode développement, jeton longue durée

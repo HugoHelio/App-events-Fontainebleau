@@ -1,0 +1,210 @@
+name: Carrousel du jeudi
+
+# Item 115 (d), décision du 06/12 : le carrousel du week-end part tout seul, avec droit de veto.
+#   Mercredi : carousel.js --publier fabrique les images (JPEG, servies par le site dans
+#              carrousel/<samedi>/) et ouvre une issue d'aperçu, label « carrousel ».
+#   Jeudi    : publish-social.js publie sur Instagram et sur la page Facebook, puis ferme l'issue.
+#              Issue fermée avant = carrousel annulé. Pas d'issue = rien de publié.
+# Jeton de la page dans le secret META_PAGE_TOKEN (n'expire pas) ; les identifiants ne sont pas secrets.
+# Les crons de GitHub partent souvent avec plusieurs heures de retard (voir pages.yml) : minutes
+# décalées exprès, et la publication reste valable jusqu'au samedi.
+on:
+  schedule:
+    - cron: '23 16 * * 3'   # mercredi 17 h 23 à Paris l'hiver : fabrication + aperçu
+    - cron: '41 9 * * 4'    # jeudi 10 h 41 à Paris l'hiver : publication
+  workflow_dispatch:
+    inputs:
+      etape:
+        description: "fabriquer (nouvel aperçu), essai (envoi sans publier) ou publier"
+        type: choice
+        options: [fabriquer, essai, publier]
+        default: fabriquer
+      pick:
+        description: "fabriquer : ids des sorties, séparés par des virgules (vide = choix automatique)"
+        required: false
+        default: ''
+      jour:
+        description: "fabriquer : faire comme si on était ce jour (AAAA-MM-JJ, vide = aujourd'hui)"
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+  issues: write
+
+env:
+  META_PAGE_ID: '1469563916238548'
+  META_IG_USER_ID: '17841433360437220'
+
+jobs:
+  fabriquer:
+    if: (github.event_name == 'schedule' && github.event.schedule == '23 16 * * 3') || (github.event_name == 'workflow_dispatch' && inputs.etape == 'fabriquer')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    # Même groupe que la collecte : jamais deux publications sur main en même temps.
+    concurrency:
+      group: daily-events-update
+      cancel-in-progress: false
+    steps:
+      - name: Récupérer le code du dépôt
+        uses: actions/checkout@v4
+
+      - name: Configuration de Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      # Chrome est installé sur la machine de GitHub, pas les polices des images (Roboto, emoji 📍).
+      - name: Polices
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-roboto fonts-noto-color-emoji >/dev/null
+
+      - name: Fabrication du carrousel
+        id: build
+        env:
+          PICK: ${{ inputs.pick }}
+          TODAY: ${{ inputs.jour }}
+          CAROUSEL_NOTIFY: ${{ github.repository_owner }}
+        run: node scripts/carousel.js --publier
+
+      - name: Commit et Push des images
+        if: steps.build.outputs.count != '0'
+        env:
+          SAT: ${{ steps.build.outputs.sat }}
+        run: |
+          git config user.name "GitHub Action Bot"
+          git config user.email "action@github.com"
+          git add -A -- carrousel
+          if git diff --staged --quiet; then echo "Images inchangées."; exit 0; fi
+          git commit -m "🤖 Carrousel du week-end du $SAT"
+          for attempt in 1 2 3; do
+            if git pull --rebase origin main && git push origin HEAD:main; then exit 0; fi
+            sleep $((attempt * 5))
+          done
+          echo "Impossible de publier sur main après 3 tentatives."
+          exit 1
+
+      - name: Issue d'aperçu
+        if: steps.build.outputs.count != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SAT: ${{ steps.build.outputs.sat }}
+          BODY: ${{ steps.build.outputs.issue }}
+        run: |
+          gh label create carrousel --color 2d543c --description "Carrousel du jeudi (item 115 d)" --force
+          gh label create publie-instagram --color afe14f --force
+          gh label create publie-facebook --color afe14f --force
+          url=$(gh issue create --title "Carrousel du week-end du $SAT" --body-file "$BODY" --label carrousel)
+          echo "Aperçu : $url"
+          # Un nouvel aperçu du même week-end remplace l'ancien (sinon deux publications).
+          for n in $(gh issue list --label carrousel --state open --json number,body --limit 50 \
+                     --jq ".[] | select(.body | contains(\"<!-- carrousel:$SAT -->\")) | .number"); do
+            if [ "$url" != "${url%/$n}" ]; then continue; fi
+            gh issue close "$n" --comment "Remplacée par $url"
+          done
+
+      - name: Pas de carrousel cette semaine
+        if: steps.build.outputs.count == '0'
+        run: echo "::notice::Moins de 3 sorties confirmées pour le week-end du ${{ steps.build.outputs.sat }} : pas de carrousel."
+
+  publier:
+    if: (github.event_name == 'schedule' && github.event.schedule == '41 9 * * 4') || (github.event_name == 'workflow_dispatch' && inputs.etape != 'fabriquer')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    concurrency:
+      group: carrousel-publier
+      cancel-in-progress: false
+    steps:
+      - name: Récupérer le code du dépôt
+        uses: actions/checkout@v4
+
+      - name: Configuration de Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Trouver l'aperçu à publier
+        id: find
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue list --label carrousel --state open --json number,body,labels --limit 50 > "$RUNNER_TEMP/issues.json"
+          TODAY=$(TZ=Europe/Paris date +%F) node -e '
+            const list = JSON.parse(require("fs").readFileSync(process.argv[1], "utf8"));
+            const today = process.env.TODAY;
+            const found = list.map((i) => {
+              const m = /<!-- carrousel:(\d{4}-\d{2}-\d{2}) -->/.exec(i.body || "");
+              return m && m[1] >= today ? { n: i.number, sat: m[1], labels: i.labels.map((l) => l.name) } : null;
+            }).filter(Boolean).sort((a, b) => a.sat.localeCompare(b.sat))[0];
+            const out = found
+              ? `number=${found.n}\nsat=${found.sat}\nig_done=${found.labels.includes("publie-instagram")}\nfb_done=${found.labels.includes("publie-facebook")}\n`
+              : "number=\n";
+            require("fs").appendFileSync(process.env.GITHUB_OUTPUT, out);
+          ' "$RUNNER_TEMP/issues.json"
+
+      - name: Rien à publier
+        if: steps.find.outputs.number == ''
+        run: echo "::notice::Aucun aperçu ouvert pour un week-end à venir (annulé, ou pas fabriqué) : rien n'est publié."
+
+      - name: Publication
+        id: post
+        if: steps.find.outputs.number != ''
+        continue-on-error: true
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          SAT: ${{ steps.find.outputs.sat }}
+          IG_DONE: ${{ steps.find.outputs.ig_done }}
+          FB_DONE: ${{ steps.find.outputs.fb_done }}
+          ESSAI: ${{ inputs.etape == 'essai' }}
+          RESULT_FILE: ${{ runner.temp }}/result.json
+        run: |
+          args="carrousel/$SAT"
+          if [ "$ESSAI" = "true" ]; then args="$args --essai"
+          elif [ "$IG_DONE" = "true" ] && [ "$FB_DONE" = "true" ]; then echo "Déjà publié."; exit 0
+          elif [ "$IG_DONE" = "true" ]; then args="$args --only=facebook"
+          elif [ "$FB_DONE" = "true" ]; then args="$args --only=instagram"; fi
+          node scripts/publish-social.js $args
+
+      - name: Compte rendu dans l'issue
+        if: steps.find.outputs.number != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          N: ${{ steps.find.outputs.number }}
+          ESSAI: ${{ inputs.etape == 'essai' }}
+          RESULT_FILE: ${{ runner.temp }}/result.json
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          if [ ! -f "$RESULT_FILE" ]; then
+            gh issue comment "$N" --body "❌ La publication n'a pas pu démarrer : voir $RUN_URL"
+            exit 1
+          fi
+          node -e '
+            const r = JSON.parse(require("fs").readFileSync(process.env.RESULT_FILE, "utf8"));
+            const essai = process.env.ESSAI === "true";
+            const lines = [];
+            if (essai) lines.push(r.errors.length ? "Essai (rien de publié) :" : "✅ Essai réussi : le jeton, les droits et les images fonctionnent. Rien n’a été publié.");
+            if (r.instagram) lines.push(`✅ Instagram : ${r.instagram}`);
+            if (r.facebook) lines.push(`✅ Facebook : ${r.facebook}`);
+            for (const e of r.errors) lines.push(`❌ ${e}`);
+            if (r.errors.length) lines.push("", `Journal : ${process.env.RUN_URL}. Relancer : Actions → « Carrousel du jeudi » → étape « publier » (seul ce qui a échoué repart).`);
+            require("fs").writeFileSync(process.env.RUNNER_TEMP + "/comment.md", lines.join("\n"));
+          '
+          gh issue comment "$N" --body-file "$RUNNER_TEMP/comment.md"
+          if [ "$ESSAI" = "true" ]; then
+            if node -e 'process.exit(JSON.parse(require("fs").readFileSync(process.env.RESULT_FILE,"utf8")).errors.length ? 1 : 0)'; then exit 0; else exit 1; fi
+          fi
+          ig=$(node -p 'JSON.parse(require("fs").readFileSync(process.env.RESULT_FILE,"utf8")).instagram || ""')
+          fb=$(node -p 'JSON.parse(require("fs").readFileSync(process.env.RESULT_FILE,"utf8")).facebook || ""')
+          [ -n "$ig" ] && gh issue edit "$N" --add-label publie-instagram
+          [ -n "$fb" ] && gh issue edit "$N" --add-label publie-facebook
+          labels=$(gh issue view "$N" --json labels --jq '[.labels[].name] | join(",")')
+          case "$labels" in
+            *publie-instagram*publie-facebook*|*publie-facebook*publie-instagram*)
+              gh issue close "$N" --reason completed
+              ;;
+            *)
+              echo "Publication incomplète : voir l'issue #$N."
+              exit 1
+              ;;
+          esac

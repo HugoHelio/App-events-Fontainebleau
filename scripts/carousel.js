@@ -2,9 +2,10 @@
 /**
  * Social carousel engine (20/11, §3.AC): the coming weekend as ready-to-post slides.
  *
- * Every Thursday the project lead posts « Ce week-end autour de Fontainebleau » on Instagram and
- * Facebook. This script writes the slides and the caption from data.json, so the post takes the
- * time of an upload; the person stays the channel (no API, no bot, nothing posted from here).
+ * Every Thursday « Ce week-end autour de Fontainebleau » goes to Instagram and Facebook. This script
+ * writes the slides and the caption from data.json. Since 06/12 (item 115 d) the workflow
+ * carousel.yml runs it with --publier on Wednesday, and scripts/publish-social.js posts on Thursday
+ * unless the project lead closed the preview issue. Nothing is posted from this script.
  *
  *   node scripts/carousel.js             coming weekend, 1080×1350 (Instagram / Facebook feed)
  *   node scripts/carousel.js --story     1080×1920 (stories, Reels cover)
@@ -12,6 +13,10 @@
  *   TODAY=2026-11-26 node scripts/carousel.js     as if run that day (Paris date)
  *   PICK=ACT_014,EVT_123 node scripts/carousel.js  these events, in this order (the editor's choice;
  *                                                   the confirmed-source rule still applies)
+ *   node scripts/carousel.js --publier   for the workflow: JPEG slides and post.json in
+ *                                        carrousel/<saturday>/ (committed and served by the site: the
+ *                                        Instagram API fetches images from a public address), the
+ *                                        preview issue's text in reports/; past weekends pruned
  *
  * Output (never committed, reports/ is ignored): reports/carrousel/<saturday>[-story]/
  *   slide-1.png … slide-N.png, legende-facebook.txt and legende-instagram.txt (caption to paste +
@@ -32,7 +37,8 @@
  *     the end unless --no-open: look before posting.
  *   - No event picture: 11 % of events carry one (item 67), and a photo whose rights we do not
  *     hold has no place in a post. The slides are typography and the four category colours.
- *   - Printed by Edge (or Chrome) in headless mode, like guides-pdf.js: local machine only.
+ *   - Printed by Edge or Chrome in headless mode (Chrome on the GitHub runner). Chromium writes a
+ *     real JPEG when the file name ends in .jpg; the Instagram API takes no PNG.
  *
  * Zero dependencies.
  */
@@ -206,6 +212,7 @@ function findBrowser() {
     'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe',
     'C:\\Program Files\\Microsoft\\Edge\\Application\\msedge.exe',
     'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe',
+    '/usr/bin/google-chrome', '/usr/bin/google-chrome-stable', '/usr/bin/chromium', '/usr/bin/chromium-browser',
   ].filter(Boolean).find((c) => fs.existsSync(c));
 }
 
@@ -223,8 +230,11 @@ function waitForFile(file, ms) {
 function shoot(browser, html, png, w, h, dir) {
   fs.rmSync(png, { force: true });
   let res;
+  // Ubuntu 24.04 (the GitHub runner) blocks the user namespaces Chrome's sandbox needs; the pages
+  // printed here are our own.
+  const extra = process.platform === 'linux' ? ['--no-sandbox'] : [];
   for (let attempt = 1; attempt <= 3 && !fs.existsSync(png); attempt++) {
-    res = spawnSync(browser, ['--headless=new', '--disable-gpu', '--hide-scrollbars', '--force-device-scale-factor=1',
+    res = spawnSync(browser, [...extra, '--headless=new', '--disable-gpu', '--hide-scrollbars', '--force-device-scale-factor=1',
       `--window-size=${w},${h}`, `--user-data-dir=${path.join(dir, `.profile-${attempt}`)}`,
       `--screenshot=${png}`, pathToFileURL(html).href], { encoding: 'utf8', timeout: 60000 });
     waitForFile(png, 15000);
@@ -232,9 +242,86 @@ function shoot(browser, html, png, w, h, dir) {
   if (!fs.existsSync(png)) throw new Error(`capture ratée : ${path.basename(png)} (${res.status}) ${String(res.stderr || '').slice(-300)}`);
 }
 
+// GitHub Markdown in the preview issue: titles come from the web, so no table break, no code span
+// break, and no @mention that would notify a stranger.
+const md = (s) => String(s == null ? '' : s).replace(/[|`<>]/g, ' ').replace(/@/g, '@​').replace(/\s+/g, ' ').trim();
+
+function issueBody(sel, list, files, captions, today) {
+  const repo = process.env.GITHUB_REPOSITORY || 'HugoHelio/App-events-Fontainebleau';
+  const raw = (f) => `https://raw.githubusercontent.com/${repo}/main/carrousel/${sel.sat}/${f}`;
+  const owner = String(process.env.CAROUSEL_NOTIFY || '').replace(/[^A-Za-z0-9-]/g, '');
+  const chosen = new Set(sel.picks.map((e) => e.id));
+  const others = sel.candidates.filter((e) => !chosen.has(e.id));
+  const fence = (t) => `\`\`\`text\n${t.replace(/```/g, "'''")}\n\`\`\``;
+  return [
+    `<!-- carrousel:${sel.sat} -->`,
+    `${owner ? `@${owner} ` : ''}Publication automatique **jeudi en fin de matinée** sur Instagram et sur la page Facebook (fabriqué le ${today}).`,
+    '',
+    '**Pour annuler : fermez cette issue avant.** Pour changer les sorties : onglet Actions → « Carrousel du jeudi » → « Run workflow », étape `fabriquer`, champ `pick` = les ids séparés par des virgules (liste en bas). La nouvelle issue remplace celle-ci.',
+    '',
+    files.map((f, i) => `<img src="${raw(f)}" width="270" alt="Image ${i + 1}">`).join(' '),
+    '',
+    '### Légende Instagram',
+    fence(captions.instagram),
+    '### Légende Facebook',
+    fence(captions.facebook),
+    '### Textes alternatifs',
+    fence(list.map((s, i) => `Image ${i + 1} : ${s.alt}`).join('\n')),
+    `### Autres sorties confirmées ce week-end (${others.length})`,
+    others.length ? ['| id | km | commune | sortie | quand |', '|---|---|---|---|---|',
+      ...others.map((e) => `| \`${md(e.id)}\` | ${Math.round(kmFrom(e))} | ${md(e.city)} | ${md(e.title)} | ${md(whenOf(e, sel.sat, sel.sun))} |`)].join('\n') : 'Aucune.',
+    '',
+  ].join('\n');
+}
+
+/**
+ * --publier (workflow carousel.yml): the slides as JPEG in carrousel/<saturday>/ with post.json,
+ * which publish-social.js reads. A rebuild empties the folder and stamps the file names, so neither
+ * the site's cache nor Instagram's fetcher can serve last build's images.
+ */
+function publishBuild(sel, today, browser) {
+  const [w, h] = [1080, 1350];
+  const work = path.join(ROOT, 'reports', 'carrousel', `${sel.sat}-publier`);
+  const out = path.join(ROOT, 'carrousel', sel.sat);
+  for (const d of [work, out]) {
+    fs.mkdirSync(d, { recursive: true });
+    for (const f of fs.readdirSync(d)) fs.rmSync(path.join(d, f), { recursive: true, force: true });
+  }
+  const stamp = Date.now().toString(36);
+  const list = slides(sel, false);
+  const files = list.map((s, i) => {
+    const html = path.join(work, `slide-${i + 1}.html`);
+    fs.writeFileSync(html, page(w, h, s.html));
+    const file = `slide-${i + 1}-${stamp}.jpg`;
+    shoot(browser, html, path.join(out, file), w, h, work);
+    return file;
+  });
+  const captions = { instagram: caption(sel, 'instagram'), facebook: caption(sel, 'facebook') };
+  const post = {
+    sat: sel.sat, sun: sel.sun, builtOn: today,
+    ids: sel.picks.map((e) => e.id),
+    images: files.map((file, i) => ({ file, alt: list[i].alt })),
+    caption: captions,
+  };
+  fs.writeFileSync(path.join(out, 'post.json'), JSON.stringify(post, null, 2) + '\n');
+  const issue = path.join(work, 'issue.md');
+  fs.writeFileSync(issue, issueBody(sel, list, files, captions, today));
+  // Past weekends go: four weeks of posts are enough to look back, the rest only weighs on the repo.
+  const base = path.join(ROOT, 'carrousel');
+  const keepFrom = G.addDays(today, -28);
+  for (const d of fs.readdirSync(base)) if (/^\d{4}-\d{2}-\d{2}$/.test(d) && d < keepFrom) fs.rmSync(path.join(base, d), { recursive: true, force: true });
+  return { dir: path.relative(ROOT, out).replace(/\\/g, '/'), issue, count: files.length };
+}
+
+function ghOutput(pairs) {
+  if (!process.env.GITHUB_OUTPUT) return;
+  fs.appendFileSync(process.env.GITHUB_OUTPUT, Object.entries(pairs).map(([k, v]) => `${k}=${v}\n`).join(''));
+}
+
 function main() {
-  const story = process.argv.includes('--story');
-  const htmlOnly = process.argv.includes('--html');
+  const publish = process.argv.includes('--publier');
+  const story = !publish && process.argv.includes('--story');
+  const htmlOnly = !publish && process.argv.includes('--html');
   const [w, h] = story ? [1080, 1920] : [1080, 1350];
   const today = process.env.TODAY || G.parisToday();
   const pick = String(process.env.PICK || '').split(',').map((x) => x.trim()).filter(Boolean);
@@ -242,6 +329,16 @@ function main() {
   const sel = select(loadEvents(), today, pick, maxKm);
   if (sel.picks.length < MIN_SLIDES) {
     console.log(`Seulement ${sel.picks.length} sortie(s) confirmée(s) pour le week-end du ${sel.sat} : pas de carrousel.`);
+    ghOutput({ count: 0, sat: sel.sat });
+    return;
+  }
+  if (publish) {
+    const browser = findBrowser();
+    if (!browser) throw new Error('Edge ou Chrome introuvable (BROWSER=… pour l’indiquer)');
+    const r = publishBuild(sel, today, browser);
+    console.log(`${r.count} images, week-end du ${sel.sat} → ${r.dir}`);
+    sel.picks.forEach((e) => console.log(`  · ${e.title} (${e.city}, ${Math.round(kmFrom(e))} km, ${e.source})`));
+    ghOutput({ count: r.count, sat: sel.sat, dir: r.dir, issue: r.issue });
     return;
   }
   const dir = path.join(ROOT, 'reports', 'carrousel', `${sel.sat}${story ? '-story' : ''}`);
