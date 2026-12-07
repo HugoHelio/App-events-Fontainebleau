@@ -3,30 +3,11 @@ VERSION:2.0
 PRODID:-//Fontainebleau Live//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Vernou-la-Celle-sur-Seine · Fontainebleau Live
+X-WR-CALNAME:vernou-la-celle-sur-seine · Fontainebleau Live
 X-WR-CALDESC:Sport\, culture et nature autour de Fontainebleau. Mis à jour
   automatiquement : vérifiez auprès de l’organisateur avant de vous dé
  placer.
 X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VEVENT
-UID:EVT_5bdbb38d9b@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:Marché de Noël de Vernou-la-Celle-sur-Seine
-LOCATION:Maison des associations\, Vernou-la-Celle-sur-Seine
-DESCRIPTION:Horaires : À partir de 10h00\n\nTarif : Entrée libre\n\nMarch
- é de Noël festif rassemblant exposants et animations à la Maison des as
- sociations.\n\nOrganisateur : https://brocabrac.fr/77/vernou-la-celle-sur-
- seine/1286129-marche-de-noel\n\nFiche : https://fontainebleaulive.fr/evene
- ments/marche-de-noel-de-vernou-la-celle-sur-seine-5bdbb38d9b/\n\nInformati
- ons collectées automatiquement : vérifiez-les auprès de l’organisateu
- r.
-URL:https://fontainebleaulive.fr/evenements/marche-de-noel-de-vernou-la-cel
- le-sur-seine-5bdbb38d9b/
-CATEGORIES:Culture & Ateliers
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR
