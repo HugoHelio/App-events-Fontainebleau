@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_ad9e28b1f3@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Ultimissimo\, la Framboise Frivole - Le Best-Of!
@@ -35,7 +35,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_ba9644e68b@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Destination Noël
@@ -58,7 +58,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_613e066d0f@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Humour : Ilyes Djadel – Déjà
@@ -80,7 +80,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_75c25ef44a@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Danse classique : Victoria Dauberville – CLASSIQUE ? Un ballet pa
@@ -106,7 +106,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_8b254bb73b@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Concert : Frédéric François
@@ -177,7 +177,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_ce37e283e8@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Secret(s) Médical - Une comédie avec Michel Cymes
@@ -201,7 +201,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_e8f82126e2@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Et Pendant ce Temps Sigmund Freudonne
@@ -225,7 +225,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_eb4801e996@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Mentalisme & Humour : Fabien Olicard – Albert
@@ -249,7 +249,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_a4e01e4a31@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Tutu - Chicos Mambo
@@ -269,6 +269,30 @@ URL:https://fontainebleaulive.fr/evenements/tutu-chicos-mambo-dammarie-les-
  lys-a4e01e4a31/
 CATEGORIES:Scène & Spectacles
 GEO:48.5185;2.62419
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_ae5ead2547@fontainebleaulive.fr
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:La Folle et Inconvenante Histoire des Femmes
+LOCATION:Espace Nino Ferrer\, Dammarie-les-Lys
+DESCRIPTION:Tarif : 20 €\n\nEntre humour\, dérision et émotion\, une od
+ yssée qui nous mène sur le long chemin de libération de la femme à tra
+ vers le temps. Ce spectacle met en scène une jeune femme qui\, par un liv
+ re d'histoire légué par sa grand-mère\, décide de donner enfin la paro
+ le aux grandes muettes des siècles passés\, les femmes. De la Préhistoi
+ re jusqu'au XXIème siècle\, elle donnera vie à des personnages féminin
+ s\, réels…\n\nOrganisateur : https://www.fnacspectacles.com/artist/la-f
+ olle-et-inconvenante-histoire-des-femmes/\n\nFiche : https://fontainebleau
+ live.fr/evenements/la-folle-et-inconvenante-histoire-des-femmes-dammarie-l
+ es-lys-ae5ead2547/\n\nInformations collectées automatiquement : vérifiez
+ -les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/la-folle-et-inconvenante-histoi
+ re-des-femmes-dammarie-les-lys-ae5ead2547/
+CATEGORIES:Scène & Spectacles
+GEO:48.51463;2.6347
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

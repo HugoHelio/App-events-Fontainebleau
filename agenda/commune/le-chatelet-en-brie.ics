@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_f71a214d6e@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Ciné jeunesse "La mission de chien Noël"
@@ -32,7 +32,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_d20490c775@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Feu d'artifice
@@ -69,6 +69,46 @@ DESCRIPTION:Horaires : 14h à 16h30\n\nTarif : 15€ par famille\n\nLe CCAS
 URL:https://fontainebleaulive.fr/evenements/pause-aidant-aide-le-chatelet-e
  n-brie-bd45ab3823/
 CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_deb775a28f@fontainebleaulive.fr
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Vœux du Maire à la population
+LOCATION:Salle de la Bergerie\, Le Châtelet-en-Brie
+DESCRIPTION:Horaires : 19h\n\nCérémonie conviviale des vœux du Maire pou
+ r revenir sur l’année écoulée et partager les projets pour 2027.\n\nO
+ rganisateur : https://www.chatelet-en-brie.fr/index.php/Agenda?idpage=9&id
+ metacontenu=2952&iddossiercontenu=42&positioncontenu=A1\n\nFiche : https:/
+ /fontainebleaulive.fr/evenements/voeux-du-maire-a-la-population-le-chatele
+ t-en-brie-deb775a28f/\n\nInformations collectées automatiquement : vérif
+ iez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/voeux-du-maire-a-la-population-
+ le-chatelet-en-brie-deb775a28f/
+CATEGORIES:Culture & Ateliers
+GEO:48.50344;2.78789
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_605c5b2281@fontainebleaulive.fr
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Nuits de la lecture
+LOCATION:Médiathèque\, Le Châtelet-en-Brie
+DESCRIPTION:Horaires : 17h\n\nTarif : Gratuit sur réservation\n\nPublic : 
+ Dès 5 ans\n\nSpectacle jeune public “Au lit !”\, un récit musical po
+ ur petits noctambules présenté dans le cadre des Nuits de la lecture.\n\
+ nOrganisateur : https://www.chatelet-en-brie.fr/index.php/Agenda?idpage=9&
+ idmetacontenu=2951&iddossiercontenu=42&positioncontenu=A1\n\nFiche : https
+ ://fontainebleaulive.fr/evenements/nuits-de-la-lecture-le-chatelet-en-brie
+ -605c5b2281/\n\nInformations collectées automatiquement : vérifiez-les a
+ uprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/nuits-de-la-lecture-le-chatelet
+ -en-brie-605c5b2281/
+CATEGORIES:Scène & Spectacles
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

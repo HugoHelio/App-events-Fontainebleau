@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_ba62e3c121@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Après-midi rencontre avec l’association Pouvoir Parler
@@ -30,8 +30,27 @@ CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_3c85a6c472@fontainebleaulive.fr
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261218
+SUMMARY:Et si vous redécouvriez l’église de Samois ?
+LOCATION:église Saint-Hilaire et Saint-Loup\, Samois-sur-Seine
+DESCRIPTION:Horaires : 16h30 ou 17h30 jusqu'à 18h30 ou 19h30\n\nUne belle 
+ occasion de découvrir le patrimoine samoisien à l'église Saint-Hilaire 
+ et Saint-Loup.\n\nOrganisateur : https://samois-sur-seine.fr/evenement/et-
+ si-vous-redecouvriez-leglise-de-samois/\n\nFiche : https://fontainebleauli
+ ve.fr/evenements/et-si-vous-redecouvriez-l-eglise-de-samois-samois-sur-sei
+ ne-3c85a6c472/\n\nInformations collectées automatiquement : vérifiez-les
+  auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/et-si-vous-redecouvriez-l-eglis
+ e-de-samois-samois-sur-seine-3c85a6c472/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_a5d59b0896@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Le Noêl des aînés
@@ -49,7 +68,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_6d9b7e1830@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Course de Noël de Samois-sur-Seine (12ᵉ édition)
@@ -68,7 +87,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_4762e2cdf5@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Réveillon de la Saint-Sylvestre avec LB SALSA
@@ -82,6 +101,23 @@ DESCRIPTION:Horaires : 22h\n\nTarif : 40 €\n\nSoirée dansante et festive
 URL:https://fontainebleaulive.fr/evenements/reveillon-de-la-saint-sylvestre
  -avec-lb-salsa-samois-sur-seine-4762e2cdf5/
 CATEGORIES:Scène & Spectacles
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_af22905a22@fontainebleaulive.fr
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Voeux du Maire
+LOCATION:LA SAMOISIENNE\, Samois-sur-Seine
+DESCRIPTION:Horaires : 11h00\n\nCérémonie des Vœux du Maire à La Samois
+ ienne.\n\nOrganisateur : https://samois-sur-seine.fr/evenement/voeux-du-ma
+ ire/\n\nFiche : https://fontainebleaulive.fr/evenements/voeux-du-maire-sam
+ ois-sur-seine-af22905a22/\n\nInformations collectées automatiquement : v
+ érifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/voeux-du-maire-samois-sur-seine
+ -af22905a22/
+CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

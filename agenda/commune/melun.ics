@@ -11,8 +11,30 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:EVT_3b0edf668c@fontainebleaulive.fr
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Rando pique-nique — De Melun à Ponthierry par le barrage des Viv
+ es Eaux
+LOCATION:Départ du parcours « De Melun à Ponthierry par le barrage des V
+ ives Eaux »\, Melun
+DESCRIPTION:Randonnée en petit groupe entre célibataires qui aiment march
+ er : 13 km\, 21 m de dénivelé positif\, niveau moyen. Inscription gratui
+ te sur RandoDate.\n\nOrganisateur : https://openagenda.com/randodate/event
+ s/rando-pique-nique-de-melun-a-ponthierry-par-le-barrage-des-vives-eaux\n\
+ nFiche : https://fontainebleaulive.fr/evenements/rando-pique-nique-de-melu
+ n-a-ponthierry-par-le-barrage-des-v-3b0edf668c/\n\nInformations collectée
+ s automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/rando-pique-nique-de-melun-a-po
+ nthierry-par-le-barrage-des-v-3b0edf668c/
+CATEGORIES:Nature & Environnement
+GEO:48.5276;2.65489
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_df4d4c166a@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Apéro des randonneurs — Melun
@@ -32,7 +54,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_27a2f68fb8@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Les Coquettes - Nouveau Spectacle
@@ -56,7 +78,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_84b0373edf@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Apéro des randonneurs — Melun
@@ -95,7 +117,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_ac19642dfe@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Apéro des randonneurs — Melun
@@ -115,7 +137,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_c2544a035d@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Histoires de nains\, géants et farfadets
@@ -133,7 +155,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_ea0b1a2959@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:The Lord of the Rings & The Hobbit – A Symphonic Experience
@@ -250,7 +272,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_26c11ea4a7@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Dirty Dancing - Le Tribute
@@ -317,7 +339,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_739f3fbe60@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Cine-Bal
@@ -339,7 +361,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_91086014b2@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Cine-Bal
@@ -361,7 +383,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_f16eed1e47@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Les Fortune Tellers
@@ -418,7 +440,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_53143c9452@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:200 ans après … la photographie\, c’est quoi ?
@@ -439,7 +461,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_c052f19193@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:LUMEN : Photographie 2027 : entre réel et génération
@@ -459,7 +481,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_c7125e0006@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:200 ans après … la photographie\, c’est quoi ?
@@ -480,7 +502,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_0e4c7a2a57@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:LUMEN : Photographie 2027 : entre réel et génération
@@ -494,6 +516,47 @@ DESCRIPTION:À l’occasion du Bicentenaire de la Photographie\, résultat
  ement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/lumen-photographie-2027-entre-r
  eel-et-generation-melun-0e4c7a2a57/
+CATEGORIES:Scène & Spectacles
+GEO:48.53597;2.64916
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_032e6561f3@fontainebleaulive.fr
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:200 ans après … la photographie\, c’est quoi ?
+LOCATION:Espace saint-jean\, Melun
+DESCRIPTION:Exposition photographique dans une autre salle d’expositions 
+ suite à un appel à candidature interrogeant les artistes à explorer les
+  mutations contemporaines de la photographie à l’ère du numérique.…
+ \n\nOrganisateur : https://openagenda.com/bicentenaire-photographie-fr/eve
+ nts/art-contemporain-la-photographie-daujourdhui\n\nFiche : https://fontai
+ nebleaulive.fr/evenements/200-ans-apres-la-photographie-c-est-quoi-melun-0
+ 32e6561f3/\n\nInformations collectées automatiquement : vérifiez-les aup
+ rès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/200-ans-apres-la-photographie-c
+ -est-quoi-melun-032e6561f3/
+CATEGORIES:Scène & Spectacles
+GEO:48.53935;2.66321
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_96c2e16227@fontainebleaulive.fr
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:LUMEN : Photographie 2027 : entre réel et génération
+LOCATION:Cité administrative de Melun\, Melun
+DESCRIPTION:À l’occasion du Bicentenaire de la Photographie\, résultat 
+ projeté d’un appel à candidatures sur les pratiques photographiques co
+ ntemporaines.\n\nOrganisateur : https://openagenda.com/bicentenaire-photog
+ raphie-fr/events/lumen-photographie-2027-entre-reel-et-generation\n\nFiche
+  : https://fontainebleaulive.fr/evenements/lumen-photographie-2027-entre-r
+ eel-et-generation-melun-96c2e16227/\n\nInformations collectées automatiqu
+ ement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/lumen-photographie-2027-entre-r
+ eel-et-generation-melun-96c2e16227/
 CATEGORIES:Scène & Spectacles
 GEO:48.53597;2.64916
 TRANSP:TRANSPARENT

@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_56ab579a68@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Atelier "Les Petites Mains du Patrimoine – Petites mains\, grande
@@ -33,7 +33,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_796282c967@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Atelier créatif cartes de Noël et de bonne année
@@ -54,7 +54,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_3b9010e265@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Don du sang
@@ -73,7 +73,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_41790a90cc@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:LES P’TITES COMPTINES À LA MÉDIATHÈQUE DE LA CHARITÉ ROYALE
@@ -92,7 +92,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_803880146c@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:LES P’TITES OREILLES À LA MÉDIATHÈQUE DE LA CHARITÉ ROYALE
@@ -149,7 +149,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_a4dc576686@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:LES BEL’BULLES À LA MÉDIATHÈQUE DE LA CHARITÉ ROYALE
@@ -169,7 +169,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_8ec71b5ed3@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:CERCLE DES PARENTS À LA MAISON DE L'ENFANCE
@@ -209,7 +209,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_ed22b15733@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261214
 SUMMARY:Exposition du club photo Le 8e Art à l'Hôtel de Ville
@@ -229,7 +229,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_4697e8841e@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Le Grand Monde du Petit Chat - La Rochette (77)
@@ -248,7 +248,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_cdf020a3aa@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261214
 SUMMARY:Marché de Noël à Fontainebleau
@@ -268,7 +268,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_ef027ac84f@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Marché de Noël du 11 au 13 et du 18 au 23 décembre
@@ -285,8 +285,26 @@ CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_8c0ecaa4c5@fontainebleaulive.fr
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261214
+SUMMARY:Marché de Noël du Swing Bar du 11 au 20 décembre
+LOCATION:Fontainebleau
+DESCRIPTION:Un marché de Noël organisé au Swing Bar.\n\nOrganisateur : h
+ ttps://www.fontainebleau-tourisme.com/fr/fiche/8090489/marche-de-noel-du-s
+ wing-bar-du-11-au-20-decembre/\n\nFiche : https://fontainebleaulive.fr/eve
+ nements/marche-de-noel-du-swing-bar-du-11-au-20-decembre-fontainebleau-8c0
+ ecaa4c5/\n\nInformations collectées automatiquement : vérifiez-les aupr
+ ès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/marche-de-noel-du-swing-bar-du-
+ 11-au-20-decembre-fontainebleau-8c0ecaa4c5/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_86b6cbc35a@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:AFMTÉLÉTHON
@@ -310,14 +328,14 @@ SUMMARY:Animation de Noël à Veneux-les-Sablons : participez au jeu « Qui
   est-ce ? »
 LOCATION:91 avenue de Fontainebleau\, Veneux-les-Sablons\, Moret-Loing-et-O
  rvanne
-DESCRIPTION:Horaires : 9h30 à 12h30\n\nTarif : Gratuit\n\nAnimation de No
- ël ludique inspirée du jeu « Qui est-ce ? » avec de nombreux lots à g
- agner chez les commerçants.\n\nOrganisateur : https://moretloingetorvanne
- .fr/events/animation-de-noel-a-veneux-les-sablons-participez-au-jeu-qui-es
- t-ce/\n\nFiche : https://fontainebleaulive.fr/evenements/animation-de-noel
- -a-veneux-les-sablons-participez-au-jeu-qui-moret-loing-et-orvanne-bd94898
- 1b4/\n\nInformations collectées automatiquement : vérifiez-les auprès d
- e l’organisateur.
+DESCRIPTION:Horaires : de 9h30 à 12h30\n\nTarif : gratuit\n\nAnimation de 
+ Noël ludique inspirée du jeu « Qui est-ce ? » avec de nombreux lots à
+  gagner chez les commerçants.\n\nOrganisateur : https://moretloingetorvan
+ ne.fr/events/animation-de-noel-a-veneux-les-sablons-participez-au-jeu-qui-
+ est-ce/\n\nFiche : https://fontainebleaulive.fr/evenements/animation-de-no
+ el-a-veneux-les-sablons-participez-au-jeu-qui-moret-loing-et-orvanne-bd948
+ 981b4/\n\nInformations collectées automatiquement : vérifiez-les auprès
+  de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/animation-de-noel-a-veneux-les-
  sablons-participez-au-jeu-qui-moret-loing-et-orvanne-bd948981b4/
 CATEGORIES:Culture & Ateliers
@@ -326,7 +344,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_ba62e3c121@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Après-midi rencontre avec l’association Pouvoir Parler
@@ -345,7 +363,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_521eb2f761@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Atelier créatif intergénérationnel
@@ -365,7 +383,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_da0c707be7@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Atelier tricot
@@ -384,7 +402,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_3b6186d716@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Deux sur la balançoire
@@ -402,8 +420,27 @@ GEO:48.4049;2.69855
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_3c85a6c472@fontainebleaulive.fr
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261218
+SUMMARY:Et si vous redécouvriez l’église de Samois ?
+LOCATION:église Saint-Hilaire et Saint-Loup\, Samois-sur-Seine
+DESCRIPTION:Horaires : 16h30 ou 17h30 jusqu'à 18h30 ou 19h30\n\nUne belle 
+ occasion de découvrir le patrimoine samoisien à l'église Saint-Hilaire 
+ et Saint-Loup.\n\nOrganisateur : https://samois-sur-seine.fr/evenement/et-
+ si-vous-redecouvriez-leglise-de-samois/\n\nFiche : https://fontainebleauli
+ ve.fr/evenements/et-si-vous-redecouvriez-l-eglise-de-samois-samois-sur-sei
+ ne-3c85a6c472/\n\nInformations collectées automatiquement : vérifiez-les
+  auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/et-si-vous-redecouvriez-l-eglis
+ e-de-samois-samois-sur-seine-3c85a6c472/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_37ab455673@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Héri’Lud
@@ -419,7 +456,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_0817cd9c12@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Marché de Noël
@@ -438,12 +475,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_0de798e8e7@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Marché de Noël
 LOCATION:Salle Georges Barrois\, 24 rue des Hautes Bornes\, Montigny-sur-Lo
- ing\, Montigny-sur-Loing
+ ing
 DESCRIPTION:Horaires : 10h à 19h\n\nMarché de Noël organisé à Montigny
  -sur-Loing pour trouver des idées de cadeaux et profiter de l'ambiance fe
  stive.\n\nOrganisateur : https://www.ccmsl.fr/actu-et-agendas/agenda.html#
@@ -453,11 +490,12 @@ DESCRIPTION:Horaires : 10h à 19h\n\nMarché de Noël organisé à Montigny
 URL:https://fontainebleaulive.fr/evenements/marche-de-noel-montigny-sur-loi
  ng-0de798e8e7/
 CATEGORIES:Culture & Ateliers
+GEO:48.33296;2.73996
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_e4eb2af270@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Marché de Noël Cambodgien du 12 décembre
@@ -496,7 +534,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_99443a33d4@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Marché de Noël de Noisy-sur-École
@@ -516,11 +554,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_765d7fa7b9@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
 SUMMARY:Marché de Noël de Thomery
-LOCATION:Salle de la Plage\, 1 chemin des Prés\, Thomery\, Thomery
+LOCATION:Salle de la Plage\, 1 chemin des Prés\, Thomery
 DESCRIPTION:Horaires : 2026-12-12 : 10h–19h \; 2026-12-13 : 10h–18h\n\n
  Tarif : Entrée libre\n\nMarché de Noël convivial installé à la salle 
  de la Plage pour les fêtes de fin d'année.\n\nOrganisateur : https://www
@@ -535,7 +573,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_755fe6e98c@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Marché de Noël du 11 au 13 et du 18 au 23 décembre
@@ -553,7 +591,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_6d56ffe688@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
 SUMMARY:Marché de Noel du 12 au 13 décembre 2026
@@ -578,12 +616,12 @@ DTEND;VALUE=DATE:20261213
 SUMMARY:Noël pour les enfants de 3 à 8 ans
 LOCATION:Maison des Associations\, 25 Ter rue du Port ( Veneux-Les Sablons)
   à Moret-Loing-et-Orvanne\, Moret-Loing-et-Orvanne
-DESCRIPTION:Horaires : 14h à 17h\n\nTarif : Gratuit (sur réservation)\n\n
- Événement festif spécialement dédié aux enfants de 3 à 8 ans.\n\nOrg
- anisateur : https://www.ccmsl.fr/actu-et-agendas/agenda.html#2026-12-12-no
- eldesenfants\n\nFiche : https://fontainebleaulive.fr/evenements/noel-pour-
- les-enfants-de-3-a-8-ans-moret-loing-et-orvanne-3d7dd3ebee/\n\nInformation
- s collectées automatiquement : vérifiez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : 14h à 17h\n\nTarif : gratuit sur réservation\n\nÉ
+ vénement festif spécialement dédié aux enfants de 3 à 8 ans.\n\nOrgan
+ isateur : https://www.ccmsl.fr/actu-et-agendas/agenda.html#2026-12-12-noel
+ desenfants\n\nFiche : https://fontainebleaulive.fr/evenements/noel-pour-le
+ s-enfants-de-3-a-8-ans-moret-loing-et-orvanne-3d7dd3ebee/\n\nInformations 
+ collectées automatiquement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/noel-pour-les-enfants-de-3-a-8-
  ans-moret-loing-et-orvanne-3d7dd3ebee/
 CATEGORIES:Culture & Ateliers
@@ -591,7 +629,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_c59964a29a@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Soirée Choucroute
@@ -630,7 +668,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_cec8357113@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:VISITE DE QUARTIER LILAS/SAINT-HONORÉ
@@ -651,7 +689,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_17edeb2692@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Visites guidées du musée
@@ -688,7 +726,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_996e031f1d@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Atelier "couronne-arbre de Noël"
@@ -724,7 +762,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_e894b7314b@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Deux sur la balançoire
@@ -743,11 +781,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_45e64ff4e2@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Marché de Noël à La Canopée
-LOCATION:Résidence La Canopée – 6-7\, Rue de la Gare\, Saint-Mammès
+LOCATION:Résidence La Canopée\, 6-7 rue de la Gare\, Saint-Mammès
 DESCRIPTION:Horaires : 10H00 À 18H00\n\nTarif : Gratuit\n\nStands d’arti
  sans et créateurs\, gourmandises\, animations\, présence du Père Noël 
  et ambiance musicale.\n\nOrganisateur : https://www.saint-mammes.com/march
@@ -780,7 +818,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_29ec5e3127@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Marché de Noël du 11 au 13 et du 18 au 23 décembre
@@ -798,7 +836,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_0b74c618b1@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Stage chorégraphies mythiques – Claude François
@@ -818,7 +856,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_47db016fd4@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Conférence de Jean VITTET "Marie-Antoinette et Louis XVI à Fontai
@@ -841,7 +879,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_8b851449c4@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:CONSEIL MUNICIPAL
@@ -860,7 +898,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_13c90b10a5@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Atelier "Les Petites Mains du Patrimoine – Petites mains\, grande
@@ -881,7 +919,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_8772659a96@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Atelier lanternes – Médiathèque
@@ -901,7 +939,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_598df3a3ec@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Le Bruit qui Pense
@@ -919,7 +957,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_6225872f22@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Rencontre santé – Atelier « cœur de femmes »
@@ -938,7 +976,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_a139f212f7@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Conférence de l'INSEAD : "Dans l'incertitude et les risques d'aujo
@@ -960,7 +998,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_a5d59b0896@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Le Noêl des aînés
@@ -978,7 +1016,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_2717715ec6@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Marché de Noël
@@ -997,18 +1035,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_58e7863250@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Conférence les Routes de la soie
-LOCATION:Fontainebleau
-DESCRIPTION:Tarif : Tarif réduit : 10 € (Pour les enfants jusqu'à 15 an
- s)\, Tarif unique : 15 €. Gra…\n\nUne conférence culturelle dédiée 
- à la découverte et à l'histoire des routes de la soie.\n\nOrganisateur 
- : https://www.fontainebleau-tourisme.com/fr/fiche/8088088/conference-les-r
- outes-de-la-soie/\n\nFiche : https://fontainebleaulive.fr/evenements/confe
- rence-les-routes-de-la-soie-fontainebleau-58e7863250/\n\nInformations coll
- ectées automatiquement : vérifiez-les auprès de l’organisateur.
+LOCATION:Hôtel Mercure Demeures de Campagne\, 41 rue Royale\, Fontaineblea
+ u
+DESCRIPTION:Horaires : 19h\n\nTarif : Tarif réduit : 10 € (Pour les enfa
+ nts jusqu'à 15 ans)\, Tarif unique : 15 €. Gra…\n\nUne conférence cu
+ lturelle dédiée à la découverte et à l'histoire des routes de la soie
+ .\n\nOrganisateur : https://www.fontainebleau-tourisme.com/fr/fiche/808808
+ 8/conference-les-routes-de-la-soie/\n\nFiche : https://fontainebleaulive.f
+ r/evenements/conference-les-routes-de-la-soie-fontainebleau-58e7863250/\n\
+ nInformations collectées automatiquement : vérifiez-les auprès de l’o
+ rganisateur.
 URL:https://fontainebleaulive.fr/evenements/conference-les-routes-de-la-soi
  e-fontainebleau-58e7863250/
 CATEGORIES:Culture & Ateliers
@@ -1016,7 +1056,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_4810b17df1@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261222
 SUMMARY:Marché de Noël de Moret-sur-Loing
@@ -1035,8 +1075,44 @@ GEO:48.36846;2.82629
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_915c0cb017@fontainebleaulive.fr
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Marché de Noël du 11 au 13 et du 18 au 23 décembre
+LOCATION:Bourron-Marlotte\, Bourron-Marlotte
+DESCRIPTION:Tarif : Gratuit.\n\nUn marché traditionnel pour célébrer les
+  fêtes de fin d'année.\n\nOrganisateur : https://www.fontainebleau-touri
+ sme.com/fr/fiche/8050980/marche-de-noel-du-11-au-13-et-du-18-au-23-decembr
+ e/\n\nFiche : https://fontainebleaulive.fr/evenements/marche-de-noel-du-11
+ -au-13-et-du-18-au-23-decembre-bourron-marlotte-915c0cb017/\n\nInformation
+ s collectées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/marche-de-noel-du-11-au-13-et-d
+ u-18-au-23-decembre-bourron-marlotte-915c0cb017/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_0e901c316a@fontainebleaulive.fr
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Marché de Noël du Swing Bar du 11 au 20 décembre
+LOCATION:Fontainebleau
+DESCRIPTION:Un marché de Noël organisé au Swing Bar.\n\nOrganisateur : h
+ ttps://www.fontainebleau-tourisme.com/fr/fiche/8090489/marche-de-noel-du-s
+ wing-bar-du-11-au-20-decembre/\n\nFiche : https://fontainebleaulive.fr/eve
+ nements/marche-de-noel-du-swing-bar-du-11-au-20-decembre-fontainebleau-0e9
+ 01c316a/\n\nInformations collectées automatiquement : vérifiez-les aupr
+ ès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/marche-de-noel-du-swing-bar-du-
+ 11-au-20-decembre-fontainebleau-0e901c316a/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_412761fefa@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:RDV MÉDIATION NUMÉRIQUE À LA MÉDIATHÈQUE DE LA CHARITÉ ROYALE
@@ -1056,7 +1132,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_78cfc8340d@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Art Urbain & workshops tous les 1er et 3eme samedis du mois
@@ -1076,7 +1152,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_af815ef7af@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Atelier "Lutins de la forêt"
@@ -1114,7 +1190,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_c2544a035d@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Histoires de nains\, géants et farfadets
@@ -1132,17 +1208,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_9235a96d0e@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Le latin retrouvé – Médiathèque
 LOCATION:Médiathèque de Milly-la-Forêt\, Milly-la-Forêt
-DESCRIPTION:Horaires : 10h à 12h\n\nRencontre autour de la lecture de text
- es latins (Virgile\, Énéide).\n\nOrganisateur : https://www.milly-la-for
- et.fr/2026/11/20/19-12-26-le-latin-retrouve-mediatheque/\n\nFiche : https:
- //fontainebleaulive.fr/evenements/le-latin-retrouve-mediatheque-milly-la-f
- oret-9235a96d0e/\n\nInformations collectées automatiquement : vérifiez-l
- es auprès de l’organisateur.
+DESCRIPTION:Horaires : 10h à 12h\n\nTarif : gratuit\n\nRencontre autour de
+  la lecture de textes latins (Virgile\, Énéide).\n\nOrganisateur : https
+ ://www.milly-la-foret.fr/2026/11/20/19-12-26-le-latin-retrouve-mediatheque
+ /\n\nFiche : https://fontainebleaulive.fr/evenements/le-latin-retrouve-med
+ iatheque-milly-la-foret-9235a96d0e/\n\nInformations collectées automatiqu
+ ement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/le-latin-retrouve-mediatheque-m
  illy-la-foret-9235a96d0e/
 CATEGORIES:Culture & Ateliers
@@ -1150,7 +1226,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_73c768adc2@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261225
 SUMMARY:Le petit train du château de Fontainebleau
@@ -1171,7 +1247,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_d3e57063ae@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261223
 SUMMARY:Marché de Noël artisanal de Moret-sur-Loing
@@ -1189,8 +1265,26 @@ GEO:48.37226;2.81721
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_e9d19483ff@fontainebleaulive.fr
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Marché de Noël du 11 au 13 et du 18 au 23 décembre
+LOCATION:Bourron-Marlotte\, Bourron-Marlotte
+DESCRIPTION:Tarif : Gratuit.\n\nUn marché traditionnel pour célébrer les
+  fêtes de fin d'année.\n\nOrganisateur : https://www.fontainebleau-touri
+ sme.com/fr/fiche/8050980/marche-de-noel-du-11-au-13-et-du-18-au-23-decembr
+ e/\n\nFiche : https://fontainebleaulive.fr/evenements/marche-de-noel-du-11
+ -au-13-et-du-18-au-23-decembre-bourron-marlotte-e9d19483ff/\n\nInformation
+ s collectées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/marche-de-noel-du-11-au-13-et-d
+ u-18-au-23-decembre-bourron-marlotte-e9d19483ff/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_c0b78ab114@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Noël au Marché
@@ -1208,7 +1302,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_2b657dcc25@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Participez au défilé de traîneaux de Noël !
@@ -1228,7 +1322,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_7fb1b701f9@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Visites guidées du musée
@@ -1264,7 +1358,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_ee57373bbe@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Marché de Noël "Episy fête Noël"
@@ -1283,7 +1377,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_499cce4a82@fontainebleaulive.fr
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Marché de Noël d’Épisy
@@ -1301,8 +1395,62 @@ GEO:48.33419;2.78562
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_d5c1c9e371@fontainebleaulive.fr
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Marché de Noël du 11 au 13 et du 18 au 23 décembre
+LOCATION:Bourron-Marlotte\, Bourron-Marlotte
+DESCRIPTION:Tarif : Gratuit.\n\nUn marché traditionnel pour célébrer les
+  fêtes de fin d'année.\n\nOrganisateur : https://www.fontainebleau-touri
+ sme.com/fr/fiche/8050980/marche-de-noel-du-11-au-13-et-du-18-au-23-decembr
+ e/\n\nFiche : https://fontainebleaulive.fr/evenements/marche-de-noel-du-11
+ -au-13-et-du-18-au-23-decembre-bourron-marlotte-d5c1c9e371/\n\nInformation
+ s collectées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/marche-de-noel-du-11-au-13-et-d
+ u-18-au-23-decembre-bourron-marlotte-d5c1c9e371/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_90e6d2ea91@fontainebleaulive.fr
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Marché de Noël du 11 au 13 et du 18 au 23 décembre
+LOCATION:Bourron-Marlotte\, Bourron-Marlotte
+DESCRIPTION:Tarif : Gratuit.\n\nUn marché traditionnel pour célébrer les
+  fêtes de fin d'année.\n\nOrganisateur : https://www.fontainebleau-touri
+ sme.com/fr/fiche/8050980/marche-de-noel-du-11-au-13-et-du-18-au-23-decembr
+ e/\n\nFiche : https://fontainebleaulive.fr/evenements/marche-de-noel-du-11
+ -au-13-et-du-18-au-23-decembre-bourron-marlotte-90e6d2ea91/\n\nInformation
+ s collectées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/marche-de-noel-du-11-au-13-et-d
+ u-18-au-23-decembre-bourron-marlotte-90e6d2ea91/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_d58574d8d0@fontainebleaulive.fr
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Marché de Noël du 11 au 13 et du 18 au 23 décembre
+LOCATION:Bourron-Marlotte\, Bourron-Marlotte
+DESCRIPTION:Tarif : Gratuit.\n\nUn marché traditionnel pour célébrer les
+  fêtes de fin d'année.\n\nOrganisateur : https://www.fontainebleau-touri
+ sme.com/fr/fiche/8050980/marche-de-noel-du-11-au-13-et-du-18-au-23-decembr
+ e/\n\nFiche : https://fontainebleaulive.fr/evenements/marche-de-noel-du-11
+ -au-13-et-du-18-au-23-decembre-bourron-marlotte-d58574d8d0/\n\nInformation
+ s collectées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/marche-de-noel-du-11-au-13-et-d
+ u-18-au-23-decembre-bourron-marlotte-d58574d8d0/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_15c67f23c5@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Atelier "Carte de vœux brodée"
@@ -1320,8 +1468,26 @@ CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_bd74c8eb31@fontainebleaulive.fr
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Marché de Noël du 11 au 13 et du 18 au 23 décembre
+LOCATION:Bourron-Marlotte\, Bourron-Marlotte
+DESCRIPTION:Tarif : Gratuit.\n\nUn marché traditionnel pour célébrer les
+  fêtes de fin d'année.\n\nOrganisateur : https://www.fontainebleau-touri
+ sme.com/fr/fiche/8050980/marche-de-noel-du-11-au-13-et-du-18-au-23-decembr
+ e/\n\nFiche : https://fontainebleaulive.fr/evenements/marche-de-noel-du-11
+ -au-13-et-du-18-au-23-decembre-bourron-marlotte-bd74c8eb31/\n\nInformation
+ s collectées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/marche-de-noel-du-11-au-13-et-d
+ u-18-au-23-decembre-bourron-marlotte-bd74c8eb31/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_ac7e3eec07@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Marché Saint-Louis
@@ -1340,7 +1506,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_d2738127ef@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Messes de Noël
@@ -1359,7 +1525,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_b9f0b449aa@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Veillée de Noël
@@ -1378,7 +1544,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_98f71a3219@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Culte de Noël
@@ -1397,7 +1563,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_a3a3916590@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Messe de Noël
@@ -1415,7 +1581,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_afe605852e@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:RDV ACTUA’LITTÉ À LA MÉDIATHÈQUE DE LA CHARITÉ ROYALE
@@ -1435,7 +1601,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_73de22621f@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Atelier aquarelle botanique "Au gui l'an neuf"
@@ -1454,7 +1620,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_1077e57a94@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Marché Saint-Louis
@@ -1473,7 +1639,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_f1a9b77e3d@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Art Urbain & workshops tous les 1er et 3eme samedis du mois
@@ -1493,7 +1659,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_129f36cd9f@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:CÉRÉMONIE DES VOEUX DU MAIRE AUX BELLIFONTAINS
@@ -1534,7 +1700,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_e4bf80fd4a@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Cérémonie des vœux du Maire
@@ -1547,6 +1713,26 @@ DESCRIPTION:Horaires : 20:00\n\nCérémonie conviviale des vœux du Maire a
 URL:https://fontainebleaulive.fr/evenements/ceremonie-des-voeux-du-maire-he
  ricy-e4bf80fd4a/
 CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_deb775a28f@fontainebleaulive.fr
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Vœux du Maire à la population
+LOCATION:Salle de la Bergerie\, Le Châtelet-en-Brie
+DESCRIPTION:Horaires : 19h\n\nCérémonie conviviale des vœux du Maire pou
+ r revenir sur l’année écoulée et partager les projets pour 2027.\n\nO
+ rganisateur : https://www.chatelet-en-brie.fr/index.php/Agenda?idpage=9&id
+ metacontenu=2952&iddossiercontenu=42&positioncontenu=A1\n\nFiche : https:/
+ /fontainebleaulive.fr/evenements/voeux-du-maire-a-la-population-le-chatele
+ t-en-brie-deb775a28f/\n\nInformations collectées automatiquement : vérif
+ iez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/voeux-du-maire-a-la-population-
+ le-chatelet-en-brie-deb775a28f/
+CATEGORIES:Culture & Ateliers
+GEO:48.50344;2.78789
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1569,7 +1755,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_f970d6e89c@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:VISITE DE QUARTIER PROVENCEAUX
@@ -1588,7 +1774,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_5978341773@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Visites guidées du musée
@@ -1606,18 +1792,54 @@ CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_af22905a22@fontainebleaulive.fr
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Voeux du Maire
+LOCATION:LA SAMOISIENNE\, Samois-sur-Seine
+DESCRIPTION:Horaires : 11h00\n\nCérémonie des Vœux du Maire à La Samois
+ ienne.\n\nOrganisateur : https://samois-sur-seine.fr/evenement/voeux-du-ma
+ ire/\n\nFiche : https://fontainebleaulive.fr/evenements/voeux-du-maire-sam
+ ois-sur-seine-af22905a22/\n\nInformations collectées automatiquement : v
+ érifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/voeux-du-maire-samois-sur-seine
+ -af22905a22/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_a1344a4c74@fontainebleaulive.fr
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:CONVERSATIONS AVEC L'HISTOIRE : APÉRO-CAUSERIE
+LOCATION:Hôtel Victoria\, Fontainebleau
+DESCRIPTION:Horaires : 19h\n\nTarif : Tarif : 10€ donnant accès à la ca
+ userie et au buffet apéritif. Places limitées\,…\n\nOrganisateur : htt
+ ps://www.flc-fontainebleau.fr/agenda-des-evenements/439/conversations-avec
+ -l-histoire--apero-causerie/\n\nFiche : https://fontainebleaulive.fr/evene
+ ments/conversations-avec-l-histoire-apero-causerie-fontainebleau-a1344a4c7
+ 4/\n\nInformations collectées automatiquement : vérifiez-les auprès de 
+ l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/conversations-avec-l-histoire-a
+ pero-causerie-fontainebleau-a1344a4c74/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_e5b13a67b8@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Le latin retrouvé – Médiathèque
 LOCATION:Médiathèque de Milly-la-Forêt\, Milly-la-Forêt
-DESCRIPTION:Horaires : 10h à 12h\n\nRencontre autour de la lecture de text
- es latins (Tacite\, Annales 1).\n\nOrganisateur : https://www.milly-la-for
- et.fr/2026/11/20/16-01-27-le-latin-retrouve-mediatheque/\n\nFiche : https:
- //fontainebleaulive.fr/evenements/le-latin-retrouve-mediatheque-milly-la-f
- oret-e5b13a67b8/\n\nInformations collectées automatiquement : vérifiez-l
- es auprès de l’organisateur.
+DESCRIPTION:Horaires : 10h à 12h\n\nTarif : gratuit\n\nRencontre autour de
+  la lecture de textes latins (Tacite\, Annales 1).\n\nOrganisateur : https
+ ://www.milly-la-foret.fr/2026/11/20/16-01-27-le-latin-retrouve-mediatheque
+ /\n\nFiche : https://fontainebleaulive.fr/evenements/le-latin-retrouve-med
+ iatheque-milly-la-foret-e5b13a67b8/\n\nInformations collectées automatiqu
+ ement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/le-latin-retrouve-mediatheque-m
  illy-la-foret-e5b13a67b8/
 CATEGORIES:Culture & Ateliers
@@ -1625,7 +1847,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_6d309d70b5@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Visite guidée de l'Ecole Militaire d'Equitation
@@ -1661,8 +1883,26 @@ CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_5672108034@fontainebleaulive.fr
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Cérémonie des Vœux à la population
+LOCATION:Gymnase A. Poirier\, Bourron-Marlotte
+DESCRIPTION:Horaires : 16h00\n\nCérémonie des Vœux à la population au G
+ ymnase A. Poirier.\n\nOrganisateur : https://bourronmarlotte.fr/agenda/cer
+ emonie-des-voeux-a-la-population/\n\nFiche : https://fontainebleaulive.fr/
+ evenements/ceremonie-des-voeux-a-la-population-bourron-marlotte-5672108034
+ /\n\nInformations collectées automatiquement : vérifiez-les auprès de l
+ ’organisateur.
+URL:https://fontainebleaulive.fr/evenements/ceremonie-des-voeux-a-la-popula
+ tion-bourron-marlotte-5672108034/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_fb2c39233f@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Conférence de l'INSEAD : "La finance et son impact sur le climat :
@@ -1704,7 +1944,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_d1eeb3658b@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:La Nuit de la Lecture à Avon
@@ -1722,7 +1962,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_8cccbf91a6@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270125
 SUMMARY:Nuit de la lecture
@@ -1779,17 +2019,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_240c082ac1@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Le latin retrouvé – Médiathèque
 LOCATION:Médiathèque de Milly-la-Forêt\, Milly-la-Forêt
-DESCRIPTION:Horaires : 10h à 12h\n\nRencontre autour de la lecture de text
- es latins (Tacite\, Annales 2).\n\nOrganisateur : https://www.milly-la-for
- et.fr/2026/11/20/30-01-27-le-latin-retrouve-mediatheque/\n\nFiche : https:
- //fontainebleaulive.fr/evenements/le-latin-retrouve-mediatheque-milly-la-f
- oret-240c082ac1/\n\nInformations collectées automatiquement : vérifiez-l
- es auprès de l’organisateur.
+DESCRIPTION:Horaires : 10h à 12h\n\nTarif : gratuit\n\nRencontre autour de
+  la lecture de textes latins (Tacite\, Annales 2).\n\nOrganisateur : https
+ ://www.milly-la-foret.fr/2026/11/20/30-01-27-le-latin-retrouve-mediatheque
+ /\n\nFiche : https://fontainebleaulive.fr/evenements/le-latin-retrouve-med
+ iatheque-milly-la-foret-240c082ac1/\n\nInformations collectées automatiqu
+ ement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/le-latin-retrouve-mediatheque-m
  illy-la-foret-240c082ac1/
 CATEGORIES:Culture & Ateliers
@@ -1797,7 +2037,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_f3630551c6@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Stage photographique magie de la forêt
@@ -1817,7 +2057,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_df0ba9c872@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Visite guidée de l'Ecole Militaire d'Equitation
@@ -1857,7 +2097,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_7a7730f977@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270214
 SUMMARY:Sur le fil des émotions - Fontainebleau (77)
@@ -1877,7 +2117,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_dd672ac538@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Visite guidée de l'Ecole Militaire d'Equitation
@@ -1914,7 +2154,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_371e1a0206@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Visite guidée de l'Ecole Militaire d'Equitation
@@ -1949,7 +2189,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_6270439e18@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Visite de quartier Damesme
@@ -1968,7 +2208,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_3e3723c311@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Visite guidée de l'Ecole Militaire d'Equitation

@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_521eb2f761@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Atelier créatif intergénérationnel
@@ -32,12 +32,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_0de798e8e7@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Marché de Noël
 LOCATION:Salle Georges Barrois\, 24 rue des Hautes Bornes\, Montigny-sur-Lo
- ing\, Montigny-sur-Loing
+ ing
 DESCRIPTION:Horaires : 10h à 19h\n\nMarché de Noël organisé à Montigny
  -sur-Loing pour trouver des idées de cadeaux et profiter de l'ambiance fe
  stive.\n\nOrganisateur : https://www.ccmsl.fr/actu-et-agendas/agenda.html#
@@ -47,11 +47,12 @@ DESCRIPTION:Horaires : 10h à 19h\n\nMarché de Noël organisé à Montigny
 URL:https://fontainebleaulive.fr/evenements/marche-de-noel-montigny-sur-loi
  ng-0de798e8e7/
 CATEGORIES:Culture & Ateliers
+GEO:48.33296;2.73996
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_6510ecad38@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Cirque clownesque et musical " O'RAGE"

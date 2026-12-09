@@ -11,6 +11,28 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:EVT_3b0edf668c@fontainebleaulive.fr
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Rando pique-nique — De Melun à Ponthierry par le barrage des Viv
+ es Eaux
+LOCATION:Départ du parcours « De Melun à Ponthierry par le barrage des V
+ ives Eaux »\, Melun
+DESCRIPTION:Randonnée en petit groupe entre célibataires qui aiment march
+ er : 13 km\, 21 m de dénivelé positif\, niveau moyen. Inscription gratui
+ te sur RandoDate.\n\nOrganisateur : https://openagenda.com/randodate/event
+ s/rando-pique-nique-de-melun-a-ponthierry-par-le-barrage-des-vives-eaux\n\
+ nFiche : https://fontainebleaulive.fr/evenements/rando-pique-nique-de-melu
+ n-a-ponthierry-par-le-barrage-des-v-3b0edf668c/\n\nInformations collectée
+ s automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/rando-pique-nique-de-melun-a-po
+ nthierry-par-le-barrage-des-v-3b0edf668c/
+CATEGORIES:Nature & Environnement
+GEO:48.5276;2.65489
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_3484645f8a@fontainebleaulive.fr
 DTSTAMP:20261128T000000Z
 DTSTART;VALUE=DATE:20261210
@@ -32,7 +54,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_7cd51c51f8@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Apéro des randonneurs — Fontainebleau
@@ -52,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_df4d4c166a@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Apéro des randonneurs — Melun
@@ -107,7 +129,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_77854a8f5d@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Rando célibataires — Episy-Ecuelles
@@ -165,7 +187,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_d4cbc3fb2c@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Apéro des randonneurs — Fontainebleau
@@ -185,7 +207,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_84b0373edf@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Apéro des randonneurs — Melun
@@ -205,7 +227,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_a708d476ff@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Apéro des randonneurs — Fontainebleau
@@ -225,7 +247,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_ac19642dfe@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Apéro des randonneurs — Melun
@@ -245,7 +267,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_a3ee05f7b8@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Rando célibataires — Un grand tour dans le Massif des Trois Pign
@@ -323,7 +345,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_66c606f1b4@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Rando-resto — Fontainebleau
@@ -343,7 +365,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_dcce56b10d@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Rando-resto — Melun
@@ -363,7 +385,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_91a27e9454@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Rando-resto — Fontainebleau
@@ -407,14 +429,15 @@ DTEND;VALUE=DATE:20270124
 SUMMARY:Visite guidée « Sur la trace des animaux en forêt de Fontaineble
  au »
 LOCATION:Forêt de Fontainebleau\, Fontainebleau\, Fontainebleau
-DESCRIPTION:Horaires : Départ à 14h00\n\nTarif : Sur réservation payante
- \n\nApprenez à repérer et interpréter les empreintes et indices laissé
- s par la faune sauvage en forêt de Fontainebleau.\n\nOrganisateur : https
- ://www.fontainebleau-tourisme.com/fr/fiche/5643672/visite-sur-la-trace-des
- -animaux-en-foret-de-fontainebleau/\n\nFiche : https://fontainebleaulive.f
- r/evenements/visite-guidee-sur-la-trace-des-animaux-en-foret-de-fontaineb-
- fontainebleau-1e3bc5d7d9/\n\nInformations collectées automatiquement : v
- érifiez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : Départ à 14h00\n\nTarif : Adulte : 16 €\, Enfant
+  (8-12 ans) : 9 €. Visite soumise à un nombre minimum de p…\n\nAppren
+ ez à repérer et interpréter les empreintes et indices laissés par la f
+ aune sauvage en forêt de Fontainebleau.\n\nOrganisateur : https://www.fon
+ tainebleau-tourisme.com/fr/fiche/5643672/visite-sur-la-trace-des-animaux-e
+ n-foret-de-fontainebleau/\n\nFiche : https://fontainebleaulive.fr/evenemen
+ ts/visite-guidee-sur-la-trace-des-animaux-en-foret-de-fontaineb-fontainebl
+ eau-1e3bc5d7d9/\n\nInformations collectées automatiquement : vérifiez-le
+ s auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/visite-guidee-sur-la-trace-des-
  animaux-en-foret-de-fontaineb-fontainebleau-1e3bc5d7d9/
 CATEGORIES:Nature & Environnement
@@ -422,7 +445,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_f94adfc30b@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Ciné-Débat « Le vivant qui se défend » et exposition photos d'
@@ -448,14 +471,14 @@ DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Visite guidée thématique en forêt de Fontainebleau
 LOCATION:Forêt de Fontainebleau\, Fontainebleau\, Fontainebleau
-DESCRIPTION:Horaires : Départ à 14h00\n\nTarif : Sur réservation payante
- \n\nPartez à la découverte de la faune et de la flore locales au cours d
- 'une visite guidée thématique en forêt de Fontainebleau.\n\nOrganisateu
- r : https://www.fontainebleau-tourisme.com/fr/fiche/4971254/visites-guidee
- s-thematiques-en-foret/\n\nFiche : https://fontainebleaulive.fr/evenements
- /visite-guidee-thematique-en-foret-de-fontainebleau-e010cd1c81/\n\nInforma
- tions collectées automatiquement : vérifiez-les auprès de l’organisat
- eur.
+DESCRIPTION:Horaires : Départ à 14h00\n\nTarif : Adulte : 16 €\, Enfant
+  (6-12 ans) : 9 €. Gratuit pour les moins de 6 ans. Réserv…\n\nPartez
+  à la découverte de la faune et de la flore locales au cours d'une visit
+ e guidée thématique en forêt de Fontainebleau.\n\nOrganisateur : https:
+ //www.fontainebleau-tourisme.com/fr/fiche/4971254/visites-guidees-thematiq
+ ues-en-foret/\n\nFiche : https://fontainebleaulive.fr/evenements/visite-gu
+ idee-thematique-en-foret-de-fontainebleau-e010cd1c81/\n\nInformations coll
+ ectées automatiquement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/visite-guidee-thematique-en-for
  et-de-fontainebleau-e010cd1c81/
 CATEGORIES:Nature & Environnement
@@ -501,7 +524,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_37607bbdca@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Stage photographique « Magie de la forêt »
@@ -528,14 +551,15 @@ SUMMARY:Visite guidée : Sur la trace des animaux en forêt de Fontaineblea
  u
 LOCATION:Forêt de Fontainebleau (Rendez-vous à la Faisanderie)\, Fontaine
  bleau
-DESCRIPTION:Horaires : À partir de 14h00\n\nTarif : Adulte : 16 € | Enfa
- nt (8-12 ans) : 9 €\n\nPublic : Dès 8 ans\n\nBalade guidée par un phot
- ographe animalier pour reconnaître les empreintes et habitats de la faune
- .\n\nOrganisateur : https://www.fontainebleau-tourisme.com/fr/fiche/564367
- 2/visite-sur-la-trace-des-animaux-en-foret-de-fontainebleau/\n\nFiche : ht
- tps://fontainebleaulive.fr/evenements/visite-guidee-sur-la-trace-des-anima
- ux-en-foret-de-fontaineb-fontainebleau-c46037153a/\n\nInformations collect
- ées automatiquement : vérifiez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : À partir de 14h00\n\nTarif : Adulte : 16 €\, Enfa
+ nt (8-12 ans) : 9 €. Visite soumise à un nombre minimum de p…\n\nPubl
+ ic : Dès 8 ans\n\nBalade guidée par un photographe animalier pour reconn
+ aître les empreintes et habitats de la faune.\n\nOrganisateur : https://w
+ ww.fontainebleau-tourisme.com/fr/fiche/5643672/visite-sur-la-trace-des-ani
+ maux-en-foret-de-fontainebleau/\n\nFiche : https://fontainebleaulive.fr/ev
+ enements/visite-guidee-sur-la-trace-des-animaux-en-foret-de-fontaineb-font
+ ainebleau-c46037153a/\n\nInformations collectées automatiquement : vérif
+ iez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/visite-guidee-sur-la-trace-des-
  animaux-en-foret-de-fontaineb-fontainebleau-c46037153a/
 CATEGORIES:Nature & Environnement
@@ -543,7 +567,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_70523848a9@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Visites guidées thématiques en forêt (Chemin des fontaines\, Tou
