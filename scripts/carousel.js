@@ -255,9 +255,9 @@ function issueBody(sel, list, files, captions, today) {
   const fence = (t) => `\`\`\`text\n${t.replace(/```/g, "'''")}\n\`\`\``;
   return [
     `<!-- carrousel:${sel.sat} -->`,
-    `${owner ? `@${owner} ` : ''}Publication automatique **jeudi en fin de matinée** sur Instagram et sur la page Facebook (fabriqué le ${today}).`,
+    `${owner ? `@${owner} ` : ''}Publication automatique **mercredi soir** sur Instagram et sur la page Facebook (fabriqué le ${today}).`,
     '',
-    '**Pour annuler : fermez cette issue avant.** Pour changer les sorties : onglet Actions → « Carrousel du jeudi » → « Run workflow », étape `fabriquer`, champ `pick` = les ids séparés par des virgules (liste en bas). La nouvelle issue remplace celle-ci.',
+    '**Pour annuler : fermez cette issue avant.** Pour changer les sorties : onglet Actions → « Carrousel du week-end » → « Run workflow », étape `fabriquer`, champ `pick` = les ids séparés par des virgules (liste en bas). La nouvelle issue remplace celle-ci.',
     '',
     files.map((f, i) => `<img src="${raw(f)}" width="270" alt="Image ${i + 1}">`).join(' '),
     '',

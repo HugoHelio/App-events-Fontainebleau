@@ -1339,17 +1339,20 @@ a date. The organisers' section says that being listed is free and will stay so 
 - Entry points: a box under the widget box of every commune page, a box on `/ce-week-end/` (FR/EN
   by `data-en`), one line at the bottom of every event page (« Vous organisez cet événement ? »).
 
-**Automatic posting (item 115 d, December 6, 2026).** Workflow `carousel.yml`. Wednesday
-16:23 UTC: `carousel.js --publier` prints the slides as JPEG with Chrome on the runner (Chromium
+**Automatic posting (item 115 d, December 6, 2026; moved to Wednesday evening on December 10).**
+Workflow `carousel.yml` (« Carrousel du week-end »). Wednesday 04:23 UTC, with a catch-up slot at
+10:23 UTC that does nothing if a preview of that weekend already exists, open or closed (a veto
+stays a veto): `carousel.js --publier` prints the slides as JPEG with Chrome on the runner (Chromium
 writes a real JPEG when the file name ends in `.jpg`; the Instagram API refuses PNG) into
 `carrousel/<saturday>/` with `post.json` (ids, alt texts, both captions), commits them (the site
 serves them: Instagram fetches images by URL), and opens a preview issue labelled `carrousel`
 that mentions the repository owner (images, captions, other confirmed outings with their ids).
 File names carry a build stamp, so a rebuild with `pick` is never served from a cache; a new
-preview for the same weekend closes the old one. Thursday 09:41 UTC, with catch-up slots at
-13:41 and 17:41 UTC and Friday 06:41 UTC (GitHub crons run late or not at all: on December 10
-the Thursday slot never ran; the first slot that finds the open preview posts and closes it,
-the later ones find nothing): `publish-social.js` posts
+preview for the same weekend closes the old one. Wednesday 17:41 UTC (18:41 in Paris in winter),
+with catch-up slots at 19:41 UTC and Thursday 06:41 UTC (GitHub crons run late or not at all: on
+December 10 the Thursday slot never ran; the first slot that finds the open preview posts and
+closes it, the later ones find nothing). Cron minutes tell the jobs apart (23 = build, 41 = post):
+`publish-social.js` posts
 the open preview of a weekend not yet past — Instagram (one container per image, a CAROUSEL
 container, wait for `FINISHED`, `media_publish`), then the Facebook page (unpublished photos,
 then one `feed` post with `attached_media`) — comments the links and closes the issue.
@@ -1810,6 +1813,7 @@ Since v2.1 the file is an object (v1/v2 wrote a bare array; both are read by the
 | 2026-12-06 | **Noisy en Fête devient une source (lecteur `page`)** (chef de projet, après le courriel de l'association annonçant le premier marché de Noël de Noisy-sur-École, 12/12, 16h-21h, parvis de la mairie) | Le marché n'était dans aucune source. Pas d'ajout à la main : `overrides.json` corrige, il ne crée pas, et une fiche doit venir d'une source lue. Le site de l'association (PHP, texte dans le HTML, `robots.txt` sans interdiction sur les pages publiques) donne date, heures et lieu sur `agenda.php` : seule page lue, sans `follow`. Les affiches jointes au courriel ne sont pas utilisées (aucune image sur les fiches). Scan lancé à la main le même jour, sans les questions Gemini. Écarts relevés sur le site et signalés à l'association dans la réponse : Père Noël à 16 h 30 (17 h dans le courriel), bouton « Réserver ma place » à côté de « Sans réservation ». Après le scan (fiche `EVT_99443a33d4` publiée, titre « Marché de Noël du 12 décembre », point au centre de la commune, « Noël market » en anglais) : entrée d'`overrides.json` (titre « Marché de Noël de Noisy-sur-École », lieu « Parvis de la mairie », description reprise de l'article de l'association, sans l'heure du Père Noël), mairie dans `venues.json` (OSM, 1,2 km du centre), et la traduction de la nouvelle description écrite d'avance dans `translate-cache.json` (« Christmas market ») |
 | 2026-12-06 | **Carrousel du jeudi publié automatiquement, avec droit de veto** (chef de projet : « c'est trop manuel », option A) | Revient sur le « sur un clic » du 21/11 (115 d). Un workflow fabrique le carrousel le mercredi soir, ouvre une issue GitHub avec les images et les légendes (l'aperçu, notifié par courriel), et publie le jeudi midi sur Instagram et la page Facebook par l'API officielle de Meta, sauf si l'issue a été fermée avant. Jeton de page dans les secrets GitHub, jamais de mot de passe ; images servies par le site (Instagram les lit à une adresse publique, en JPEG). La règle de sélection ne change pas : sources lues seulement, moins de trois sorties = pas de carrousel. Réglages Meta commencés le 06/12 |
 | 2026-12-10 | **Carrousel : quatre créneaux de publication au lieu d'un** (correctif, après le premier jeudi manqué) | Le 10/12, le cron du mercredi est parti avec 14 h de retard et celui du jeudi jamais : rien n'a été publié. GitHub ne garantit pas ses crons. Le job `publier` part sur tout cron autre que la fabrication : jeudi 9 h 41, 13 h 41, 17 h 41 UTC et vendredi 6 h 41 UTC. Sans risque de double publication : le premier créneau réussi ferme l'issue, les labels `publie-*` limitent une reprise à ce qui a échoué. Le droit de veto ne change pas |
+| 2026-12-10 | **Carrousel publié le mercredi soir** (chef de projet : « jeudi après-midi ou soir, c'est trop tard ») | Remplace le créneau du jeudi, le jour même du correctif précédent. Fabrication et aperçu mercredi 5 h 23 à Paris (rattrapage 11 h 23, sans effet si un aperçu du week-end existe déjà, même fermé), publication mercredi 18 h 41 (rattrapages 20 h 41 et jeudi 7 h 41). Le droit de veto reste : fermer l'issue dans la journée. Workflow renommé « Carrousel du week-end » |
 
 ## 8. Risks & Open Questions
 
@@ -2476,7 +2480,7 @@ séance avec Claude tous les 15 jours (prochaine le 11/11), sans tâche planifi�
   selon le chef de projet : une story « aujourd'hui », un visuel par commune pour les groupes
   (`/publier/`), une vidéo verticale (script + plans à filmer), une voix ou une mascotte (un
   animal du bestiaire), du contenu plus personnel (coup de cœur de la semaine, photo prise sur
-  place) ; (d) **publication automatique avec droit de veto (06/12, §7 ; remplace le clic prévu le 21/11)** — réglages Meta faits le 06/12 (app publiée, jeton de la page dans `META_PAGE_TOKEN`), `carousel.yml` et `scripts/publish-social.js` écrits le même jour (§3.AC) . **Essai réussi le 06/12** (aperçu du 12/12 fabriqué, images envoyées à Instagram et à Facebook sans publier). Premier jeudi automatique prévu le 10/12 : **le cron du jeudi n'est pas parti** (la fabrication du mercredi est partie avec 14 h de retard, jeudi 7 h 18), rien de publié à 19 h ; créneaux de rattrapage ajoutés le même jour (jeudi 14 h 41 et 18 h 41, vendredi 7 h 41) — historique : publication semi-automatique (21/11, chef de projet : créer une page Facebook et
+  place) ; (d) **publication automatique avec droit de veto (06/12, §7 ; remplace le clic prévu le 21/11)** — réglages Meta faits le 06/12 (app publiée, jeton de la page dans `META_PAGE_TOKEN`), `carousel.yml` et `scripts/publish-social.js` écrits le même jour (§3.AC) . **Essai réussi le 06/12** (aperçu du 12/12 fabriqué, images envoyées à Instagram et à Facebook sans publier). Premier jeudi automatique prévu le 10/12 : **le cron du jeudi n'est pas parti** (la fabrication du mercredi est partie avec 14 h de retard, jeudi 7 h 18), rien de publié à 19 h ; publié à la main le soir même (Instagram et Facebook, 20 h 01). **Le même jour, avancé au mercredi soir** (§7) : fabrication mercredi 5 h 23 (rattrapage 11 h 23), publication mercredi 18 h 41 (rattrapages 20 h 41, jeudi 7 h 41). Vérifier le 16/12 — historique : publication semi-automatique (21/11, chef de projet : créer une page Facebook et
   un compte Instagram professionnel « Fontainebleau Live ») : quelques jeudis publiés à la main
   d'abord, puis un workflow qui fabrique le carrousel le mercredi, envoie l'aperçu, et publie le
   jeudi **sur un clic** (API Instagram Graph : app Meta en mode développement, jeton longue durée

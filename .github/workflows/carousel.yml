@@ -1,23 +1,26 @@
-name: Carrousel du jeudi
+name: Carrousel du week-end
 
 # Item 115 (d), décision du 06/12 : le carrousel du week-end part tout seul, avec droit de veto.
-#   Mercredi : carousel.js --publier fabrique les images (JPEG, servies par le site dans
-#              carrousel/<samedi>/) et ouvre une issue d'aperçu, label « carrousel ».
-#   Jeudi    : publish-social.js publie sur Instagram et sur la page Facebook, puis ferme l'issue.
-#              Issue fermée avant = carrousel annulé. Pas d'issue = rien de publié.
+# Le 10/12, le chef de projet l'avance au mercredi soir (jeudi après-midi, c'est trop tard).
+#   Mercredi matin : carousel.js --publier fabrique les images (JPEG, servies par le site dans
+#                    carrousel/<samedi>/) et ouvre une issue d'aperçu, label « carrousel ».
+#   Mercredi soir  : publish-social.js publie sur Instagram et sur la page Facebook, puis ferme l'issue.
+#                    Issue fermée avant = carrousel annulé. Pas d'issue = rien de publié.
 # Jeton de la page dans le secret META_PAGE_TOKEN (n'expire pas) ; les identifiants ne sont pas secrets.
-# Les crons de GitHub partent souvent avec plusieurs heures de retard (voir pages.yml), ou pas du tout :
-# le 10/12, la fabrication du mercredi est partie le jeudi à 7 h 18 et le cron de publication du jeudi
-# n'est jamais parti. D'où quatre créneaux de publication (jeudi 10 h 41, 14 h 41, 18 h 41, vendredi
-# 7 h 41) : le premier qui trouve l'aperçu ouvert publie et ferme l'issue, les suivants ne trouvent
-# plus rien. Une publication incomplète repart au créneau suivant (seul ce qui a échoué).
+# Les crons de GitHub partent souvent avec plusieurs heures de retard, ou pas du tout : le 10/12, la
+# fabrication du mercredi est partie le jeudi à 7 h 18 et le cron de publication n'est jamais parti.
+# D'où deux créneaux de fabrication (le second ne fait rien si un aperçu du week-end existe déjà,
+# ouvert ou fermé : un veto reste un veto) et trois de publication. Le premier qui trouve l'aperçu
+# ouvert publie et ferme l'issue, les suivants ne trouvent plus rien ; une publication incomplète
+# repart au créneau suivant (seul ce qui a échoué). Heures UTC : +1 h à Paris l'hiver, +2 h l'été.
+# Les minutes distinguent les deux sortes : 23 = fabrication, 41 = publication.
 on:
   schedule:
-    - cron: '23 16 * * 3'   # mercredi 17 h 23 à Paris l'hiver : fabrication + aperçu
-    - cron: '41 9 * * 4'    # jeudi 10 h 41 à Paris l'hiver : publication
-    - cron: '41 13 * * 4'   # jeudi 14 h 41 : rattrapage si le premier créneau n'est pas parti
-    - cron: '41 17 * * 4'   # jeudi 18 h 41 : rattrapage
-    - cron: '41 6 * * 5'    # vendredi 7 h 41 : dernier rattrapage
+    - cron: '23 4 * * 3'    # mercredi 5 h 23 à Paris l'hiver : fabrication + aperçu
+    - cron: '23 10 * * 3'   # mercredi 11 h 23 : fabrication de rattrapage
+    - cron: '41 17 * * 3'   # mercredi 18 h 41 : publication
+    - cron: '41 19 * * 3'   # mercredi 20 h 41 : rattrapage
+    - cron: '41 6 * * 4'    # jeudi 7 h 41 : dernier rattrapage
   workflow_dispatch:
     inputs:
       etape:
@@ -44,7 +47,7 @@ env:
 
 jobs:
   fabriquer:
-    if: (github.event_name == 'schedule' && github.event.schedule == '23 16 * * 3') || (github.event_name == 'workflow_dispatch' && inputs.etape == 'fabriquer')
+    if: (github.event_name == 'schedule' && startsWith(github.event.schedule, '23 ')) || (github.event_name == 'workflow_dispatch' && inputs.etape == 'fabriquer')
     runs-on: ubuntu-latest
     timeout-minutes: 15
     # Même groupe que la collecte : jamais deux publications sur main en même temps.
@@ -55,19 +58,37 @@ jobs:
       - name: Récupérer le code du dépôt
         uses: actions/checkout@v4
 
+      # Créneau de rattrapage : rien à faire si un aperçu de ce week-end existe déjà (même fermé).
+      - name: Aperçu déjà fabriqué ?
+        id: guard
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          SAT=$(TZ=Europe/Paris date -d saturday +%F)
+          n=$(gh issue list --label carrousel --state all --limit 20 --json body \
+              --jq "[.[] | select(.body | contains(\"<!-- carrousel:$SAT -->\"))] | length")
+          if [ "$n" != "0" ]; then
+            echo "::notice::Aperçu du week-end du $SAT déjà fabriqué : rien à faire."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Configuration de Node.js
+        if: steps.guard.outputs.skip != 'true'
         uses: actions/setup-node@v4
         with:
           node-version: '22'
 
       # Chrome est installé sur la machine de GitHub, pas les polices des images (Roboto, emoji 📍).
       - name: Polices
+        if: steps.guard.outputs.skip != 'true'
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq fonts-roboto fonts-noto-color-emoji >/dev/null
 
       - name: Fabrication du carrousel
         id: build
+        if: steps.guard.outputs.skip != 'true'
         env:
           PICK: ${{ inputs.pick }}
           TODAY: ${{ inputs.jour }}
@@ -75,7 +96,7 @@ jobs:
         run: node scripts/carousel.js --publier
 
       - name: Commit et Push des images
-        if: steps.build.outputs.count != '0'
+        if: steps.guard.outputs.skip != 'true' && steps.build.outputs.count != '0'
         env:
           SAT: ${{ steps.build.outputs.sat }}
         run: |
@@ -92,13 +113,13 @@ jobs:
           exit 1
 
       - name: Issue d'aperçu
-        if: steps.build.outputs.count != '0'
+        if: steps.guard.outputs.skip != 'true' && steps.build.outputs.count != '0'
         env:
           GH_TOKEN: ${{ github.token }}
           SAT: ${{ steps.build.outputs.sat }}
           BODY: ${{ steps.build.outputs.issue }}
         run: |
-          gh label create carrousel --color 2d543c --description "Carrousel du jeudi (item 115 d)" --force
+          gh label create carrousel --color 2d543c --description "Carrousel du week-end (item 115 d)" --force
           gh label create publie-instagram --color afe14f --force
           gh label create publie-facebook --color afe14f --force
           url=$(gh issue create --title "Carrousel du week-end du $SAT" --body-file "$BODY" --label carrousel)
@@ -111,12 +132,12 @@ jobs:
           done
 
       - name: Pas de carrousel cette semaine
-        if: steps.build.outputs.count == '0'
+        if: steps.guard.outputs.skip != 'true' && steps.build.outputs.count == '0'
         run: |
           echo "::notice::Moins de 3 sorties confirmées pour le week-end du ${{ steps.build.outputs.sat }} : pas de carrousel."
 
   publier:
-    if: (github.event_name == 'schedule' && github.event.schedule != '23 16 * * 3') || (github.event_name == 'workflow_dispatch' && inputs.etape != 'fabriquer')
+    if: (github.event_name == 'schedule' && startsWith(github.event.schedule, '41 ')) || (github.event_name == 'workflow_dispatch' && inputs.etape != 'fabriquer')
     runs-on: ubuntu-latest
     timeout-minutes: 20
     concurrency:
@@ -195,7 +216,7 @@ jobs:
             if (r.instagram) lines.push(`✅ Instagram : ${r.instagram}`);
             if (r.facebook) lines.push(`✅ Facebook : ${r.facebook}`);
             for (const e of r.errors) lines.push(`❌ ${e}`);
-            if (r.errors.length) lines.push("", `Journal : ${process.env.RUN_URL}. Relancer : Actions → « Carrousel du jeudi » → étape « publier » (seul ce qui a échoué repart).`);
+            if (r.errors.length) lines.push("", `Journal : ${process.env.RUN_URL}. Relancer : Actions → « Carrousel du week-end » → étape « publier » (seul ce qui a échoué repart).`);
             require("fs").writeFileSync(process.env.RUNNER_TEMP + "/comment.md", lines.join("\n"));
           '
           gh issue comment "$N" --body-file "$RUNNER_TEMP/comment.md"
