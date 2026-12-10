@@ -6,12 +6,18 @@ name: Carrousel du jeudi
 #   Jeudi    : publish-social.js publie sur Instagram et sur la page Facebook, puis ferme l'issue.
 #              Issue fermée avant = carrousel annulé. Pas d'issue = rien de publié.
 # Jeton de la page dans le secret META_PAGE_TOKEN (n'expire pas) ; les identifiants ne sont pas secrets.
-# Les crons de GitHub partent souvent avec plusieurs heures de retard (voir pages.yml) : minutes
-# décalées exprès, et la publication reste valable jusqu'au samedi.
+# Les crons de GitHub partent souvent avec plusieurs heures de retard (voir pages.yml), ou pas du tout :
+# le 10/12, la fabrication du mercredi est partie le jeudi à 7 h 18 et le cron de publication du jeudi
+# n'est jamais parti. D'où quatre créneaux de publication (jeudi 10 h 41, 14 h 41, 18 h 41, vendredi
+# 7 h 41) : le premier qui trouve l'aperçu ouvert publie et ferme l'issue, les suivants ne trouvent
+# plus rien. Une publication incomplète repart au créneau suivant (seul ce qui a échoué).
 on:
   schedule:
     - cron: '23 16 * * 3'   # mercredi 17 h 23 à Paris l'hiver : fabrication + aperçu
     - cron: '41 9 * * 4'    # jeudi 10 h 41 à Paris l'hiver : publication
+    - cron: '41 13 * * 4'   # jeudi 14 h 41 : rattrapage si le premier créneau n'est pas parti
+    - cron: '41 17 * * 4'   # jeudi 18 h 41 : rattrapage
+    - cron: '41 6 * * 5'    # vendredi 7 h 41 : dernier rattrapage
   workflow_dispatch:
     inputs:
       etape:
@@ -110,7 +116,7 @@ jobs:
           echo "::notice::Moins de 3 sorties confirmées pour le week-end du ${{ steps.build.outputs.sat }} : pas de carrousel."
 
   publier:
-    if: (github.event_name == 'schedule' && github.event.schedule == '41 9 * * 4') || (github.event_name == 'workflow_dispatch' && inputs.etape != 'fabriquer')
+    if: (github.event_name == 'schedule' && github.event.schedule != '23 16 * * 3') || (github.event_name == 'workflow_dispatch' && inputs.etape != 'fabriquer')
     runs-on: ubuntu-latest
     timeout-minutes: 20
     concurrency:
