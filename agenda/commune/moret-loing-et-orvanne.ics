@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_bd948981b4@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Animation de Noël à Veneux-les-Sablons : participez au jeu « Qui
@@ -35,7 +35,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_da0c707be7@fontainebleaulive.fr
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Atelier tricot
@@ -54,7 +54,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_83378f7c04@fontainebleaulive.fr
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Chorale de Noël
@@ -70,6 +70,25 @@ URL:https://fontainebleaulive.fr/evenements/chorale-de-noel-moret-loing-et-
  orvanne-83378f7c04/
 CATEGORIES:Scène & Spectacles
 GEO:48.3587;2.82561
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_445bcf7b3c@fontainebleaulive.fr
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Concert Choral’N Co à Veneux-les-Sablons
+LOCATION:Église Saint-Philippe-et-Saint-Jacques\, Moret-Loing-et-Orvanne
+DESCRIPTION:Horaires : 20h\n\nTarif : Participation libre\n\nConcert donné
+  par le chœur Choral’N Co au profit de la restauration des cloches de l
+ ’église Saint-Philippe-et-Saint-Jacques.\n\nOrganisateur : https://more
+ tloingetorvanne.fr/events/concert-choral-n-co-veneux-les-sablons/\n\nFiche
+  : https://fontainebleaulive.fr/evenements/concert-choral-n-co-a-veneux-le
+ s-sablons-moret-loing-et-orvanne-445bcf7b3c/\n\nInformations collectées a
+ utomatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/concert-choral-n-co-a-veneux-le
+ s-sablons-moret-loing-et-orvanne-445bcf7b3c/
+CATEGORIES:Scène & Spectacles
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -93,7 +112,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_caf114b4dd@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Spectacle de Noël à Écuelles : les Lutins de Noël présentent 
@@ -113,8 +132,48 @@ GEO:48.35339;2.82067
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_87c4f0c653@fontainebleaulive.fr
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Conférence sur la Sainte-Chapelle de Paris à Veneux-les-Sablons
+LOCATION:Église de Veneux-les-Sablons\, Moret-Loing-et-Orvanne
+DESCRIPTION:Horaires : 16h\n\nTarif : gratuit\n\nConférence avec projectio
+ ns animée par l'historienne de l’art Sylvie Bethmont\, consacrée à l'
+ histoire et à l'architecture de la Sainte-Chapelle de Paris.\n\nOrganisat
+ eur : https://moretloingetorvanne.fr/events/conference-sur-la-sainte-chape
+ lle-de-paris-a-veneux-les-sablons/\n\nFiche : https://fontainebleaulive.fr
+ /evenements/conference-sur-la-sainte-chapelle-de-paris-a-veneux-les-sabl-m
+ oret-loing-et-orvanne-87c4f0c653/\n\nInformations collectées automatiquem
+ ent : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/conference-sur-la-sainte-chapel
+ le-de-paris-a-veneux-les-sabl-moret-loing-et-orvanne-87c4f0c653/
+CATEGORIES:Scène & Spectacles
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_bfb364ec2d@fontainebleaulive.fr
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Marché de Noël à la Résidence Harmonie
+LOCATION:Résidence Harmonie\, Moret-Loing-et-Orvanne
+DESCRIPTION:Horaires : 14h30 à 17h\n\nTarif : gratuit\n\nMarché de Noël 
+ ouvert à tous avec plusieurs exposants localisés\, vente de vêtements s
+ eniors\, chocolat bio et dégustations gourmandes.\n\nOrganisateur : https
+ ://moretloingetorvanne.fr/events/marche-noel-residence-harmonie-moret-sur-
+ loing-2026/\n\nFiche : https://fontainebleaulive.fr/evenements/marche-de-n
+ oel-a-la-residence-harmonie-moret-loing-et-orvanne-bfb364ec2d/\n\nInformat
+ ions collectées automatiquement : vérifiez-les auprès de l’organisate
+ ur.
+URL:https://fontainebleaulive.fr/evenements/marche-de-noel-a-la-residence-h
+ armonie-moret-loing-et-orvanne-bfb364ec2d/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_598df3a3ec@fontainebleaulive.fr
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Le Bruit qui Pense
@@ -132,7 +191,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_2717715ec6@fontainebleaulive.fr
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Marché de Noël
@@ -168,7 +227,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_d3e57063ae@fontainebleaulive.fr
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261223
 SUMMARY:Marché de Noël artisanal de Moret-sur-Loing
@@ -206,7 +265,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_ee57373bbe@fontainebleaulive.fr
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Marché de Noël "Episy fête Noël"

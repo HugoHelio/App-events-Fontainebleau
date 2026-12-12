@@ -580,6 +580,11 @@
       "reason": "Un marché de Noël et un atelier furoshiki dans deux lieux distincts de la commune.",
       "at": "2026-11-28"
     },
+    "EVT_032e6561f3|EVT_53143c9452": {
+      "same": true,
+      "reason": "Même événement d'exposition à l'Espace Saint-Jean à Melun, avec le même lien URL.",
+      "at": "2026-12-12"
+    },
     "EVT_03cad66ce8|EVT_173be19a06": {
       "same": true,
       "reason": "Même festival de jazz aux mêmes dates et au même lieu.",
@@ -644,6 +649,11 @@
       "same": false,
       "reason": "Il s'agit de deux stages de vannerie distincts (découverte et artistique) proposés aux mêmes dates.",
       "at": "2026-09-30"
+    },
+    "EVT_048925da05|EVT_4792f2c691": {
+      "same": true,
+      "reason": "Même concert de Noël à la Cour de la Mission à Fontainebleau le même jour à 15h.",
+      "at": "2026-12-12"
     },
     "EVT_048925da05|EVT_57c51079c4": {
       "same": true,
@@ -1144,6 +1154,11 @@
       "same": false,
       "reason": "L'un est une série de concerts au Château de Fontainebleau, l'autre un cycle de projections de films au cinéma l'Ermitage.",
       "at": "2026-10-15"
+    },
+    "EVT_0e4c7a2a57|EVT_c052f19193": {
+      "same": true,
+      "reason": "Même projection/exposition photographique à la Cité administrative de Melun.",
+      "at": "2026-12-12"
     },
     "EVT_0e901c316a|EVT_915c0cb017": {
       "same": false,
@@ -1882,6 +1897,11 @@
       "reason": "Même pièce de théâtre au Théâtre Municipal de Fontainebleau (même lien).",
       "at": "2026-10-31"
     },
+    "EVT_240c082ac1|EVT_36fcde6eb4": {
+      "same": true,
+      "reason": "Même session du cycle 'Le latin retrouvé' le 30 janvier 2027 à Milly-la-Forêt.",
+      "at": "2026-12-12"
+    },
     "EVT_240c082ac1|EVT_b3ea9e194e": {
       "same": true,
       "reason": "Même atelier de latin à la médiathèque de Milly-la-Forêt à la même date et heure.",
@@ -2611,6 +2631,11 @@
       "reason": "Même brocante mensuelle du 15 novembre à Fontainebleau.",
       "at": "2026-10-15"
     },
+    "EVT_3d7dd3ebee|EVT_5c5b7056c5": {
+      "same": true,
+      "reason": "Même événement de Noël pour enfants organisé par la même association au même endroit et mêmes horaires.",
+      "at": "2026-12-12"
+    },
     "EVT_3d7dd3ebee|EVT_5d28c93abe": {
       "same": false,
       "reason": "Deux événements différents dans deux communes distinctes.",
@@ -2842,6 +2867,16 @@
       "reason": "Même brocante mensuelle d'antiquités organisée le 18 octobre à Fontainebleau.",
       "at": "2026-10-15"
     },
+    "EVT_445bcf7b3c|EVT_5c5b7056c5": {
+      "same": false,
+      "reason": "Deux événements différents à Veneux-les-Sablons (animation pour enfants l'après-midi vs concert le soir).",
+      "at": "2026-12-12"
+    },
+    "EVT_445bcf7b3c|EVT_bd948981b4": {
+      "same": false,
+      "reason": "Deux événements totalement distincts (un jeu commercial vs un concert le soir).",
+      "at": "2026-12-12"
+    },
     "EVT_44a091e52a|EVT_9afa5e95e6": {
       "same": true,
       "reason": "Les deux fiches décrivent la même exposition historique à la Salle Les Prés de la Forge à Villecerf.",
@@ -2944,6 +2979,11 @@
       "reason": "Même événement de lancement des illuminations de Noël Place de la République à Fontainebleau le 28 novembre 2026.",
       "at": "2026-11-28",
       "v": 2
+    },
+    "EVT_4792f2c691|EVT_83378f7c04": {
+      "same": false,
+      "reason": "Deux concert de chorales différents dans deux communes distinctes (Écuelles vs Fontainebleau).",
+      "at": "2026-12-12"
     },
     "EVT_479850846f|EVT_5d2777de3c": {
       "same": true,
@@ -3251,6 +3291,11 @@
       "at": "2026-11-12",
       "v": 2
     },
+    "EVT_53143c9452|EVT_c7125e0006": {
+      "same": true,
+      "reason": "Même exposition photographique au même endroit, une fiche indiquant la durée globale et l'autre une date spécifique de la même session.",
+      "at": "2026-12-12"
+    },
     "EVT_544cf67e58|EVT_99b337a3a7": {
       "same": false,
       "reason": "Deux animations d'Halloween distinctes au Château de Rosa Bonheur (Thomery) et à Montigny-sur-Loing.",
@@ -3369,6 +3414,11 @@
       "reason": "Marchés/villages de Noël dans deux communes distinctes (Barbizon vs Fontainebleau).",
       "at": "2026-11-03"
     },
+    "EVT_586ffb6993|EVT_b61e94192f": {
+      "same": false,
+      "reason": "Deux rencontres distinctes dans deux villes différentes (Fontainebleau et Melun).",
+      "at": "2026-12-12"
+    },
     "EVT_588dba5fca|EVT_d6d343fe1f": {
       "same": true,
       "reason": "Même concert sur le thème de Marcel Proust, à Ury le même jour, avec un identifiant de fiche tourisme quasi-identique.",
@@ -3429,6 +3479,11 @@
       "same": false,
       "reason": "Deux stages de danse distincts (Zumba le matin vs contemporain l'après-midi).",
       "at": "2026-11-28"
+    },
+    "EVT_59eb65d15c|EVT_cada7be2c2": {
+      "same": true,
+      "reason": "Même concert de Noël par les mêmes chœurs à la même date à Fontainebleau.",
+      "at": "2026-12-12"
     },
     "EVT_59eddc85af|EVT_690d7f7d6c": {
       "same": true,
@@ -3494,6 +3549,11 @@
       "same": true,
       "reason": "Même promenade botanique AAFF le 5 décembre 2026 à Fontainebleau (les deux sont issus de la recherche web).",
       "at": "2026-11-28"
+    },
+    "EVT_5c5b7056c5|EVT_bd948981b4": {
+      "same": false,
+      "reason": "Deux événements différents à Veneux-les-Sablons (un jeu le matin vs un Noël pour enfants l'après-midi).",
+      "at": "2026-12-12"
     },
     "EVT_5cb728f120|EVT_6129d65ad6": {
       "same": false,
@@ -4895,6 +4955,11 @@
       "reason": "Il s'agit de la même représentation de la pièce de théâtre La Dictée le 21 novembre 2026.",
       "at": "2026-09-30"
     },
+    "EVT_9235a96d0e|EVT_98ecc00d9a": {
+      "same": true,
+      "reason": "Même séance de lecture de textes latins à la médiathèque de Milly-la-Forêt.",
+      "at": "2026-12-12"
+    },
     "EVT_9235a96d0e|EVT_b41f5d1128": {
       "same": true,
       "reason": "Même atelier de latin à la médiathèque de Milly-la-Forêt à la même date et heure.",
@@ -4930,6 +4995,11 @@
       "same": false,
       "reason": "L'une présente le programme global d'animations, l'autre une visite nocturne spécifique.",
       "at": "2026-10-27"
+    },
+    "EVT_96c2e16227|EVT_c052f19193": {
+      "same": true,
+      "reason": "Même événement de photographie avec le même titre et lien à Melun.",
+      "at": "2026-12-12"
     },
     "EVT_97f20c8238|EVT_ca277192a3": {
       "same": true,
@@ -5177,6 +5247,11 @@
       "same": true,
       "reason": "Même randonnée solidaire du 25 octobre au départ de l'Île de Loisirs de Bois-le-Roi.",
       "at": "2026-10-15"
+    },
+    "EVT_aa862f87c7|EVT_f3a419cfb9": {
+      "same": false,
+      "reason": "L'un est une avant-première spécifique d'un film et l'autre est un intitulé générique pour des séances débats régulières au cinéma.",
+      "at": "2026-12-12"
     },
     "EVT_ab0fe427f4|EVT_fff83c3576": {
       "same": true,
@@ -5585,6 +5660,11 @@
       "same": false,
       "reason": "Deux événements du Téléthon distincts dans des communes différentes.",
       "at": "2026-11-24"
+    },
+    "EVT_d0088b18ff|EVT_e5b13a67b8": {
+      "same": true,
+      "reason": "Même atelier de latin consacré à Tacite le 16 janvier 2027 à Milly-la-Forêt.",
+      "at": "2026-12-12"
     },
     "EVT_d08275dd1e|EVT_d08275dd1e": {
       "same": true,
