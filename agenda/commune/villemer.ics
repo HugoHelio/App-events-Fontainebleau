@@ -3,30 +3,11 @@ VERSION:2.0
 PRODID:-//Fontainebleau Live//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Villemer · Fontainebleau Live
+X-WR-CALNAME:villemer · Fontainebleau Live
 X-WR-CALDESC:Sport\, culture et nature autour de Fontainebleau. Mis à jour
   automatiquement : vérifiez auprès de l’organisateur avant de vous dé
  placer.
 X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VEVENT
-UID:EVT_5d28c93abe@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Villemerveilleux - Noël à travers le monde
-LOCATION:Espace des Habitants\, rue des Marronniers\, Villemer\, Villemer
-DESCRIPTION:Horaires : 14h à 19h\n\nTarif : Gratuit\n\nUne fête de fin d'
- année célébrant Noël à travers les traditions du monde.\n\nOrganisate
- ur : https://www.ccmsl.fr/actu-et-agendas/agenda.html#2026-12-12-villemerv
- eilleuxnoelatraverslemonde\n\nFiche : https://fontainebleaulive.fr/eveneme
- nts/villemerveilleux-noel-a-travers-le-monde-villemer-5d28c93abe/\n\nInfor
- mations collectées automatiquement : vérifiez-les auprès de l’organis
- ateur.
-URL:https://fontainebleaulive.fr/evenements/villemerveilleux-noel-a-travers
- -le-monde-villemer-5d28c93abe/
-CATEGORIES:Scène & Spectacles
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

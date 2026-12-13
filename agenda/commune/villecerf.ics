@@ -3,30 +3,11 @@ VERSION:2.0
 PRODID:-//Fontainebleau Live//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Villecerf · Fontainebleau Live
+X-WR-CALNAME:villecerf · Fontainebleau Live
 X-WR-CALDESC:Sport\, culture et nature autour de Fontainebleau. Mis à jour
   automatiquement : vérifiez auprès de l’organisateur avant de vous dé
  placer.
 X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VEVENT
-UID:EVT_853ccbf215@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Cendrillon aux Estivales Buissonnières à Villecerf
-LOCATION:Espace des Prés de la Forge\, Villecerf
-DESCRIPTION:Horaires : 20h\n\nTarif : Participation au chapeau\n\nAdaptatio
- n théâtrale contemporaine du conte de Cendrillon d'après le texte de Jo
- ël Pommerat présentée dans le cadre des Estivales Buissonnières.\n\nOr
- ganisateur : https://moretloingetorvanne.fr/events/cendrillon-villecerf-de
- cembre-2026/\n\nFiche : https://fontainebleaulive.fr/evenements/cendrillon
- -aux-estivales-buissonnieres-a-villecerf-853ccbf215/\n\nInformations colle
- ctées automatiquement : vérifiez-les auprès de l’organisateur.
-URL:https://fontainebleaulive.fr/evenements/cendrillon-aux-estivales-buisso
- nnieres-a-villecerf-853ccbf215/
-CATEGORIES:Scène & Spectacles
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR
