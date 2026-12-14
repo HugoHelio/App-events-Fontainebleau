@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_d4cbc3fb2c@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Apéro des randonneurs — Fontainebleau
@@ -32,7 +32,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_84b0373edf@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Apéro des randonneurs — Melun
@@ -52,7 +52,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_a708d476ff@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Apéro des randonneurs — Fontainebleau
@@ -72,7 +72,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_ac19642dfe@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Apéro des randonneurs — Melun
@@ -92,7 +92,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_a3ee05f7b8@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Rando célibataires — Un grand tour dans le Massif des Trois Pign
@@ -115,7 +115,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_b61e94192f@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Apéro des randonneurs — Fontainebleau
@@ -135,7 +135,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_586ffb6993@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Apéro des randonneurs — Melun
@@ -154,6 +154,68 @@ GEO:48.5457;2.65356
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_8802adafde@fontainebleaulive.fr
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Apéro des randonneurs — Fontainebleau
+LOCATION:Centre-ville de Fontainebleau\, Fontainebleau
+DESCRIPTION:Apéro entre randonneurs à Fontainebleau pour préparer une vr
+ aie sortie : itinéraires\, niveau\, covoiturage. Petit groupe (8 max). In
+ scription gratuite sur RandoDate.\n\nOrganisateur : https://openagenda.com
+ /randodate/events/apero-des-randonneurs-fontainebleau-8171832\n\nFiche : h
+ ttps://fontainebleaulive.fr/evenements/apero-des-randonneurs-fontainebleau
+ -8802adafde/\n\nInformations collectées automatiquement : vérifiez-les a
+ uprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/apero-des-randonneurs-fontaineb
+ leau-8802adafde/
+CATEGORIES:Nature & Environnement
+GEO:48.40908;2.70177
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_bba247dc02@fontainebleaulive.fr
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Apéro des randonneurs — Melun
+LOCATION:Centre-ville de Melun\, Melun
+DESCRIPTION:Apéro entre randonneurs à Melun pour préparer une vraie sort
+ ie : itinéraires\, niveau\, covoiturage. Petit groupe (8 max). Inscriptio
+ n gratuite sur RandoDate.\n\nOrganisateur : https://openagenda.com/randoda
+ te/events/apero-des-randonneurs-melun-7306561\n\nFiche : https://fontaineb
+ leaulive.fr/evenements/apero-des-randonneurs-melun-bba247dc02/\n\nInformat
+ ions collectées automatiquement : vérifiez-les auprès de l’organisate
+ ur.
+URL:https://fontainebleaulive.fr/evenements/apero-des-randonneurs-melun-bba
+ 247dc02/
+CATEGORIES:Nature & Environnement
+GEO:48.5457;2.65356
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_d9ec8e5de3@fontainebleaulive.fr
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Rando célibataires — De Bourron-Marlotte à Nemours par la Dame 
+ Jouanne
+LOCATION:Départ du parcours « De Bourron-Marlotte à Nemours par la Dame 
+ Jouanne »\, Bourron-Marlotte
+DESCRIPTION:Randonnée en petit groupe entre célibataires qui aiment march
+ er : 22\,5 km\, 170 m de dénivelé positif\, niveau difficile. Inscriptio
+ n gratuite sur RandoDate.\n\nOrganisateur : https://openagenda.com/randoda
+ te/events/rando-celibataires-de-bourron-marlotte-a-nemours-par-la-dame-jou
+ anne\n\nFiche : https://fontainebleaulive.fr/evenements/rando-celibataires
+ -de-bourron-marlotte-a-nemours-par-la-dame-d9ec8e5de3/\n\nInformations col
+ lectées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/rando-celibataires-de-bourron-m
+ arlotte-a-nemours-par-la-dame-d9ec8e5de3/
+CATEGORIES:Nature & Environnement
+GEO:48.33286;2.69228
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_39d27c9c8d@fontainebleaulive.fr
 DTSTAMP:20261031T000000Z
 DTSTART;VALUE=DATE:20261230
@@ -161,12 +223,12 @@ DTEND;VALUE=DATE:20261231
 SUMMARY:Animation & balade nature « L'arbre à vœux »
 LOCATION:Lisière de la forêt / centre-ville de Fontainebleau\, Fontainebl
  eau
-DESCRIPTION:Horaires : 10h00 – 12h00\n\nTarif : Gratuit\n\nAnimation natu
- re de fin d'année autour de l'arbre à vœux.\n\nOrganisateur : https://a
- nvl.fr/calendrier/\n\nFiche : https://fontainebleaulive.fr/evenements/anim
- ation-et-balade-nature-l-arbre-a-voeux-fontainebleau-39d27c9c8d/\n\nInform
- ations collectées automatiquement : vérifiez-les auprès de l’organisa
- teur.
+DESCRIPTION:Horaires : 10h00–12h00\n\nTarif : Gratuit\n\nAnimation nature
+  de fin d'année autour de l'arbre à vœux.\n\nOrganisateur : https://anv
+ l.fr/calendrier/\n\nFiche : https://fontainebleaulive.fr/evenements/animat
+ ion-et-balade-nature-l-arbre-a-voeux-fontainebleau-39d27c9c8d/\n\nInformat
+ ions collectées automatiquement : vérifiez-les auprès de l’organisate
+ ur.
 URL:https://fontainebleaulive.fr/evenements/animation-et-balade-nature-l-ar
  bre-a-voeux-fontainebleau-39d27c9c8d/
 CATEGORIES:Nature & Environnement
@@ -209,8 +271,26 @@ CATEGORIES:Nature & Environnement
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_2d9c5dfc33@fontainebleaulive.fr
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Initiation à la cuisine sauvage d'hiver
+LOCATION:Bois-le-Roi / Lisière forestière\, Bois-le-Roi
+DESCRIPTION:Horaires : En matinée\n\nTarif : Payant\n\nReconnaissance bota
+ nique des conifères et végétaux sauvages d'hiver et atelier de confecti
+ on de condiments.\n\nOrganisateur : https://www.infolocale.fr/\n\nFiche : 
+ https://fontainebleaulive.fr/evenements/initiation-a-la-cuisine-sauvage-d-
+ hiver-bois-le-roi-2d9c5dfc33/\n\nInformations collectées automatiquement 
+ : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/initiation-a-la-cuisine-sauvage
+ -d-hiver-bois-le-roi-2d9c5dfc33/
+CATEGORIES:Nature & Environnement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_66c606f1b4@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Rando-resto — Fontainebleau
@@ -230,7 +310,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_dcce56b10d@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Rando-resto — Melun
@@ -250,7 +330,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_91a27e9454@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Rando-resto — Fontainebleau
@@ -291,26 +371,25 @@ UID:EVT_1e3bc5d7d9@fontainebleaulive.fr
 DTSTAMP:20261112T000000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:Visite guidée « Sur la trace des animaux en forêt de Fontaineble
- au »
+SUMMARY:Visite guidée faune : Sur la trace des animaux en forêt de Fontai
+ nebleau
 LOCATION:Forêt de Fontainebleau\, Fontainebleau\, Fontainebleau
-DESCRIPTION:Horaires : Départ à 14h00\n\nTarif : Adulte : 16 €\, Enfant
-  (8-12 ans) : 9 €. Visite soumise à un nombre minimum de p…\n\nAppren
- ez à repérer et interpréter les empreintes et indices laissés par la f
- aune sauvage en forêt de Fontainebleau.\n\nOrganisateur : https://www.fon
- tainebleau-tourisme.com/fr/fiche/5643672/visite-sur-la-trace-des-animaux-e
- n-foret-de-fontainebleau/\n\nFiche : https://fontainebleaulive.fr/evenemen
- ts/visite-guidee-sur-la-trace-des-animaux-en-foret-de-fontaineb-fontainebl
- eau-1e3bc5d7d9/\n\nInformations collectées automatiquement : vérifiez-le
- s auprès de l’organisateur.
-URL:https://fontainebleaulive.fr/evenements/visite-guidee-sur-la-trace-des-
- animaux-en-foret-de-fontaineb-fontainebleau-1e3bc5d7d9/
+DESCRIPTION:Horaires : 14h00–16h00\n\nTarif : Adulte : 16 € | Enfant (8
+ –12 ans) : 9 €\n\nApprenez à repérer et interpréter les empreintes 
+ et indices laissés par la faune sauvage en forêt de Fontainebleau.\n\nOr
+ ganisateur : https://www.fontainebleau-tourisme.com/fr/fiche/5643672/visit
+ e-sur-la-trace-des-animaux-en-foret-de-fontainebleau/\n\nFiche : https://f
+ ontainebleaulive.fr/evenements/visite-guidee-faune-sur-la-trace-des-animau
+ x-en-foret-de-fon-fontainebleau-1e3bc5d7d9/\n\nInformations collectées au
+ tomatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/visite-guidee-faune-sur-la-trac
+ e-des-animaux-en-foret-de-fon-fontainebleau-1e3bc5d7d9/
 CATEGORIES:Nature & Environnement
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_f94adfc30b@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Ciné-Débat « Le vivant qui se défend » et exposition photos d'
@@ -389,42 +468,42 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_37607bbdca@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
-SUMMARY:Stage photographique « Magie de la forêt »
+SUMMARY:Stage photographique et balade nature « Magie de la forêt »
 LOCATION:Stade Équestre du Grand Parquet\, Fontainebleau
-DESCRIPTION:Horaires : 14h00 – 18h00\n\nTarif : 49 € par personne\n\nSt
- age photo terrain combinant observation paysagère\, écologie et apprenti
- ssage de la prise de vue.\n\nOrganisateur : https://www.fontainebleau-tour
- isme.com/fr/fiche/6851770/stage-photographique-magie-de-la-foret/\n\nFiche
-  : https://fontainebleaulive.fr/evenements/stage-photographique-magie-de-l
- a-foret-fontainebleau-37607bbdca/\n\nInformations collectées automatiquem
- ent : vérifiez-les auprès de l’organisateur.
-URL:https://fontainebleaulive.fr/evenements/stage-photographique-magie-de-l
- a-foret-fontainebleau-37607bbdca/
+DESCRIPTION:Horaires : 14h00\n\nTarif : 49 €\n\nStage photo terrain combi
+ nant observation paysagère\, écologie et apprentissage de la prise de vu
+ e.\n\nOrganisateur : https://www.fontainebleau-tourisme.com/fr/fiche/68517
+ 70/stage-photographique-magie-de-la-foret/\n\nFiche : https://fontaineblea
+ ulive.fr/evenements/stage-photographique-et-balade-nature-magie-de-la-fore
+ t-fontainebleau-37607bbdca/\n\nInformations collectées automatiquement : 
+ vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/stage-photographique-et-balade-
+ nature-magie-de-la-foret-fontainebleau-37607bbdca/
 CATEGORIES:Nature & Environnement
 GEO:48.39283;2.67347
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_c46037153a@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Visite guidée : Sur la trace des animaux en forêt de Fontaineblea
  u
 LOCATION:Forêt de Fontainebleau (Rendez-vous à la Faisanderie)\, Fontaine
  bleau
-DESCRIPTION:Horaires : À partir de 14h00\n\nTarif : Adulte : 16 €\, Enfa
- nt (8-12 ans) : 9 €. Visite soumise à un nombre minimum de p…\n\nPubl
- ic : Dès 8 ans\n\nBalade guidée par un photographe animalier pour reconn
- aître les empreintes et habitats de la faune.\n\nOrganisateur : https://w
- ww.fontainebleau-tourisme.com/fr/fiche/5643672/visite-sur-la-trace-des-ani
- maux-en-foret-de-fontainebleau/\n\nFiche : https://fontainebleaulive.fr/ev
- enements/visite-guidee-sur-la-trace-des-animaux-en-foret-de-fontaineb-font
- ainebleau-c46037153a/\n\nInformations collectées automatiquement : vérif
- iez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : 14h00\n\nTarif : Adulte : 16 €\, Enfant (8-12 ans)
+  : 9 €. Visite soumise à un nombre minimum de p…\n\nPublic : Dès 8 a
+ ns\n\nBalade guidée par un photographe animalier pour reconnaître les em
+ preintes et habitats de la faune.\n\nOrganisateur : https://www.fontainebl
+ eau-tourisme.com/fr/fiche/5643672/visite-sur-la-trace-des-animaux-en-foret
+ -de-fontainebleau/\n\nFiche : https://fontainebleaulive.fr/evenements/visi
+ te-guidee-sur-la-trace-des-animaux-en-foret-de-fontaineb-fontainebleau-c46
+ 037153a/\n\nInformations collectées automatiquement : vérifiez-les aupr
+ ès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/visite-guidee-sur-la-trace-des-
  animaux-en-foret-de-fontaineb-fontainebleau-c46037153a/
 CATEGORIES:Nature & Environnement
@@ -432,20 +511,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_70523848a9@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Visites guidées thématiques en forêt (Chemin des fontaines\, Tou
  r Denecourt\, Bouquet de la Reine Amélie)
 LOCATION:Secteur Tour Denecourt / Chemin des fontaines\, Fontainebleau
-DESCRIPTION:Horaires : À partir de 14h00\n\nTarif : Adulte : 16 € | Enfa
- nt (6-12 ans) : 9 € | Gratuit -6 ans\n\nBalade thématique guidée axée
-  sur la flore locale\, les points de vue géologiques et la biodiversité.
- \n\nOrganisateur : https://www.fontainebleau-tourisme.com/fr/fiche/4971254
- /visites-guidees-thematiques-en-foret/\n\nFiche : https://fontainebleauliv
- e.fr/evenements/visites-guidees-thematiques-en-foret-chemin-des-fontaines-
- to-fontainebleau-70523848a9/\n\nInformations collectées automatiquement :
-  vérifiez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : 14h00\n\nTarif : environ 14 € à 16 €\n\nBalade 
+ thématique guidée axée sur la flore locale\, les points de vue géologi
+ ques et la biodiversité.\n\nOrganisateur : https://www.fontainebleau-tour
+ isme.com/fr/fiche/4971254/visites-guidees-thematiques-en-foret/\n\nFiche :
+  https://fontainebleaulive.fr/evenements/visites-guidees-thematiques-en-fo
+ ret-chemin-des-fontaines-to-fontainebleau-70523848a9/\n\nInformations coll
+ ectées automatiquement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/visites-guidees-thematiques-en-
  foret-chemin-des-fontaines-to-fontainebleau-70523848a9/
 CATEGORIES:Nature & Environnement
@@ -458,14 +536,75 @@ DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Atelier botanique & nature : Gemmothérapie en forêt
 LOCATION:Forêt de Saint-Pierre-lès-Nemours\, Saint-Pierre-lès-Nemours
-DESCRIPTION:Horaires : 16h00\n\nTarif : Indiqué lors de l'inscription\n\nA
- telier et promenade botanique consacrés aux bourgeons des arbres et à le
- urs propriétés.\n\nOrganisateur : https://www.eco-nature.org/\n\nFiche :
-  https://fontainebleaulive.fr/evenements/atelier-botanique-et-nature-gemmo
- therapie-en-foret-saint-pierre-les-nemours-a67cdade98/\n\nInformations col
- lectées automatiquement : vérifiez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : En journée\n\nTarif : Payant\n\nAtelier et promenad
+ e botanique consacrés aux bourgeons des arbres et à leurs propriétés.\
+ n\nOrganisateur : https://www.eco-nature.org/\n\nFiche : https://fontaineb
+ leaulive.fr/evenements/atelier-botanique-et-nature-gemmotherapie-en-foret-
+ saint-pierre-les-nemours-a67cdade98/\n\nInformations collectées automatiq
+ uement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/atelier-botanique-et-nature-gem
  motherapie-en-foret-saint-pierre-les-nemours-a67cdade98/
+CATEGORIES:Nature & Environnement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_87b78d4b6d@fontainebleaulive.fr
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Visite guidée : Sur la trace des animaux en forêt de Fontaineblea
+ u
+LOCATION:Forêt de Fontainebleau\, Fontainebleau\, Fontainebleau
+DESCRIPTION:Horaires : 14h00\n\nTarif : Adulte : 16 € | Enfant (8–12 an
+ s) : 9 €\n\nApprenez à repérer et interpréter les empreintes et indic
+ es laissés par la faune sauvage en forêt de Fontainebleau.\n\nOrganisate
+ ur : https://www.fontainebleau-tourisme.com/\n\nFiche : https://fontainebl
+ eaulive.fr/evenements/visite-guidee-sur-la-trace-des-animaux-en-foret-de-f
+ ontaineb-fontainebleau-87b78d4b6d/\n\nInformations collectées automatique
+ ment : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/visite-guidee-sur-la-trace-des-
+ animaux-en-foret-de-fontaineb-fontainebleau-87b78d4b6d/
+CATEGORIES:Nature & Environnement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_e866abecb4@fontainebleaulive.fr
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Visite guidée thématique – Le Mail Henri IV\, chemin des chasse
+ s royales
+LOCATION:Maison forestière de Maintenon\, Fontainebleau
+DESCRIPTION:Horaires : 14h00\n\nTarif : ~14 € à 16 €\n\nVisite guidée
+  thématique sur l'histoire de la chasse et le Mail Henri IV en forêt de 
+ Fontainebleau.\n\nOrganisateur : https://www.tourisme-seine-et-marne.fr/\n
+ \nFiche : https://fontainebleaulive.fr/evenements/visite-guidee-thematique
+ -le-mail-henri-iv-chemin-des-chasses-fontainebleau-e866abecb4/\n\nInformat
+ ions collectées automatiquement : vérifiez-les auprès de l’organisate
+ ur.
+URL:https://fontainebleaulive.fr/evenements/visite-guidee-thematique-le-mai
+ l-henri-iv-chemin-des-chasses-fontainebleau-e866abecb4/
+CATEGORIES:Nature & Environnement
+GEO:48.39612;2.70199
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_5b1e2038a0@fontainebleaulive.fr
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Visites guidées thématiques en forêt
+LOCATION:Forêt de Fontainebleau\, Fontainebleau\, Fontainebleau
+DESCRIPTION:Tarif : Adulte : 16 €\, Enfant (6-12 ans) : 9 €. Gratuit po
+ ur les moins de 6 ans. Réserv…\n\nPartez à la découverte de la faune 
+ et de la flore locales au cours d'une visite guidée thématique en forêt
+  de Fontainebleau.\n\nOrganisateur : https://www.fontainebleau-tourisme.co
+ m/fr/fiche/4971254/visites-guidees-thematiques-en-foret/\n\nFiche : https:
+ //fontainebleaulive.fr/evenements/visites-guidees-thematiques-en-foret-fon
+ tainebleau-5b1e2038a0/\n\nInformations collectées automatiquement : véri
+ fiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/visites-guidees-thematiques-en-
+ foret-fontainebleau-5b1e2038a0/
 CATEGORIES:Nature & Environnement
 TRANSP:TRANSPARENT
 END:VEVENT

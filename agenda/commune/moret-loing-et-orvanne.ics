@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_bfb364ec2d@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Marché de Noël à la Résidence Harmonie
@@ -32,7 +32,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_598df3a3ec@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Le Bruit qui Pense
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_2717715ec6@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Marché de Noël
@@ -85,8 +85,28 @@ CATEGORIES:Scène & Spectacles
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_773f0ca21c@fontainebleaulive.fr
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Jeu « Trouvez la paire » et animations de Noël
+LOCATION:Place de l’Hôtel de Ville\, Moret-Loing-et-Orvanne
+DESCRIPTION:Horaires : 13h30 à 17h30\n\nTarif : Gratuit\n\nJeu ludique au 
+ cœur de Moret-sur-Loing pour tenter de gagner des lots chez les commerça
+ nts.\n\nOrganisateur : https://moretloingetorvanne.fr/events/trouvez-la-pa
+ ire-moret-sur-loing-2026/\n\nFiche : https://fontainebleaulive.fr/evenemen
+ ts/jeu-trouvez-la-paire-et-animations-de-noel-moret-loing-et-orvanne-773f0
+ ca21c/\n\nInformations collectées automatiquement : vérifiez-les auprès
+  de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/jeu-trouvez-la-paire-et-animati
+ ons-de-noel-moret-loing-et-orvanne-773f0ca21c/
+CATEGORIES:Culture & Ateliers
+GEO:48.37226;2.81721
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_d3e57063ae@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261223
 SUMMARY:Marché de Noël artisanal de Moret-sur-Loing
@@ -123,8 +143,29 @@ GEO:48.37261;2.8154
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_b42c9a84b4@fontainebleaulive.fr
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Concert de Noël à l’orgue de Moret-sur-Loing
+LOCATION:Église de Moret-sur-Loing\, Moret-Loing-et-Orvanne
+DESCRIPTION:Horaires : 15h\n\nTarif : 10 € (gratuit pour les moins de 18 
+ ans et étudiants)\n\nConcert dédié aux Noëls baroques interprété par
+  l'organiste Pierre Farago à l'église de Moret-sur-Loing.\n\nOrganisateu
+ r : https://moretloingetorvanne.fr/events/concert-noel-orgue-moret-sur-loi
+ ng-2026/\n\nFiche : https://fontainebleaulive.fr/evenements/concert-de-noe
+ l-a-l-orgue-de-moret-sur-loing-moret-loing-et-orvanne-b42c9a84b4/\n\nInfor
+ mations collectées automatiquement : vérifiez-les auprès de l’organis
+ ateur.
+URL:https://fontainebleaulive.fr/evenements/concert-de-noel-a-l-orgue-de-mo
+ ret-sur-loing-moret-loing-et-orvanne-b42c9a84b4/
+CATEGORIES:Scène & Spectacles
+GEO:48.36846;2.82629
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_ee57373bbe@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Marché de Noël "Episy fête Noël"
@@ -155,6 +196,27 @@ DESCRIPTION:Horaires : À partir de 17h30\n\nSpectacle spécial réveillon
  s collectées automatiquement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/paisible-retraite-spectacle-de-
  la-saint-sylvestre-moret-loing-et-orvanne-9010a6c514/
+CATEGORIES:Scène & Spectacles
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_8ae7324d62@fontainebleaulive.fr
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+SUMMARY:Le Dindon de Georges Feydeau
+LOCATION:Salle Roland Dagnaud\, Moret-Loing-et-Orvanne
+DESCRIPTION:Horaires : Vendredi 22 et Samedi 23 janvier à 20h30\, Dimanche
+  24 janvier à 15h30\n\nTarif : Adultes : 12 €\, 7-16 ans : 6 €\, 0-6 
+ ans : gratuit\, Demandeurs d’emploi/étudiant…\n\nLa Compagnie de Thé
+ âtre Amateur de Moret présente la célèbre comédie Le Dindon de George
+ s Feydeau.\n\nOrganisateur : https://moretloingetorvanne.fr/events/le-dind
+ on-theatre-moret-sur-loing-2027/\n\nFiche : https://fontainebleaulive.fr/e
+ venements/le-dindon-de-georges-feydeau-moret-loing-et-orvanne-8ae7324d62/\
+ n\nInformations collectées automatiquement : vérifiez-les auprès de l
+ ’organisateur.
+URL:https://fontainebleaulive.fr/evenements/le-dindon-de-georges-feydeau-mo
+ ret-loing-et-orvanne-8ae7324d62/
 CATEGORIES:Scène & Spectacles
 TRANSP:TRANSPARENT
 END:VEVENT

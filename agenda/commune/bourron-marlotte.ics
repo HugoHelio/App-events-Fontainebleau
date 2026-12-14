@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_13c90b10a5@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Atelier "Les Petites Mains du Patrimoine – Petites mains\, grande
@@ -33,7 +33,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_915c0cb017@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Marché de Noël du 11 au 13 et du 18 au 23 décembre
@@ -51,7 +51,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_e9d19483ff@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Marché de Noël du 11 au 13 et du 18 au 23 décembre
@@ -69,7 +69,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_d5c1c9e371@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Marché de Noël du 11 au 13 et du 18 au 23 décembre
@@ -87,7 +87,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_90e6d2ea91@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Marché de Noël du 11 au 13 et du 18 au 23 décembre
@@ -105,7 +105,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_d58574d8d0@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Marché de Noël du 11 au 13 et du 18 au 23 décembre
@@ -123,7 +123,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_bd74c8eb31@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Marché de Noël du 11 au 13 et du 18 au 23 décembre
@@ -140,8 +140,30 @@ CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_d9ec8e5de3@fontainebleaulive.fr
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Rando célibataires — De Bourron-Marlotte à Nemours par la Dame 
+ Jouanne
+LOCATION:Départ du parcours « De Bourron-Marlotte à Nemours par la Dame 
+ Jouanne »\, Bourron-Marlotte
+DESCRIPTION:Randonnée en petit groupe entre célibataires qui aiment march
+ er : 22\,5 km\, 170 m de dénivelé positif\, niveau difficile. Inscriptio
+ n gratuite sur RandoDate.\n\nOrganisateur : https://openagenda.com/randoda
+ te/events/rando-celibataires-de-bourron-marlotte-a-nemours-par-la-dame-jou
+ anne\n\nFiche : https://fontainebleaulive.fr/evenements/rando-celibataires
+ -de-bourron-marlotte-a-nemours-par-la-dame-d9ec8e5de3/\n\nInformations col
+ lectées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/rando-celibataires-de-bourron-m
+ arlotte-a-nemours-par-la-dame-d9ec8e5de3/
+CATEGORIES:Nature & Environnement
+GEO:48.33286;2.69228
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_5672108034@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Cérémonie des Vœux à la population

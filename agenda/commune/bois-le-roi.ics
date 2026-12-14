@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_f89af79fe2@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Le Bal de Noël des Cavaliers
@@ -27,6 +27,24 @@ DESCRIPTION:Tarif : Tarif réduit : 15 € (prix en prévente\, en réserva
 URL:https://fontainebleaulive.fr/evenements/le-bal-de-noel-des-cavaliers-bo
  is-le-roi-f89af79fe2/
 CATEGORIES:Scène & Spectacles
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_2d9c5dfc33@fontainebleaulive.fr
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Initiation à la cuisine sauvage d'hiver
+LOCATION:Bois-le-Roi / Lisière forestière\, Bois-le-Roi
+DESCRIPTION:Horaires : En matinée\n\nTarif : Payant\n\nReconnaissance bota
+ nique des conifères et végétaux sauvages d'hiver et atelier de confecti
+ on de condiments.\n\nOrganisateur : https://www.infolocale.fr/\n\nFiche : 
+ https://fontainebleaulive.fr/evenements/initiation-a-la-cuisine-sauvage-d-
+ hiver-bois-le-roi-2d9c5dfc33/\n\nInformations collectées automatiquement 
+ : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/initiation-a-la-cuisine-sauvage
+ -d-hiver-bois-le-roi-2d9c5dfc33/
+CATEGORIES:Nature & Environnement
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

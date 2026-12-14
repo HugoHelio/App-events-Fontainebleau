@@ -12,18 +12,18 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_6d9b7e1830@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Course de Noël de Samois-sur-Seine (12ᵉ édition)
 LOCATION:Bords de Seine et centre-ville\, Samois-sur-Seine
-DESCRIPTION:Horaires : 18h00 (départ du 5 km adultes)\n\nTarif : 10 € (5
-  km adulte)\, 1 € (courses et animations jeunes)\n\nCourse pédestre fes
- tive de fin d'année proposant des parcours de 800 m\, 1\,6 km et 5 km au 
- bord de la Seine.\n\nOrganisateur : https://samois-sur-seine.fr/evenement/
- course-de-noel/\n\nFiche : https://fontainebleaulive.fr/evenements/course-
- de-noel-de-samois-sur-seine-12-edition-6d9b7e1830/\n\nInformations collect
- ées automatiquement : vérifiez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : Fin d'après-midi (enfants) \; départ à 18h00 (5 k
+ m)\n\nTarif : 10 € (5 km) \; 1 € (enfants)\n\nCourse pédestre festive
+  de fin d'année proposant des parcours de 800 m\, 1\,6 km et 5 km au bord
+  de la Seine.\n\nOrganisateur : https://samois-sur-seine.fr/evenement/cour
+ se-de-noel/\n\nFiche : https://fontainebleaulive.fr/evenements/course-de-n
+ oel-de-samois-sur-seine-12-edition-6d9b7e1830/\n\nInformations collectées
+  automatiquement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/course-de-noel-de-samois-sur-se
  ine-12-edition-6d9b7e1830/
 CATEGORIES:Sport & Outdoor
@@ -48,27 +48,6 @@ CATEGORIES:Sport & Outdoor
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:EVT_c6ecc3650f@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261225
-SUMMARY:Spectacle Jeune Public : Dans les Coulisses du Père Noël
-LOCATION:6 rue des Sablons Âne Vert Théâtre\, Fontainebleau
-DESCRIPTION:Horaires : 16h00\n\nTarif : 8 € (enfant)\, 14 € (adhérent 
- / jeune)\, 21 € (tarif plein)\n\n"Dans les coulisses du Père Noël" est
-  un spectacle de Noël jeune public Théâtr’event\, de Laurent Cattaert
-  et Franck Douaglin\n\nOrganisateur : https://www.fontainebleau-tourisme.c
- om/fr/fiche/7947275/dans-les-coulisses-du-pere-noel/\n\nFiche : https://fo
- ntainebleaulive.fr/evenements/spectacle-jeune-public-dans-les-coulisses-du
- -pere-noel-fontainebleau-c6ecc3650f/\n\nInformations collectées automatiq
- uement : vérifiez-les auprès de l’organisateur.
-URL:https://fontainebleaulive.fr/evenements/spectacle-jeune-public-dans-les
- -coulisses-du-pere-noel-fontainebleau-c6ecc3650f/
-CATEGORIES:Sport & Outdoor
-GEO:48.4049;2.69855
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:EVT_14e1f3a4b0@fontainebleaulive.fr
 DTSTAMP:20261005T000000Z
 DTSTART;VALUE=DATE:20261220
@@ -84,6 +63,25 @@ DESCRIPTION:Horaires : 10h00–17h00\n\nRandonnée pédestre organisée à
  uement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/randonnee-thomery-foret-de-font
  ainebleau-sur-les-pas-de-rosa-14e1f3a4b0/
+CATEGORIES:Sport & Outdoor
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_a633b6fd44@fontainebleaulive.fr
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Randonnée encadrée « Massif de Fontainebleau & Mont Ury »
+LOCATION:Massif forestier de Fontainebleau (départ gare de Thomery)\, Thom
+ ery
+DESCRIPTION:Horaires : 10h00–17h00\n\nTarif : Gratuit sur inscription\n\n
+ Randonnée pédestre organisée en boucle de 14 km à 20 km dans le massif
+  forestier.\n\nOrganisateur : https://www.randonneediabete.fr/\n\nFiche : 
+ https://fontainebleaulive.fr/evenements/randonnee-encadree-massif-de-fonta
+ inebleau-et-mont-ury-thomery-a633b6fd44/\n\nInformations collectées autom
+ atiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/randonnee-encadree-massif-de-fo
+ ntainebleau-et-mont-ury-thomery-a633b6fd44/
 CATEGORIES:Sport & Outdoor
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -125,6 +123,25 @@ CATEGORIES:Sport & Outdoor
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_885d5276cd@fontainebleaulive.fr
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+SUMMARY:CaniTrophy Fontainebleau 2027
+LOCATION:Stade Équestre du Grand Parquet\, Fontainebleau
+DESCRIPTION:Horaires : Départs échelonnés dès 9h00\n\nTarif : ~23 €\n
+ \nCompétition sportive canisport comprenant Canicross\, Canitrail des Car
+ riers\, CaniVTT\, Cani-pédicycle et Canimarche.\n\nOrganisateur : https:/
+ /grandparquetendurance.com/\n\nFiche : https://fontainebleaulive.fr/evenem
+ ents/canitrophy-fontainebleau-2027-885d5276cd/\n\nInformations collectées
+  automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/canitrophy-fontainebleau-2027-8
+ 85d5276cd/
+CATEGORIES:Sport & Outdoor
+GEO:48.39283;2.67347
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_b12bb08232@fontainebleaulive.fr
 DTSTAMP:20261112T000000Z
 DTSTART;VALUE=DATE:20270123
@@ -151,13 +168,13 @@ DTEND;VALUE=DATE:20270124
 SUMMARY:La Nocturne du Pays de Nemours (5ᵉ édition - Spéciale Néon)
 LOCATION:Stade Intercommunal de Saint-Pierre-lès-Nemours\, Saint-Pierre-l
  ès-Nemours
-DESCRIPTION:Horaires : Retrait des dossards dès 17h45\, départ en soirée
- \n\nTarif : 14 €\n\nTrail nocturne semi-urbain et nature de 11 km traver
- sant la Forêt du Gréau et Nemours.\n\nOrganisateur : https://cdr77.fr/\n
- \nFiche : https://fontainebleaulive.fr/evenements/la-nocturne-du-pays-de-n
- emours-5-edition-speciale-neon-saint-pierre-les-nemours-974a0b9859/\n\nInf
- ormations collectées automatiquement : vérifiez-les auprès de l’organ
- isateur.
+DESCRIPTION:Horaires : Départ à 19h00 (retrait dossards dès 17h45)\n\nTa
+ rif : 14 €\n\nTrail nocturne semi-urbain et nature de 11 km traversant l
+ a Forêt du Gréau et Nemours.\n\nOrganisateur : https://cdr77.fr/\n\nFich
+ e : https://fontainebleaulive.fr/evenements/la-nocturne-du-pays-de-nemours
+ -5-edition-speciale-neon-saint-pierre-les-nemours-974a0b9859/\n\nInformati
+ ons collectées automatiquement : vérifiez-les auprès de l’organisateu
+ r.
 URL:https://fontainebleaulive.fr/evenements/la-nocturne-du-pays-de-nemours-
  5-edition-speciale-neon-saint-pierre-les-nemours-974a0b9859/
 CATEGORIES:Sport & Outdoor
@@ -189,13 +206,12 @@ DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Trail des Carriers (Fontainebleau Outdoor Festival)
 LOCATION:Stade Équestre du Grand Parquet\, Fontainebleau
-DESCRIPTION:Horaires : Départs vers 13h30 - 14h00\n\nTarif : 17 € (14\,8
-  km) à 23 € (20\,5 km)\n\nTrail nature de 15 km et 20 km à travers la 
- forêt\, les Gorges de Franchard et la Faisanderie.\n\nOrganisateur : http
- s://grandparquetendurance.com/\n\nFiche : https://fontainebleaulive.fr/eve
- nements/trail-des-carriers-fontainebleau-outdoor-festival-d042b64d77/\n\nI
- nformations collectées automatiquement : vérifiez-les auprès de l’org
- anisateur.
+DESCRIPTION:Horaires : Départ à 14h00\n\nTarif : 17 € (14\,8 km) à 24 
+ € (20\,5 km)\n\nTrail nature de 15 km et 20 km à travers la forêt\, le
+ s Gorges de Franchard et la Faisanderie.\n\nOrganisateur : https://grandpa
+ rquetendurance.com/\n\nFiche : https://fontainebleaulive.fr/evenements/tra
+ il-des-carriers-fontainebleau-outdoor-festival-d042b64d77/\n\nInformations
+  collectées automatiquement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/trail-des-carriers-fontaineblea
  u-outdoor-festival-d042b64d77/
 CATEGORIES:Sport & Outdoor
@@ -211,41 +227,58 @@ SUMMARY:Visite guidée thématique en forêt : Biodiversité – sentiers d
  es peintres de Barbizon
 LOCATION:Sentier des peintres de Barbizon\, Forêt de Fontainebleau\, Barbi
  zon
-DESCRIPTION:Horaires : 14h00\n\nTarif : 16 € (adulte)\, 9 € (6–12 ans
- )\, gratuit (-6 ans)\n\nVisite guidée thématique de 2h sur la biodiversi
- té le long des sentiers des peintres.\n\nOrganisateur : https://www.fonta
- inebleau-tourisme.com/fr/fiche/5672288/visites-guidees-thematiques-en-fore
- t/\n\nFiche : https://fontainebleaulive.fr/evenements/visite-guidee-themat
- ique-en-foret-biodiversite-sentiers-des-barbizon-1200785f27/\n\nInformatio
- ns collectées automatiquement : vérifiez-les auprès de l’organisateur
- .
+DESCRIPTION:Horaires : 14h00–16h00\n\nTarif : Payant\n\nVisite guidée th
+ ématique de 2h sur la biodiversité le long des sentiers des peintres.\n\
+ nOrganisateur : https://www.fontainebleau-tourisme.com/fr/fiche/5672288/vi
+ sites-guidees-thematiques-en-foret/\n\nFiche : https://fontainebleaulive.f
+ r/evenements/visite-guidee-thematique-en-foret-biodiversite-sentiers-des-b
+ arbizon-1200785f27/\n\nInformations collectées automatiquement : vérifie
+ z-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/visite-guidee-thematique-en-for
  et-biodiversite-sentiers-des-barbizon-1200785f27/
 CATEGORIES:Sport & Outdoor
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_d2ce5a5098@fontainebleaulive.fr
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Cross Duathlon Melun
+LOCATION:Parcs et espaces naturels de Melun\, Melun
+DESCRIPTION:Horaires : Départs en matinée\n\nTarif : Payant sur inscripti
+ on\n\nÉpreuve combinée de course à pied et VTT en individuel ou relais.
+ \n\nOrganisateur : https://running.life/fr/races/cross-duathlon-melun-2027
+ \n\nFiche : https://fontainebleaulive.fr/evenements/cross-duathlon-melun-d
+ 2ce5a5098/\n\nInformations collectées automatiquement : vérifiez-les aup
+ rès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/cross-duathlon-melun-d2ce5a5098
+ /
+CATEGORIES:Sport & Outdoor
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_2eb6336494@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:Initiation à l'escalade de bloc en forêt
-LOCATION:Fontainebleau
-DESCRIPTION:Tarif : Adulte : 42 €\, Enfant (7-9 ans) : 34 €. Sortie sou
- mise à un nombre minimum de p…\n\nAtelier d'initiation à la pratique d
- e l'escalade de bloc au cœur de la forêt.\n\nOrganisateur : https://www.
- fontainebleau-tourisme.com/fr/fiche/6666649/initiation-a-lescalade-de-bloc
- -en-foret/\n\nFiche : https://fontainebleaulive.fr/evenements/initiation-a
- -l-escalade-de-bloc-en-foret-fontainebleau-2eb6336494/\n\nInformations col
- lectées automatiquement : vérifiez-les auprès de l’organisateur.
+SUMMARY:Initiation à l'escalade de bloc en forêt de Fontainebleau
+LOCATION:Forêt de Fontainebleau\, Fontainebleau
+DESCRIPTION:Horaires : 13h00 - 16h30\n\nTarif : 34 € (7-9 ans) / 42 € p
+ ar adulte\n\nAtelier d'initiation à la pratique de l'escalade de bloc au 
+ cœur de la forêt.\n\nOrganisateur : https://www.fontainebleau-tourisme.c
+ om/fr/fiche/6666649/initiation-a-lescalade-de-bloc-en-foret/\n\nFiche : ht
+ tps://fontainebleaulive.fr/evenements/initiation-a-l-escalade-de-bloc-en-f
+ oret-de-fontainebleau-2eb6336494/\n\nInformations collectées automatiquem
+ ent : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/initiation-a-l-escalade-de-bloc
- -en-foret-fontainebleau-2eb6336494/
+ -en-foret-de-fontainebleau-2eb6336494/
 CATEGORIES:Sport & Outdoor
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_143a5d8345@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Nouveau ! Initiation au jeu de paume
@@ -265,7 +298,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_27ffec68c5@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270301
 SUMMARY:Fontainebleau l'ouverture (CSO)
@@ -284,25 +317,99 @@ GEO:48.39283;2.67347
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_4f34b2f81b@fontainebleaulive.fr
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Ultra Trail du Pays de Fontainebleau
+LOCATION:Massif forestier et sentiers bleus/GR du Pays de Fontainebleau\, F
+ ontainebleau
+DESCRIPTION:Horaires : Départ en début de matinée\n\nTarif : Payant\n\nU
+ ltra-trail long de 87 km avec 1300 m D+ en solo ou duo à travers la forê
+ t.\n\nOrganisateur : https://www.finishers.com/course/ultra-trail-du-pays-
+ de-fontainebleau\n\nFiche : https://fontainebleaulive.fr/evenements/ultra-
+ trail-du-pays-de-fontainebleau-4f34b2f81b/\n\nInformations collectées aut
+ omatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/ultra-trail-du-pays-de-fontaine
+ bleau-4f34b2f81b/
+CATEGORIES:Sport & Outdoor
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_01d5fd8115@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270315
-SUMMARY:Concours complet
+SUMMARY:Concours Complet Militaire (CCE)
 LOCATION:Le Grand Parquet\, Stade Equestre du Grand Parquet Route d'Orléan
  s\, Fontainebleau\, 77300\, France\, Fontainebleau
-DESCRIPTION:[vc_row][vc_column][vc_column_text] Organisé par l’École Mi
- litaire d’Équitation\, le Concours Complet Militaire vous donne rendez-
- vous pour quatre jours de compétition réunissant cavaliers et chevaux de
-  tous niveaux. Au programme : épreuves Jeunes Chevaux\, Amateur et Pro. [
- /vc_column_text][/vc_column][/vc_row]\n\nOrganisateur : https://www.grandp
- arquet.com/event/cce-militaire-2/\n\nFiche : https://fontainebleaulive.fr/
- evenements/concours-complet-fontainebleau-01d5fd8115/\n\nInformations coll
- ectées automatiquement : vérifiez-les auprès de l’organisateur.
-URL:https://fontainebleaulive.fr/evenements/concours-complet-fontainebleau-
- 01d5fd8115/
+DESCRIPTION:Horaires : En journée\n\nTarif : Gratuit\n\n[vc_row][vc_column
+ ][vc_column_text] Organisé par l’École Militaire d’Équitation\, le 
+ Concours Complet Militaire vous donne rendez-vous pour quatre jours de com
+ pétition réunissant cavaliers et chevaux de tous niveaux. Au programme :
+  épreuves Jeunes Chevaux\, Amateur et Pro. [/vc_column_text][/vc_column][
+ /vc_row]\n\nOrganisateur : https://www.grandparquet.com/event/cce-militair
+ e-2/\n\nFiche : https://fontainebleaulive.fr/evenements/concours-complet-m
+ ilitaire-cce-fontainebleau-01d5fd8115/\n\nInformations collectées automat
+ iquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/concours-complet-militaire-cce-
+ fontainebleau-01d5fd8115/
 CATEGORIES:Sport & Outdoor
 GEO:48.39283;2.67347
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_5acaba35ee@fontainebleaulive.fr
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Initiation à l'escalade de bloc en forêt de Fontainebleau
+LOCATION:Forêt de Fontainebleau\, Fontainebleau
+DESCRIPTION:Horaires : 13h00 - 16h30\n\nTarif : 34 € (7-9 ans) / 42 € p
+ ar adulte\n\nPublic : Dès 7 ans\n\nStage découverte de l'escalade de blo
+ c en forêt.\n\nOrganisateur : https://www.fontainebleau-tourisme.com/fr/f
+ iche/6666649/initiation-a-lescalade-de-bloc-en-foret/\n\nFiche : https://f
+ ontainebleaulive.fr/evenements/initiation-a-l-escalade-de-bloc-en-foret-de
+ -fontainebleau-5acaba35ee/\n\nInformations collectées automatiquement : v
+ érifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/initiation-a-l-escalade-de-bloc
+ -en-foret-de-fontainebleau-5acaba35ee/
+CATEGORIES:Sport & Outdoor
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_55b8ddfcf0@fontainebleaulive.fr
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:L'Avonnaise (10ᵉ édition)
+LOCATION:Parcours urbains et lisières de forêt à Avon\, Avon
+DESCRIPTION:Horaires : Départs entre 9h00 et 11h00\n\nTarif : Payant\n\nCo
+ urse à pied sur route/chemins (5 km\, 10 km\, jeunes) et randonnée-march
+ e.\n\nOrganisateur : https://www.avonathletismeclub.fr/\n\nFiche : https:/
+ /fontainebleaulive.fr/evenements/l-avonnaise-10-edition-avon-55b8ddfcf0/\n
+ \nInformations collectées automatiquement : vérifiez-les auprès de l’
+ organisateur.
+URL:https://fontainebleaulive.fr/evenements/l-avonnaise-10-edition-avon-55b
+ 8ddfcf0/
+CATEGORIES:Sport & Outdoor
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_5fd70f5f4f@fontainebleaulive.fr
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Les 16 km Verts du Vaudoué
+LOCATION:Le Vaudoué / Massif des Trois Pignons\, Le Vaudoué
+DESCRIPTION:Horaires : Matinée\n\nTarif : Payant\n\nTrail en forêt et cou
+ rse nature de 16 km avec 174 m D+.\n\nOrganisateur : https://cdr77.fr/\n\n
+ Fiche : https://fontainebleaulive.fr/evenements/les-16-km-verts-du-vaudoue
+ -le-vaudoue-5fd70f5f4f/\n\nInformations collectées automatiquement : vér
+ ifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/les-16-km-verts-du-vaudoue-le-v
+ audoue-5fd70f5f4f/
+CATEGORIES:Sport & Outdoor
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

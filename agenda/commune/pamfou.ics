@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fontainebleau Live//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pamfou · Fontainebleau Live
+X-WR-CALDESC:Sport\, culture et nature autour de Fontainebleau. Mis à jour
+  automatiquement : vérifiez auprès de l’organisateur avant de vous dé
+ placer.
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:EVT_aab16cc02e@fontainebleaulive.fr
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Vide-dressing de Pamfou
+LOCATION:Salle des Fêtes\, Pamfou
+DESCRIPTION:Horaires : 09h00 - 17h00\n\nTarif : Gratuit\n\nVide-dressing d'
+ occasion ouvert à tous.\n\nOrganisateur : https://www.alentoor.fr/\n\nFic
+ he : https://fontainebleaulive.fr/evenements/vide-dressing-de-pamfou-aab16
+ cc02e/\n\nInformations collectées automatiquement : vérifiez-les auprès
+  de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/vide-dressing-de-pamfou-aab16cc
+ 02e/
+CATEGORIES:Culture & Ateliers
+GEO:48.45556;2.82812
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

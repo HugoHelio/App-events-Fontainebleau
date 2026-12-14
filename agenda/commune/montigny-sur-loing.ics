@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_6510ecad38@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Cirque clownesque et musical " O'RAGE"
@@ -27,6 +27,23 @@ DESCRIPTION:Horaires : 19h30\n\nReprésentation mêlant les arts du cirque\
 URL:https://fontainebleaulive.fr/evenements/cirque-clownesque-et-musical-o-
  rage-montigny-sur-loing-6510ecad38/
 CATEGORIES:Scène & Spectacles
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_190dc4fff9@fontainebleaulive.fr
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Vide-dressing de Montigny-sur-Loing
+LOCATION:Salle Georges Barrois\, Montigny-sur-Loing
+DESCRIPTION:Horaires : 09h00 - 17h00\n\nTarif : Gratuit\n\nVente de vêteme
+ nts et accessoires d'occasion.\n\nOrganisateur : https://www.alentoor.fr/\
+ n\nFiche : https://fontainebleaulive.fr/evenements/vide-dressing-de-montig
+ ny-sur-loing-190dc4fff9/\n\nInformations collectées automatiquement : vé
+ rifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/vide-dressing-de-montigny-sur-l
+ oing-190dc4fff9/
+CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

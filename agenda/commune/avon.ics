@@ -31,7 +31,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_d1eeb3658b@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:La Nuit de la Lecture à Avon
@@ -49,7 +49,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_8b46a32606@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Spectacle vivant & acrobatique : A Simple Space
@@ -68,7 +68,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_dc75592d45@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Concert : Mirages de l'enfance
@@ -83,6 +83,41 @@ URL:https://fontainebleaulive.fr/evenements/concert-mirages-de-l-enfance-av
  on-dc75592d45/
 CATEGORIES:Scène & Spectacles
 GEO:48.40088;2.72258
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_4a2d3f5c00@fontainebleaulive.fr
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Bébé Bouquine
+LOCATION:Médiathèque Les Sources Vives\, Avon
+DESCRIPTION:Horaires : 10h30 - 11h15\n\nTarif : Gratuit\n\nPublic : Jusqu
+ ’à 4 ans\n\nSession d'éveil et de lectures pour les tout-petits.\n\nOr
+ ganisateur : https://www.avon77.com/evenements/bebe-bouquine-26-27/\n\nFic
+ he : https://fontainebleaulive.fr/evenements/bebe-bouquine-avon-4a2d3f5c00
+ /\n\nInformations collectées automatiquement : vérifiez-les auprès de l
+ ’organisateur.
+URL:https://fontainebleaulive.fr/evenements/bebe-bouquine-avon-4a2d3f5c00/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_55b8ddfcf0@fontainebleaulive.fr
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:L'Avonnaise (10ᵉ édition)
+LOCATION:Parcours urbains et lisières de forêt à Avon\, Avon
+DESCRIPTION:Horaires : Départs entre 9h00 et 11h00\n\nTarif : Payant\n\nCo
+ urse à pied sur route/chemins (5 km\, 10 km\, jeunes) et randonnée-march
+ e.\n\nOrganisateur : https://www.avonathletismeclub.fr/\n\nFiche : https:/
+ /fontainebleaulive.fr/evenements/l-avonnaise-10-edition-avon-55b8ddfcf0/\n
+ \nInformations collectées automatiquement : vérifiez-les auprès de l’
+ organisateur.
+URL:https://fontainebleaulive.fr/evenements/l-avonnaise-10-edition-avon-55b
+ 8ddfcf0/
+CATEGORIES:Sport & Outdoor
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_f3db306133@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:FLC en fête !
@@ -29,7 +29,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_3960d807fa@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:FLC fait sa jam de Noël
@@ -66,7 +66,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_24fb6ca380@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Les grands chefs-d'œuvre de l'Art qui nous racontent l'histoire de
@@ -87,7 +87,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_6510ecad38@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Cirque clownesque et musical " O'RAGE"
@@ -106,7 +106,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_f89af79fe2@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Le Bal de Noël des Cavaliers
@@ -125,7 +125,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_7ad3231533@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Les soirées de l'Esquisse
@@ -160,7 +160,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_6d9839d7aa@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Noël en chansons avec les Scouts de France
@@ -180,7 +180,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_9be8c9c639@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261221
 SUMMARY:Salon de Noël des Jeux de Dames au Théâtre Municipal de Fontaine
@@ -239,37 +239,20 @@ GEO:48.37261;2.8154
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:EVT_5e29392d26@fontainebleaulive.fr
-DTSTAMP:20261128T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Spectacle Jeune Public : "Nasreddine"
-LOCATION:Salle de spectacle municipale\, Fontainebleau
-DESCRIPTION:Tarif : Tarifs jeune public\n\nSpectacle jeune public autour du
-  personnage traditionnel Nasreddine.\n\nOrganisateur : https://www.tourism
- e-seine-et-marne.fr/\n\nFiche : https://fontainebleaulive.fr/evenements/sp
- ectacle-jeune-public-nasreddine-fontainebleau-5e29392d26/\n\nInformations 
- collectées automatiquement : vérifiez-les auprès de l’organisateur.
-URL:https://fontainebleaulive.fr/evenements/spectacle-jeune-public-nasreddi
- ne-fontainebleau-5e29392d26/
-CATEGORIES:Scène & Spectacles
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:EVT_5926ba7941@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261225
 SUMMARY:Spectacle Jeune Public : Le Noël de Zoé et Zozotto
 LOCATION:L'Âne Vert Théâtre\, 6 rue des Sablons\, 77300 Fontainebleau\, 
  Fontainebleau
-DESCRIPTION:Horaires : Matinée et après-midi\n\nTarif : Tarif unique / Fa
- mille\n\nPublic : Jusqu’à 17 ans\n\nSpectacle de Noël adapté aux jeun
- es enfants.\n\nOrganisateur : https://www.fontainebleau-tourisme.com/fr/fi
- che/7947271/le-noel-de-zoe-et-zozotto/\n\nFiche : https://fontainebleauliv
- e.fr/evenements/spectacle-jeune-public-le-noel-de-zoe-et-zozotto-fontaineb
- leau-5926ba7941/\n\nInformations collectées automatiquement : vérifiez-l
- es auprès de l’organisateur.
+DESCRIPTION:Horaires : 16h00\n\nTarif : 8 € (enfant)\, 14 € (adhérent 
+ / jeune)\, 21 € (tarif plein)\n\nPublic : Jusqu’à 17 ans\n\nSpectacle
+  de Noël adapté aux jeunes enfants.\n\nOrganisateur : https://www.fontai
+ nebleau-tourisme.com/fr/fiche/7947271/le-noel-de-zoe-et-zozotto/\n\nFiche 
+ : https://fontainebleaulive.fr/evenements/spectacle-jeune-public-le-noel-d
+ e-zoe-et-zozotto-fontainebleau-5926ba7941/\n\nInformations collectées aut
+ omatiquement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/spectacle-jeune-public-le-noel-
  de-zoe-et-zozotto-fontainebleau-5926ba7941/
 CATEGORIES:Scène & Spectacles
@@ -296,20 +279,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_1829df4a32@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:SPECTACLE JEUNESSE "NASREDDINE" À LA MÉDIATHÈQUE DE LA CHARITÉ 
  ROYALE
 LOCATION:Médiathèque de la Charité Royale\, Fontainebleau
-DESCRIPTION:Horaires : En journée\n\nTarif : Entrée libre\n\nUn spectacle
-  familial mêlant contes\, marionnettes et théâtre d'objets autour des h
- istoires drôles et poétiques de Nasreddine.\n\nOrganisateur : https://ww
- w.fontainebleau.fr/index.php?id=133&no_cache=1&L=0&tx_news_pi1%5Bnews%5D=5
- 924&cHash=4b5933573afd26427c7d4e1a3d849777\n\nFiche : https://fontaineblea
- ulive.fr/evenements/spectacle-jeunesse-nasreddine-a-la-mediatheque-de-la-c
- harite-fontainebleau-1829df4a32/\n\nInformations collectées automatiqueme
- nt : vérifiez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : En après-midi\n\nTarif : Gratuit\n\nUn spectacle fa
+ milial mêlant contes\, marionnettes et théâtre d'objets autour des hist
+ oires drôles et poétiques de Nasreddine.\n\nOrganisateur : https://www.t
+ ourisme-seine-et-marne.fr/\n\nFiche : https://fontainebleaulive.fr/eveneme
+ nts/spectacle-jeunesse-nasreddine-a-la-mediatheque-de-la-charite-fontaineb
+ leau-1829df4a32/\n\nInformations collectées automatiquement : vérifiez-l
+ es auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/spectacle-jeunesse-nasreddine-a
  -la-mediatheque-de-la-charite-fontainebleau-1829df4a32/
 CATEGORIES:Scène & Spectacles
@@ -337,7 +319,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_9f17d1af39@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Un concert de Noël à ne pas manquer !
@@ -354,8 +336,29 @@ CATEGORIES:Scène & Spectacles
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_b42c9a84b4@fontainebleaulive.fr
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Concert de Noël à l’orgue de Moret-sur-Loing
+LOCATION:Église de Moret-sur-Loing\, Moret-Loing-et-Orvanne
+DESCRIPTION:Horaires : 15h\n\nTarif : 10 € (gratuit pour les moins de 18 
+ ans et étudiants)\n\nConcert dédié aux Noëls baroques interprété par
+  l'organiste Pierre Farago à l'église de Moret-sur-Loing.\n\nOrganisateu
+ r : https://moretloingetorvanne.fr/events/concert-noel-orgue-moret-sur-loi
+ ng-2026/\n\nFiche : https://fontainebleaulive.fr/evenements/concert-de-noe
+ l-a-l-orgue-de-moret-sur-loing-moret-loing-et-orvanne-b42c9a84b4/\n\nInfor
+ mations collectées automatiquement : vérifiez-les auprès de l’organis
+ ateur.
+URL:https://fontainebleaulive.fr/evenements/concert-de-noel-a-l-orgue-de-mo
+ ret-sur-loing-moret-loing-et-orvanne-b42c9a84b4/
+CATEGORIES:Scène & Spectacles
+GEO:48.36846;2.82629
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_ba9644e68b@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Destination Noël
@@ -378,7 +381,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_53ec64110f@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Spectacle de la Nativité
@@ -397,7 +400,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_f71a214d6e@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Ciné jeunesse "La mission de chien Noël"
@@ -417,7 +420,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_d20490c775@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Feu d'artifice
@@ -437,7 +440,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_7444455eaa@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:J'ai mangé ma fourchette
@@ -476,7 +479,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_4762e2cdf5@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Réveillon de la Saint-Sylvestre avec LB SALSA
@@ -494,7 +497,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_55d5b44a0c@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270102
 SUMMARY:Réveillon de la St Sylvestre
@@ -512,17 +515,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_25ae1e91a6@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Spectacle de la Saint-Sylvestre : "Fantasmagloria" au Théâtre mun
  icipal de Fontainebleau
 LOCATION:Théâtre municipal de Fontainebleau\, Fontainebleau
-DESCRIPTION:Horaires : En soirée\n\nTarif : Tarifs TMF\n\nUn spectacle de 
+DESCRIPTION:Horaires : 20h30\n\nTarif : Selon placement\n\nUn spectacle de 
  cabaret festif et musical vous plonge au cœur d'un club de jazz pour cél
- ébrer le réveillon.\n\nOrganisateur : https://www.fontainebleau.fr/index
- .php?id=133&no_cache=1&L=0&tx_news_pi1%5Bnews%5D=5704&cHash=406902d57564b8
- 48db4d96dcd6ee5772\n\nFiche : https://fontainebleaulive.fr/evenements/spec
+ ébrer le réveillon.\n\nOrganisateur : https://billetterie-theatrefontain
+ ebleau.mapado.com/\n\nFiche : https://fontainebleaulive.fr/evenements/spec
  tacle-de-la-saint-sylvestre-fantasmagloria-au-theatre-mu-fontainebleau-25a
  e1e91a6/\n\nInformations collectées automatiquement : vérifiez-les aupr
  ès de l’organisateur.
@@ -534,7 +536,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_f3a419cfb9@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Avant-première du film "Les Jours d'Après" au Cinéma Ermitage
@@ -554,7 +556,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_aa862f87c7@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Séances débats à l'Ermitage
@@ -573,19 +575,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_c46e43d182@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:"PABLO MIRA CHERCHE ENCORE LE TITRE DE SON SPECTACLE" AU THÉÂTRE 
  MUNICIPAL DE FONTAINEBLEAU
 LOCATION:Théâtre Municipal de Fontainebleau\, Fontainebleau
-DESCRIPTION:Horaires : 20h30\n\nTarif : À partir de 15 €\n\nSpectacle d'
- humour présenté par Pablo Mira.\n\nOrganisateur : https://www.fontainebl
- eau.fr/index.php?id=133&no_cache=1&L=0&tx_news_pi1%5Bnews%5D=5711&cHash=cc
- 03f8542e0048b818cf993a87036228\n\nFiche : https://fontainebleaulive.fr/eve
- nements/pablo-mira-cherche-encore-le-titre-de-son-spectacle-au-theat-fonta
- inebleau-c46e43d182/\n\nInformations collectées automatiquement : vérifi
- ez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : 20h30\n\nTarif : Tarifs du Théâtre municipal\n\nSp
+ ectacle d'humour présenté par Pablo Mira.\n\nOrganisateur : https://www.
+ fontainebleau-tourisme.com/fr/fiche/7962174/pablo-mira-cherche-encore-le-t
+ itre-de-son-spectacle/\n\nFiche : https://fontainebleaulive.fr/evenements/
+ pablo-mira-cherche-encore-le-titre-de-son-spectacle-au-theat-fontainebleau
+ -c46e43d182/\n\nInformations collectées automatiquement : vérifiez-les a
+ uprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/pablo-mira-cherche-encore-le-ti
  tre-de-son-spectacle-au-theat-fontainebleau-c46e43d182/
 CATEGORIES:Scène & Spectacles
@@ -614,7 +616,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_613e066d0f@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Humour : Ilyes Djadel – Déjà
@@ -636,7 +638,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_ea0b1a2959@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:The Lord of the Rings & The Hobbit – A Symphonic Experience
@@ -685,16 +687,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_da809f81eb@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:"LE DERNIER CÈDRE DU LIBAN" AU THÉÂTRE MUNICIPAL DE FONTAINEBLEA
  U
 LOCATION:Théâtre Municipal de Fontainebleau\, Fontainebleau
-DESCRIPTION:Horaires : 20h30\n\nTarif : Tarif spectacle classique TMF\n\nPi
+DESCRIPTION:Horaires : 20h30\n\nTarif : Tarifs du Théâtre municipal\n\nPi
  èce de théâtre programmée au Théâtre Municipal de Fontainebleau.\n\n
- Organisateur : https://www.fontainebleau.fr/index.php?id=133&no_cache=1&L=
- 0&tx_news_pi1%5Bnews%5D=5712&cHash=c021132011cf7656ea93661beb29d003\n\nFic
+ Organisateur : https://billetterie-theatrefontainebleau.mapado.com/\n\nFic
  he : https://fontainebleaulive.fr/evenements/le-dernier-cedre-du-liban-au-
  theatre-municipal-de-fontainebl-fontainebleau-da809f81eb/\n\nInformations 
  collectées automatiquement : vérifiez-les auprès de l’organisateur.
@@ -706,7 +707,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_75c25ef44a@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Danse classique : Victoria Dauberville – CLASSIQUE ? Un ballet pa
@@ -732,7 +733,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_8b254bb73b@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Concert : Frédéric François
@@ -829,7 +830,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_605c5b2281@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Nuits de la lecture
@@ -849,7 +850,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_fa55d203f8@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Rayss Bek
@@ -891,6 +892,27 @@ GEO:48.5185;2.62419
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_8ae7324d62@fontainebleaulive.fr
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+SUMMARY:Le Dindon de Georges Feydeau
+LOCATION:Salle Roland Dagnaud\, Moret-Loing-et-Orvanne
+DESCRIPTION:Horaires : Vendredi 22 et Samedi 23 janvier à 20h30\, Dimanche
+  24 janvier à 15h30\n\nTarif : Adultes : 12 €\, 7-16 ans : 6 €\, 0-6 
+ ans : gratuit\, Demandeurs d’emploi/étudiant…\n\nLa Compagnie de Thé
+ âtre Amateur de Moret présente la célèbre comédie Le Dindon de George
+ s Feydeau.\n\nOrganisateur : https://moretloingetorvanne.fr/events/le-dind
+ on-theatre-moret-sur-loing-2027/\n\nFiche : https://fontainebleaulive.fr/e
+ venements/le-dindon-de-georges-feydeau-moret-loing-et-orvanne-8ae7324d62/\
+ n\nInformations collectées automatiquement : vérifiez-les auprès de l
+ ’organisateur.
+URL:https://fontainebleaulive.fr/evenements/le-dindon-de-georges-feydeau-mo
+ ret-loing-et-orvanne-8ae7324d62/
+CATEGORIES:Scène & Spectacles
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_866b5883bb@fontainebleaulive.fr
 DTSTAMP:20261028T000000Z
 DTSTART;VALUE=DATE:20270123
@@ -915,7 +937,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_ce37e283e8@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Secret(s) Médical - Une comédie avec Michel Cymes
@@ -939,7 +961,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_8b46a32606@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Spectacle vivant & acrobatique : A Simple Space
@@ -958,7 +980,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_49b5889be9@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:APÉRO-CONTES SUR LE THÈME "CHEVEUX ET POILS" À L'HÔTEL VICTORIA
@@ -977,7 +999,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_e8f82126e2@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Et Pendant ce Temps Sigmund Freudonne
@@ -1001,7 +1023,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_6c6998c8d3@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:La Maison Tellier a 20 ans
@@ -1025,7 +1047,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_61dc186754@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:CONCERT DES FAMILLES DU CONSERVATOIRE AU THÉÂTRE MUNICIPAL DE FON
@@ -1046,7 +1068,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_26c11ea4a7@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Dirty Dancing - Le Tribute
@@ -1070,7 +1092,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_69fdb9ce0a@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:"SOUS LA NEIGE" AU THÉÂTRE MUNICIPAL DE FONTAINEBLEAU
@@ -1089,7 +1111,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_dc75592d45@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Concert : Mirages de l'enfance
@@ -1131,7 +1153,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_6af382183f@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:L'Illusion comique au Théâtre municipal de Fontainebleau
@@ -1152,7 +1174,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_470b1e5a72@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Le Médecin Malgré Lui de Molière
@@ -1176,7 +1198,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_eb4801e996@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Mentalisme & Humour : Fabien Olicard – Albert
@@ -1200,25 +1222,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_c64f8a19b2@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:"Les dix commandements - l'envie d'aimer"
-LOCATION:Fontainebleau
-DESCRIPTION:Représentation du célèbre spectacle musical Les dix commande
- ments à Fontainebleau.\n\nOrganisateur : https://www.fontainebleau-touris
- me.com/fr/fiche/8076871/les-dix-commandements-lenvie-daimer/\n\nFiche : ht
- tps://fontainebleaulive.fr/evenements/les-dix-commandements-l-envie-d-aime
- r-fontainebleau-c64f8a19b2/\n\nInformations collectées automatiquement : 
- vérifiez-les auprès de l’organisateur.
+LOCATION:Théâtre Municipal de Fontainebleau\, Fontainebleau
+DESCRIPTION:Horaires : 16h00\n\nTarif : Au profit de la Maison Magdalena\n\
+ nReprésentation du célèbre spectacle musical Les dix commandements à F
+ ontainebleau.\n\nOrganisateur : https://www.fontainebleau-tourisme.com/fr/
+ fiche/8076871/les-dix-commandements-lenvie-daimer/\n\nFiche : https://font
+ ainebleaulive.fr/evenements/les-dix-commandements-l-envie-d-aimer-fontaine
+ bleau-c64f8a19b2/\n\nInformations collectées automatiquement : vérifiez-
+ les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/les-dix-commandements-l-envie-d
  -aimer-fontainebleau-c64f8a19b2/
 CATEGORIES:Scène & Spectacles
+GEO:48.40335;2.69762
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_d557f2d3d8@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Comédie musicale "Les 10 Commandements" au Théâtre municipal de 
@@ -1261,7 +1285,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_a458dce5cc@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270215
 SUMMARY:Spectacle & Animation : « Blandy fête les Fous ! » (Carnaval)
@@ -1282,19 +1306,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_fff83c3576@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:"NEW" AU THÉÂTRE MUNICIPAL DE FONTAINEBLEAU
 LOCATION:Théâtre municipal de Fontainebleau\, 9 rue Denecourt\, Fontaineb
  leau
-DESCRIPTION:Horaires : 17h30\n\nTarif : A partir de 8 ans.\n\nPublic : Dès
-  8 ans\n\nUne troupe d'artistes improvise une comédie musicale unique en 
- direct\, intégrant les idées du public.\n\nOrganisateur : https://www.fo
- ntainebleau-tourisme.com/fr/fiche/7968195/new/\n\nFiche : https://fontaine
- bleaulive.fr/evenements/new-au-theatre-municipal-de-fontainebleau-fff83c35
- 76/\n\nInformations collectées automatiquement : vérifiez-les auprès de
-  l’organisateur.
+DESCRIPTION:Horaires : Selon la billetterie\n\nTarif : Selon catégorie\n\n
+ Public : Dès 8 ans\n\nUne troupe d'artistes improvise une comédie musica
+ le unique en direct\, intégrant les idées du public.\n\nOrganisateur : h
+ ttps://www.fontainebleau-tourisme.com/fr/fiche/7968195/new/\n\nFiche : htt
+ ps://fontainebleaulive.fr/evenements/new-au-theatre-municipal-de-fontaineb
+ leau-fff83c3576/\n\nInformations collectées automatiquement : vérifiez-l
+ es auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/new-au-theatre-municipal-de-fon
  tainebleau-fff83c3576/
 CATEGORIES:Scène & Spectacles
@@ -1303,7 +1327,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_739f3fbe60@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Cine-Bal
@@ -1325,18 +1349,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_98cedea51e@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270222
 SUMMARY:Théâtre : Représentations de Fonact
 LOCATION:Théâtre municipal de Fontainebleau\, 9 rue Denecourt\, Fontaineb
  leau
-DESCRIPTION:Horaires : En journée / soirée\n\nTarif : Gratuit\n\nCréatio
- ns théâtrales présentées par les comédiens de Fonact.\n\nOrganisateur
-  : https://www.fontainebleau-tourisme.com/fr/fiche/6847844/representations
- -de-fonact/\n\nFiche : https://fontainebleaulive.fr/evenements/theatre-rep
- resentations-de-fonact-fontainebleau-98cedea51e/\n\nInformations collecté
- es automatiquement : vérifiez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : Selon la programmation\n\nTarif : Gratuit\n\nCréati
+ ons théâtrales présentées par les comédiens de Fonact.\n\nOrganisateu
+ r : https://www.fontainebleau-tourisme.com/fr/fiche/6847844/representation
+ s-de-fonact/\n\nFiche : https://fontainebleaulive.fr/evenements/theatre-re
+ presentations-de-fonact-fontainebleau-98cedea51e/\n\nInformations collect
+ ées automatiquement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/theatre-representations-de-fona
  ct-fontainebleau-98cedea51e/
 CATEGORIES:Scène & Spectacles
@@ -1345,7 +1369,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_451c35e4c8@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Apéro-contes sur le thème "Petit et grand" à l'Hôtel Victoria
@@ -1365,7 +1389,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_91086014b2@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Cine-Bal
@@ -1387,7 +1411,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_33b8ece2c0@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:Ciné-Débat autour du film "La Ragazza di Bube" par FLC et Ciné-B
@@ -1409,7 +1433,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_4d03399cc2@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Hip-Hop Est-ce Bien Sérieux ?
@@ -1433,20 +1457,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_e5052a9be3@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270301
 SUMMARY:Le Festival des Arts de l'Opéra à Fontainebleau - Cadences Libres
 LOCATION:Théâtre municipal de Fontainebleau\, 9 rue Denecourt\, Fontaineb
  leau
-DESCRIPTION:Horaires : 9h\, 9h30\, 10h\, 11h\, 13h\, 14h\, 15h\, 17h\, 19h\
- , 20h\n\nTarif : Variable selon le spectacle\n\nFestival dédié aux arts 
- de l'opéra se déroulant à Fontainebleau.\n\nOrganisateur : https://www.
- fontainebleau.fr/index.php?id=133&no_cache=1&L=0&tx_news_pi1%5Bnews%5D=572
- 1&cHash=e8e04970cb97ff7aaf9e4e15b64dcbbb\n\nFiche : https://fontainebleaul
- ive.fr/evenements/le-festival-des-arts-de-l-opera-a-fontainebleau-cadences
- -lib-e5052a9be3/\n\nInformations collectées automatiquement : vérifiez-l
- es auprès de l’organisateur.
+DESCRIPTION:Horaires : 2027-02-26 : 19h30\n\nTarif : Selon activités\n\nFe
+ stival dédié aux arts de l'opéra se déroulant à Fontainebleau.\n\nOrg
+ anisateur : https://www.opera-comique.com/\n\nFiche : https://fontaineblea
+ ulive.fr/evenements/le-festival-des-arts-de-l-opera-a-fontainebleau-cadenc
+ es-lib-e5052a9be3/\n\nInformations collectées automatiquement : vérifiez
+ -les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/le-festival-des-arts-de-l-opera
  -a-fontainebleau-cadences-lib-e5052a9be3/
 CATEGORIES:Scène & Spectacles
@@ -1455,7 +1477,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_c32596da4d@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:L'Invitation
@@ -1479,7 +1501,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_f16eed1e47@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Les Fortune Tellers
@@ -1520,7 +1542,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_a4e01e4a31@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Tutu - Chicos Mambo
@@ -1544,42 +1566,42 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_efa35eff3f@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
-SUMMARY:La Tendresse
+SUMMARY:Théâtre / Spectacle : La Tendresse
 LOCATION:Théâtre municipal de Fontainebleau\, 9 rue Denecourt\, Fontaineb
  leau
-DESCRIPTION:Horaires : 20h30\n\nTarif : 15 € à 35 €\n\nPièce de thé
- âtre programmée au Théâtre Municipal.\n\nOrganisateur : https://www.fo
- ntainebleau.fr/index.php?id=133&no_cache=1&L=0&tx_news_pi1%5Bnews%5D=5722&
- cHash=b26f28089632be3efd74c45fdefc86e3\n\nFiche : https://fontainebleauliv
- e.fr/evenements/la-tendresse-fontainebleau-efa35eff3f/\n\nInformations col
- lectées automatiquement : vérifiez-les auprès de l’organisateur.
-URL:https://fontainebleaulive.fr/evenements/la-tendresse-fontainebleau-efa3
- 5eff3f/
+DESCRIPTION:Horaires : 20h30\n\nTarif : Tarif de la saison théâtrale\n\nP
+ ièce de théâtre programmée au Théâtre Municipal.\n\nOrganisateur : h
+ ttps://fontainebleau.mapado.com/\n\nFiche : https://fontainebleaulive.fr/e
+ venements/theatre-spectacle-la-tendresse-fontainebleau-efa35eff3f/\n\nInfo
+ rmations collectées automatiquement : vérifiez-les auprès de l’organi
+ sateur.
+URL:https://fontainebleaulive.fr/evenements/theatre-spectacle-la-tendresse-
+ fontainebleau-efa35eff3f/
 CATEGORIES:Scène & Spectacles
 GEO:48.40335;2.69762
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_ae5ead2547@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:La Folle et Inconvenante Histoire des Femmes
 LOCATION:Espace Nino Ferrer\, Dammarie-les-Lys
-DESCRIPTION:Tarif : 20 €\n\nEntre humour\, dérision et émotion\, une od
- yssée qui nous mène sur le long chemin de libération de la femme à tra
- vers le temps. Ce spectacle met en scène une jeune femme qui\, par un liv
- re d'histoire légué par sa grand-mère\, décide de donner enfin la paro
- le aux grandes muettes des siècles passés\, les femmes. De la Préhistoi
- re jusqu'au XXIème siècle\, elle donnera vie à des personnages féminin
- s\, réels…\n\nOrganisateur : https://www.fnacspectacles.com/artist/la-f
- olle-et-inconvenante-histoire-des-femmes/\n\nFiche : https://fontainebleau
- live.fr/evenements/la-folle-et-inconvenante-histoire-des-femmes-dammarie-l
- es-lys-ae5ead2547/\n\nInformations collectées automatiquement : vérifiez
- -les auprès de l’organisateur.
+DESCRIPTION:Horaires : 17h00\n\nTarif : 20 €\n\nEntre humour\, dérision 
+ et émotion\, une odyssée qui nous mène sur le long chemin de libératio
+ n de la femme à travers le temps. Ce spectacle met en scène une jeune fe
+ mme qui\, par un livre d'histoire légué par sa grand-mère\, décide de 
+ donner enfin la parole aux grandes muettes des siècles passés\, les femm
+ es. De la Préhistoire jusqu'au XXIème siècle\, elle donnera vie à des 
+ personnages féminins\, réels…\n\nOrganisateur : https://www.fnacspecta
+ cles.com/artist/la-folle-et-inconvenante-histoire-des-femmes/\n\nFiche : h
+ ttps://fontainebleaulive.fr/evenements/la-folle-et-inconvenante-histoire-d
+ es-femmes-dammarie-les-lys-ae5ead2547/\n\nInformations collectées automat
+ iquement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/la-folle-et-inconvenante-histoi
  re-des-femmes-dammarie-les-lys-ae5ead2547/
 CATEGORIES:Scène & Spectacles
@@ -1588,7 +1610,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_a2467a3ecc@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:La Grande Nuit de l'Humour
@@ -1607,6 +1629,69 @@ URL:https://fontainebleaulive.fr/evenements/la-grande-nuit-de-l-humour-melu
  n-a2467a3ecc/
 CATEGORIES:Scène & Spectacles
 GEO:48.5296;2.66378
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_a2b7fe5418@fontainebleaulive.fr
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Another Fancy (Le Caravansérail)
+LOCATION:Théâtre municipal de Fontainebleau\, 9 rue Denecourt\, Fontaineb
+ leau
+DESCRIPTION:Horaires : 20h30\n\nTarif : Tarif classique TMF\n\nConcert de m
+ usique baroque interprété par Le Caravansérail avec Bertrand Cuiller et
+  Rachel Redmond.\n\nOrganisateur : https://www.fontainebleau.fr/index.php?
+ id=133&no_cache=1&L=0&tx_news_pi1%5Bnews%5D=5723&cHash=4358c475a3725390717
+ e3edbdd8e0b6d\n\nFiche : https://fontainebleaulive.fr/evenements/another-f
+ ancy-le-caravanserail-fontainebleau-a2b7fe5418/\n\nInformations collectée
+ s automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/another-fancy-le-caravanserail-
+ fontainebleau-a2b7fe5418/
+CATEGORIES:Scène & Spectacles
+GEO:48.40335;2.69762
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_d1618c0096@fontainebleaulive.fr
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Donel Jack'sman - Arrêtez-ça !
+LOCATION:Salle Michel Dauvergne - Le Mas\, Le Mée-sur-Seine
+DESCRIPTION:Tarif : 20 €\n\nDonel Jack'sman revient sur scène avec un no
+ uveau one-man-show aussi drôle que percutant.Dans Arrêtez ça !\, il pos
+ e son regard lucide et hilarant sur notre époque. Entre évolution du mon
+ de\, absurdités du quotidien\, réseaux sociaux\, relations humaines et b
+ êtise universelle\, Donel décortique avec finesse tout ce qui nous fait 
+ rire… ou désespérer.Avec son énergie communicative\, son sens de l'im
+ provi…\n\nOrganisateur : https://www.fnacspectacles.com/artist/donel-jac
+ ksman/donel-jacksman-arretez-ca-3651154/\n\nFiche : https://fontainebleaul
+ ive.fr/evenements/donel-jack-sman-arretez-ca-le-mee-sur-seine-d1618c0096/\
+ n\nInformations collectées automatiquement : vérifiez-les auprès de l
+ ’organisateur.
+URL:https://fontainebleaulive.fr/evenements/donel-jack-sman-arretez-ca-le-m
+ ee-sur-seine-d1618c0096/
+CATEGORIES:Scène & Spectacles
+GEO:48.54465;2.63264
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_6056a633af@fontainebleaulive.fr
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Sergio Cortés - Michael Jackson Celebration
+LOCATION:Espace Pierre Bachelet - La Cartonnerie\, Dammarie-les-Lys
+DESCRIPTION:Horaires : 20h30\n\nTarif : À partir de 49 €\n\nConcert homm
+ age d'exception interprété par le sosie Sergio Cortés en hommage au Roi
+  de la Pop.\n\nOrganisateur : https://www.fnacspectacles.com/artist/sergio
+ -cortes/\n\nFiche : https://fontainebleaulive.fr/evenements/sergio-cortes-
+ michael-jackson-celebration-dammarie-les-lys-6056a633af/\n\nInformations c
+ ollectées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/sergio-cortes-michael-jackson-c
+ elebration-dammarie-les-lys-6056a633af/
+CATEGORIES:Scène & Spectacles
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

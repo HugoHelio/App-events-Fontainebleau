@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_66c606f1b4@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Rando-resto — Fontainebleau
@@ -47,6 +47,23 @@ DESCRIPTION:Horaires : 17h00 – 19h00\n\nTarif : Gratuit\n\nLancement de l
 URL:https://fontainebleaulive.fr/evenements/lancement-de-l-abc-du-vaudoue-a
  nimation-et-sensibilisation-a-le-vaudoue-5e7de7b59c/
 CATEGORIES:Nature & Environnement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_5fd70f5f4f@fontainebleaulive.fr
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Les 16 km Verts du Vaudoué
+LOCATION:Le Vaudoué / Massif des Trois Pignons\, Le Vaudoué
+DESCRIPTION:Horaires : Matinée\n\nTarif : Payant\n\nTrail en forêt et cou
+ rse nature de 16 km avec 174 m D+.\n\nOrganisateur : https://cdr77.fr/\n\n
+ Fiche : https://fontainebleaulive.fr/evenements/les-16-km-verts-du-vaudoue
+ -le-vaudoue-5fd70f5f4f/\n\nInformations collectées automatiquement : vér
+ ifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/les-16-km-verts-du-vaudoue-le-v
+ audoue-5fd70f5f4f/
+CATEGORIES:Sport & Outdoor
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
