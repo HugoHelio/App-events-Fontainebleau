@@ -950,38 +950,49 @@ function shareable(events, today) {
     .sort((a, b) => a.startDate.localeCompare(b.startDate) || a.title.localeCompare(b.title, 'fr'));
 }
 
+// No link: the text for our own Facebook page. Meta allows a page 2 posts or comments with a link per
+// month (14/12); the groups, posted to from a personal profile, keep the link.
 function postText(headline, picks, link) {
   const lines = picks.map((e) => `• ${shareWhen(e)} — ${e.title}${e.locationName && e.locationName !== e.city ? ` (${e.locationName})` : ''}`);
-  return `${headline}\n\n${lines.join('\n')}\n\nTout le programme, horaires et liens, mis à jour chaque jour :\n${link}`;
+  const end = link ? `Tout le programme, horaires et liens, mis à jour chaque jour :\n${link}`
+    : 'Tout le programme, mis à jour chaque jour : le lien du site est dans les infos de notre page.';
+  return `${headline}\n\n${lines.join('\n')}\n\n${end}`;
 }
 
 function sharePage(cities, events, today) {
   const posts = [];
+  const add = (name, count, headline, picks, link) => posts.push({
+    name, count, text: postText(headline, picks, link), pageText: postText(headline, picks, null),
+  });
   const all = shareable(events, today);
   // One per town at most, so the general post shows the area, not just Fontainebleau.
   const spread = [];
   for (const e of all) if (!spread.some((s) => s.citySlug === e.citySlug)) spread.push(e);
   for (const e of all) if (spread.length < SHARE_MAX + 2 && !spread.includes(e)) spread.push(e);
   if (spread.length >= SHARE_MIN) {
-    posts.push({ name: 'Autour de Fontainebleau', count: all.length, text: postText('🌳 Que faire autour de Fontainebleau ces prochaines semaines ?', spread.slice(0, SHARE_MAX + 2).sort((a, b) => a.startDate.localeCompare(b.startDate)), `${SITE_URL}/`) });
+    add('Autour de Fontainebleau', all.length, '🌳 Que faire autour de Fontainebleau ces prochaines semaines ?', spread.slice(0, SHARE_MAX + 2).sort((a, b) => a.startDate.localeCompare(b.startDate)), `${SITE_URL}/`);
   }
   for (const c of cities) {
     const mine = shareable(c.events, today);
     if (mine.length < SHARE_MIN) continue;
-    posts.push({ name: c.name, count: mine.length, text: postText(`📅 Que faire à ${c.name} ces prochaines semaines ?`, mine.slice(0, SHARE_MAX), `${SITE_URL}/${CITIES_DIR}/${c.slug}/`) });
+    add(c.name, mine.length, `📅 Que faire à ${c.name} ces prochaines semaines ?`, mine.slice(0, SHARE_MAX), `${SITE_URL}/${CITIES_DIR}/${c.slug}/`);
   }
 
   const body = `<h1>Textes à partager</h1>
 <p class="note">Page privée : non indexée, absente du plan du site, jamais liée. Régénérée chaque jour à partir du programme. Un post par groupe et par mois suffit ; lisez d'abord les règles du groupe — beaucoup interdisent l'auto-promotion, et demander à l'administrateur avant le premier post évite un bannissement.</p>
+<p class="note"><b>Pour un groupe</b> : texte avec le lien. <b>Pour notre page Facebook</b> : texte sans lien, car Meta limite une page à 2 publications ou commentaires avec lien par mois.</p>
 ${posts.length ? posts.map((p, i) => `<h2>${esc(p.name)} <small class="note">· ${p.count} activité${p.count > 1 ? 's' : ''} dans les ${SHARE_DAYS} jours</small></h2>
 <textarea id="t${i}" rows="${p.text.split('\n').length + 1}" readonly>${esc(p.text)}</textarea>
-<button type="button" class="btn" data-copy="t${i}">Copier</button>`).join('\n') : '<p>Rien d\'assez fourni à partager pour l\'instant.</p>'}
+<button type="button" class="btn" data-copy="t${i}">Copier pour un groupe</button>
+<button type="button" class="btn alt" data-copy="t${i}" data-text="${esc(p.pageText)}">Copier pour la page (sans lien)</button>`).join('\n') : '<p>Rien d\'assez fourni à partager pour l\'instant.</p>'}
 <script>
 document.querySelectorAll('[data-copy]').forEach(function (b) {
   b.addEventListener('click', function () {
     var t = document.getElementById(b.getAttribute('data-copy'));
+    var text = b.getAttribute('data-text') || t.defaultValue;
+    t.value = text;   // the box shows what was copied
     var done = function () { b.textContent = 'Copié ✓'; };
-    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t.value).then(done, function () { t.select(); });
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, function () { t.select(); });
     else t.select();
   });
 });
@@ -992,7 +1003,7 @@ document.querySelectorAll('[data-copy]').forEach(function (b) {
     canonical: `${SITE_URL}/${SHARE_DIR}/`,
     noindex: true,
     body,
-  }).replace('</style>', 'textarea{width:100%;font:15px/1.5 inherit;padding:12px;border:1px solid var(--line);border-radius:10px;background:#fff;resize:vertical}\nh2 small{font-weight:400}\nbutton.btn{border:0;cursor:pointer;margin:8px 0 8px;font:inherit;font-weight:600}\n</style>');
+  }).replace('</style>', 'textarea{width:100%;font:15px/1.5 inherit;padding:12px;border:1px solid var(--line);border-radius:10px;background:#fff;resize:vertical}\nh2 small{font-weight:400}\nbutton.btn{border:0;cursor:pointer;margin:8px 8px 8px 0;font:inherit;font-weight:600}\nbutton.btn.alt{border:1.5px solid var(--ink)}\n</style>');
 }
 
 // ───────────────────────────── Seasonal pages (item 74) ─────────────────────────────

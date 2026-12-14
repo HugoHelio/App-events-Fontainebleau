@@ -189,7 +189,9 @@ ${e.description ? `<p class="desc">${esc(e.description)}</p>` : ''}
 const HASHTAG = (s) => `#${s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^A-Za-z0-9]+(.)?/g, (_, c) => (c ? c.toUpperCase() : ''))}`;
 
 // Instagram never makes a caption link clickable (20/11): there the line points to the bio link,
-// which the project lead sets to /ce-week-end/. Facebook keeps the plain link.
+// which the project lead sets to /ce-week-end/. Facebook: no address at all since 14/12, Meta allows a
+// page 2 posts or comments with a link per month (a bare domain may become a link). The last slide
+// shows the address.
 function caption(sel, platform = 'facebook') {
   const { sat, sun, picks, total } = sel;
   const lines = [`Ce week-end autour de Fontainebleau : ${rangeLabel(sat, sun)} 🌿`, ''];
@@ -199,7 +201,7 @@ function caption(sel, platform = 'facebook') {
   });
   lines.push('', platform === 'instagram'
     ? `Les ${total} sorties du week-end, sur la carte : lien en bio 👆 (${SITE}/ce-week-end)`
-    : `Les ${total} sorties du week-end, sur la carte : https://${SITE}/ce-week-end/`,
+    : `Les ${total} sorties du week-end, sur la carte : le lien du site est dans les infos de notre page.`,
     'Agenda vérifié, mais les programmes changent : confirmez auprès de l’organisateur avant de partir.', '');
   const towns = [...new Set(picks.map((e) => e.city).filter(Boolean))].filter((t) => t !== 'Fontainebleau');
   lines.push(['#Fontainebleau', ...towns.map(HASHTAG), '#SeineEtMarne', '#ForetDeFontainebleau', '#SortiesEnFamille', '#CeWeekEnd'].join(' '));
