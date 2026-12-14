@@ -3,30 +3,11 @@ VERSION:2.0
 PRODID:-//Fontainebleau Live//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Fleury-en-Bière · Fontainebleau Live
+X-WR-CALNAME:fleury-en-biere · Fontainebleau Live
 X-WR-CALDESC:Sport\, culture et nature autour de Fontainebleau. Mis à jour
   automatiquement : vérifiez auprès de l’organisateur avant de vous dé
  placer.
 X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VEVENT
-UID:EVT_3b45d4ad11@fontainebleaulive.fr
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Concert de gospel
-LOCATION:Fleury-en-Bière
-DESCRIPTION:Tarif : Accès libre.\n\nUn concert de gospel organisé à Fleu
- ry-en-Bière pour célébrer la musique.\n\nOrganisateur : https://www.fon
- tainebleau-tourisme.com/fr/fiche/8079856/concert-de-gospel/\n\nFiche : htt
- ps://fontainebleaulive.fr/evenements/concert-de-gospel-fleury-en-biere-3b4
- 5d4ad11/\n\nInformations collectées automatiquement : vérifiez-les aupr
- ès de l’organisateur.
-URL:https://fontainebleaulive.fr/evenements/concert-de-gospel-fleury-en-bie
- re-3b45d4ad11/
-CATEGORIES:Scène & Spectacles
-GEO:48.44399;2.54959
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR
