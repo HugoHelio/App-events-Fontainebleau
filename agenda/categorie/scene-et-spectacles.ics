@@ -53,12 +53,12 @@ DTEND;VALUE=DATE:20261218
 SUMMARY:Concert de Noël : Quintette de cuivres de la Musique de la Gendarm
  erie Mobile
 LOCATION:Musée de la Gendarmerie Nationale\, Melun
-DESCRIPTION:Horaires : 19h00\n\nTarif : Gratuit (Inclus avec l'accès au mu
- sée)\n\nConcert festif interprété par le quintette de cuivres militaire
- .\n\nOrganisateur : https://www.melunvaldeseine-tourisme.com/\n\nFiche : h
- ttps://fontainebleaulive.fr/evenements/concert-de-noel-quintette-de-cuivre
- s-de-la-musique-de-la-gen-melun-ab90840415/\n\nInformations collectées au
- tomatiquement : vérifiez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : 18h30–20h30\n\nConcert festif interprété par le 
+ quintette de cuivres militaire.\n\nOrganisateur : https://www.gendarmerie.
+ interieur.gouv.fr/musee/agenda-culturel/concerts/concert-de-noel\n\nFiche 
+ : https://fontainebleaulive.fr/evenements/concert-de-noel-quintette-de-cui
+ vres-de-la-musique-de-la-gen-melun-ab90840415/\n\nInformations collectées
+  automatiquement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/concert-de-noel-quintette-de-cu
  ivres-de-la-musique-de-la-gen-melun-ab90840415/
 CATEGORIES:Scène & Spectacles
@@ -149,10 +149,10 @@ DTEND;VALUE=DATE:20261220
 SUMMARY:Les Vice Versa - Imagine
 LOCATION:Thalie Théâtre\, Moret-Loing-et-Orvanne
 DESCRIPTION:Horaires : 21h00\n\nSpectacle d'humour et visuel par Les Vice V
- ersa.\n\nOrganisateur : https://www.thalietheatre.com/\n\nFiche : https://
- fontainebleaulive.fr/evenements/les-vice-versa-imagine-moret-loing-et-orva
- nne-abd3909726/\n\nInformations collectées automatiquement : vérifiez-le
- s auprès de l’organisateur.
+ ersa.\n\nOrganisateur : https://www.thalietheatre.com/programmation-specta
+ cles\n\nFiche : https://fontainebleaulive.fr/evenements/les-vice-versa-ima
+ gine-moret-loing-et-orvanne-abd3909726/\n\nInformations collectées automa
+ tiquement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/les-vice-versa-imagine-moret-lo
  ing-et-orvanne-abd3909726/
 CATEGORIES:Scène & Spectacles
@@ -235,6 +235,25 @@ DESCRIPTION:Horaires : 11h\n\nUn concert exceptionnel donné par un ensembl
 URL:https://fontainebleaulive.fr/evenements/concert-de-noel-par-un-ensemble
  -de-jeunes-instrumentistes-fontainebleau-6bd58e8cae/
 CATEGORIES:Scène & Spectacles
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_84682cbd82@fontainebleaulive.fr
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261225
+SUMMARY:Dans les coulisses du Père Noël
+LOCATION:6 rue des Sablons Âne Vert Théâtre\, Fontainebleau
+DESCRIPTION:Horaires : 16h\n\nTarif : Tarifs sur anevert.fr\n\n"Dans les co
+ ulisses du Père Noël" est un spectacle de Noël jeune public Théâtr’
+ event\, de Laurent Cattaert et Franck Douaglin\n\nOrganisateur : https://a
+ nevert.fr/calendrier/\n\nFiche : https://fontainebleaulive.fr/evenements/d
+ ans-les-coulisses-du-pere-noel-fontainebleau-84682cbd82/\n\nInformations c
+ ollectées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/dans-les-coulisses-du-pere-noel
+ -fontainebleau-84682cbd82/
+CATEGORIES:Scène & Spectacles
+GEO:48.4049;2.69855
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -579,7 +598,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_cada7be2c2@fontainebleaulive.fr
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Concert de Noël par la Chorale des enfants et le Chœur Liturgique
@@ -645,7 +664,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_52e67e12f3@fontainebleaulive.fr
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:The Music of Hans Zimmer & Others - A Celebration of Film Music
@@ -741,7 +760,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_30423f4689@fontainebleaulive.fr
-DTSTAMP:20261121T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:The Dark Side of the Moon - En concert
@@ -767,7 +786,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_f04cdbf72d@fontainebleaulive.fr
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:The Wall - En concert
