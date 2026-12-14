@@ -305,6 +305,10 @@ function absorb(winner, loser, mergeInto, enrichFrom) {
   if (!winner.modelCoords && loser.modelCoords) winner.modelCoords = loser.modelCoords;
   if (!w.image && l.image) w.image = l.image;
   if (!w.source && l.source) w.source = l.source;   // confirmed by a legitimate source
+  // Seen under its other title counts as seen: without this, « The Dark Side of the Moon » was
+  // reported as gone from the Fnac feed on every run (14/12). Only from a source we read: a web
+  // search record must not hide a real disappearance.
+  if (l.source && (l.lastSeen || '') > (w.lastSeen || '')) w.lastSeen = l.lastSeen;
   if (nested && !trusted) { w.startDate = start; w.endDate = end; }
   else if (trusted) { w.startDate = keep[0]; w.endDate = keep[1]; }
   winner.refreshed = true;
