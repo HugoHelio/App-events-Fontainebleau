@@ -183,8 +183,12 @@ function bookingFor(e, list = offers(), feedList = feeds()) {
   if (o) return { url: o.url, label: o.label, labelEn: o.labelEn, provider: o.provider, samePrice: o.samePrice || undefined, offer: o.id };
   // Only the Fnac feed writes a ticketUrl (validateEvent checks it is an Awin link for Fnac).
   const f = e.ticketUrl && feedList.find((x) => x.active && x.source === 'francebillet');
-  const url = f && httpUrl(e.ticketUrl);
-  if (!url) return undefined;
+  const link = f && httpUrl(e.ticketUrl);
+  if (!link) return undefined;
+  // Awin's click reference (14/12): the event id on the button's link, so each sale names its show
+  // (Awin, Reports > Click References). `ticketUrl` stays as the feed gave it: isTicketUrl() wants
+  // the exact format.
+  const url = /^\w+$/.test(e.id || '') ? `${link}&clickref=${e.id}` : link;
   return { url, label: f.label, labelEn: f.labelEn, provider: f.provider, offer: f.id, samePage: (f.host && hostOf(e.url) === f.host) || undefined };
 }
 

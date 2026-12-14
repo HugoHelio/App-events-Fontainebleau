@@ -1816,6 +1816,7 @@ Since v2.1 the file is an object (v1/v2 wrote a bare array; both are read by the
 | 2026-12-10 | **Carrousel publié le mercredi soir** (chef de projet : « jeudi après-midi ou soir, c'est trop tard ») | Remplace le créneau du jeudi, le jour même du correctif précédent. Fabrication et aperçu mercredi 5 h 23 à Paris (rattrapage 11 h 23, sans effet si un aperçu du week-end existe déjà, même fermé), publication mercredi 18 h 41 (rattrapages 20 h 41 et jeudi 7 h 41). Le droit de veto reste : fermer l'issue dans la journée. Workflow renommé « Carrousel du week-end » |
 | 2026-12-14 | **Doublons : une chaîne ne réunit plus deux fiches jugées différentes** (correctif, trouvé pendant la revue 🧪) | Au scan du 14/12, « Dans les coulisses du Père Noël » (Âne Vert, 19-24/12) a disparu du site : une fiche Gemini citant les deux spectacles de Noël du théâtre (`EVT_9c7a19f239`) avait été jugée « même événement » que des variantes de chacun, et `run()` (`dedupe-judge.js`) suivait la chaîne malgré le verdict « différents » entre les deux spectacles. Désormais, un seul verdict « différents » (ou un `keepSeparate`) entre les deux groupes bloque la fusion : un doublon coûte moins cher qu’un événement effacé. Reproduit hors ligne avec l’ancien code, corrigé avec le nouveau |
 | 2026-12-14 | **Revue 🧪 : 13 fiches masquées, 13 corrigées** (chef de projet : « vérifie les 23 fiches sur les sites des organisateurs ») | Détail en item 89 et dans les notes d’`overrides.json`. Les erreurs de Gemini sont de trois sortes : une exposition d’une autre ville rattachée au château (Turner est à Lille, « Le Musée Imaginaire d’Oli » au Grand Palais) ; un ancien programme recopié (ANVL : « Samedi 1er février », un lundi en 2027) ; une date inventée là où l’organisateur n’en donne pas encore (CaniTrophy, Ultra Trail). Leçon : « Forêt enchantée », introuvable en recherche simple, est bien annoncée par la Maison des Artisans d’Art ; chercher le site du lieu avant de masquer |
+| 2026-12-14 | **Le numéro de la fiche dans les liens Fnac** (chef de projet, après deux ventes Awin sans savoir pour quel spectacle) | `bookingFor()` ajoute `&clickref=<id>` au lien du bouton « Billets » ; Awin rend cette référence dans *Reports → Click References* et dans le détail des transactions. `ticketUrl`, le lien brut du flux, ne change pas : `isTicketUrl()` n’accepte que le format exact. La référence désigne la fiche, jamais le visiteur. Les ventes d’avant restent sans référence |
 
 ## 8. Risks & Open Questions
 
@@ -2948,7 +2949,8 @@ Le socle est posé pour le trafic à venir, pas pour couvrir les coûts tout de 
   plateforme. **XS.**
   **Relevé du 14/12** : GoatCounter du 14/11 au 14/12, **21 `booking-click`** (Fnac 19, Tiqets 2 ; 11 au
   relevé du 28/10). Awin (Fnac) : du 1er au 13/11, 6 clics, 1 vente, 1 € ; du 1er au 13/12, 12 clics,
-  1 vente, 2 €. Restent à relever : Tiqets, et le spectacle derrière chaque vente.
+  1 vente, 2 €. Reste à relever : Tiqets. Depuis le
+  14/12, les liens Fnac portent le numéro de la fiche (`clickref`, §7) : le spectacle de chaque vente se lit dans Awin.
 - [ ] **83g. Hébergement (Booking.com via CJ) — seulement si 83f le justifie.** Bloc
   « Dormir à proximité » sur les grands événements (Grand Parquet, festival Django) et les
   pages `/sorties/`, jamais sur toutes les fiches. 4 %, suivi limité à la session. **S.**
