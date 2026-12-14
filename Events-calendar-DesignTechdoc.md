@@ -3034,6 +3034,9 @@ Le socle est posé pour le trafic à venir, pas pour couvrir les coûts tout de 
   - [x] **Fait le 03/11 (§7)** : facture relue par SKU (recherches gratuites, prix des tokens exacts ;
     le pic du 31/10 = deux runs), cache de la lecture des sites, scans Gemini une fois par semaine,
     lancement manuel sans Gemini par défaut, estimation par modèle.
+  - **Relevé du 14/12** (Google Cloud) : **1,40 €** du 1er au 14/12 (−64 % sur la période précédente),
+    dont 1,38 € de Gemini 3.6 Flash ; projection de décembre **3,98 €**, −41 % sur novembre (soit
+    ~6,75 € en novembre), contre 13,19 € du 1er au 28/10. Les économies du 28/10 et du 03/11 tiennent.
   - [x] **Comparatif du 03/11 (§7)** : `gemini-3.1-flash-lite` refusé pour les dates (14 dates
     différentes, dont des débuts au 01/01/2027) ; adopté pour les fiches de l'office (`ENRICH_MODEL`).
   - [x] **Comparatif du 19/11 (§7)** : `gemini-3.5-flash-lite` refusé aussi (site du château : 6 fiches
