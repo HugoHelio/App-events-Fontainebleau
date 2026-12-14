@@ -368,17 +368,26 @@ async function run(records, { overrides = {}, eventKey, mergeInto, enrichFrom, t
   // variants of one event collapse into one record whatever order the pairs come in.
   const absorbedInto = new Map();
   const resolve = (rec) => { while (absorbedInto.has(rec)) rec = absorbedInto.get(rec); return rec; };
+  // A chain must not join two records judged different (14/12): a programme record naming both
+  // Christmas shows of the Âne Vert was « same » as each of them, and one show was deleted through
+  // it. One « not the same » (or a keepSeparate) between the two groups keeps them apart.
+  const members = new Map();
+  const group = (rec) => members.get(rec) || [rec.event.id];
+  const contradicts = (x, y) => group(x).some((i) => group(y).some((k) => apart(i, k)
+    || (cache[pairKey(i, k)] || {}).same === false));
   for (const p of pairs) {
     const v = cache[pairKey(p.a.event.id, p.b.event.id)];
     if (!v) continue;
     if (!v.same) { stats.distinct++; continue; }
     const a = resolve(p.a), b = resolve(p.b);
     if (a === b) continue;
+    if (contradicts(a, b)) { stats.distinct++; continue; }
     const winner = preferred(a, b);
     const loser = winner === a ? b : a;
     const line = `« ${loser.event.title} » → « ${winner.event.title} » (${winner.event.startDate}, \`${loser.event.id}\` → \`${winner.event.id}\`)`;
     records.delete(eventKey(loser.event));
     absorb(winner, loser, mergeInto, enrichFrom);
+    members.set(winner, [...group(winner), ...group(loser)]);
     absorbedInto.set(loser, winner);
     stats.merged.push(line);
   }
