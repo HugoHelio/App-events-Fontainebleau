@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_f71a214d6e@fontainebleaulive.fr
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Ciné jeunesse "La mission de chien Noël"
@@ -32,7 +32,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_d20490c775@fontainebleaulive.fr
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Feu d'artifice
@@ -73,7 +73,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_deb775a28f@fontainebleaulive.fr
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Vœux du Maire à la population
@@ -93,7 +93,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_605c5b2281@fontainebleaulive.fr
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Nuits de la lecture
@@ -109,6 +109,25 @@ DESCRIPTION:Horaires : 17h\n\nTarif : Gratuit sur réservation\n\nPublic :
 URL:https://fontainebleaulive.fr/evenements/nuits-de-la-lecture-le-chatelet
  -en-brie-605c5b2281/
 CATEGORIES:Scène & Spectacles
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_ffe3f9ee44@fontainebleaulive.fr
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Don du sang — Salle Robillard\, Le Chatelet en Brie
+LOCATION:Salle Robillard\, Le Châtelet-en-Brie
+DESCRIPTION:Public : 18–70 ans\n\nCollecte de don du sang de l'Établisse
+ ment français du sang (EFS).\n\nOrganisateur : https://openagenda.com/col
+ lectes-de-don-du-sang/events/don-du-sang-salle-robillard-le-chatelet-en-br
+ ie-2761592\n\nFiche : https://fontainebleaulive.fr/evenements/don-du-sang-
+ salle-robillard-le-chatelet-en-brie-ffe3f9ee44/\n\nInformations collectée
+ s automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/don-du-sang-salle-robillard-le-
+ chatelet-en-brie-ffe3f9ee44/
+CATEGORIES:Culture & Ateliers
+GEO:48.50518;2.79408
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

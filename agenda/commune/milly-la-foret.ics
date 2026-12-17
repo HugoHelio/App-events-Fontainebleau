@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_9235a96d0e@fontainebleaulive.fr
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Le latin retrouvé – Médiathèque
@@ -30,7 +30,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_2b657dcc25@fontainebleaulive.fr
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Participez au défilé de traîneaux de Noël !
@@ -49,8 +49,27 @@ GEO:48.40274;2.46628
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_c38c38fdae@fontainebleaulive.fr
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Don du sang — Salle des Fetes\, Milly la Foret
+LOCATION:Salle des Fetes\, Milly-la-Forêt
+DESCRIPTION:Public : 18–70 ans\n\nCollecte de don du sang de l'Établisse
+ ment français du sang (EFS).\n\nOrganisateur : https://openagenda.com/col
+ lectes-de-don-du-sang/events/don-du-sang-salle-des-fetes-milly-la-foret-84
+ 89409\n\nFiche : https://fontainebleaulive.fr/evenements/don-du-sang-salle
+ -des-fetes-milly-la-foret-c38c38fdae/\n\nInformations collectées automati
+ quement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/don-du-sang-salle-des-fetes-mil
+ ly-la-foret-c38c38fdae/
+CATEGORIES:Nature & Environnement
+GEO:48.40461;2.46755
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_e5b13a67b8@fontainebleaulive.fr
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Le latin retrouvé – Médiathèque
@@ -68,7 +87,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_240c082ac1@fontainebleaulive.fr
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Le latin retrouvé – Médiathèque

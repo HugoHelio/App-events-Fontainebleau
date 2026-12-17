@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_f89af79fe2@fontainebleaulive.fr
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Le Bal de Noël des Cavaliers
@@ -45,6 +45,25 @@ DESCRIPTION:Horaires : En matinée\n\nTarif : Payant\n\nReconnaissance bota
 URL:https://fontainebleaulive.fr/evenements/initiation-a-la-cuisine-sauvage
  -d-hiver-bois-le-roi-2d9c5dfc33/
 CATEGORIES:Nature & Environnement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_2211400d58@fontainebleaulive.fr
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Don du sang — Salle Marcel Paul\, Bois le Roi
+LOCATION:Salle Marcel Paul\, Bois-le-Roi
+DESCRIPTION:Public : 18–70 ans\n\nCollecte de don du sang de l'Établisse
+ ment français du sang (EFS).\n\nOrganisateur : https://openagenda.com/col
+ lectes-de-don-du-sang/events/don-du-sang-salle-marcel-paul-bois-le-roi-727
+ 0261\n\nFiche : https://fontainebleaulive.fr/evenements/don-du-sang-salle-
+ marcel-paul-bois-le-roi-2211400d58/\n\nInformations collectées automatiqu
+ ement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/don-du-sang-salle-marcel-paul-b
+ ois-le-roi-2211400d58/
+CATEGORIES:Culture & Ateliers
+GEO:48.48038;2.70946
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

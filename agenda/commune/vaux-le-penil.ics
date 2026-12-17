@@ -11,8 +11,27 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:EVT_cc7e90d963@fontainebleaulive.fr
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Don du sang — Maison des Associations\, Vaux le Penil
+LOCATION:Maison des Associations\, Vaux-le-Pénil
+DESCRIPTION:Public : 18–70 ans\n\nCollecte de don du sang de l'Établisse
+ ment français du sang (EFS).\n\nOrganisateur : https://openagenda.com/col
+ lectes-de-don-du-sang/events/don-du-sang-maison-des-associations-vaux-le-p
+ enil-7098378\n\nFiche : https://fontainebleaulive.fr/evenements/don-du-san
+ g-maison-des-associations-vaux-le-penil-cc7e90d963/\n\nInformations collec
+ tées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/don-du-sang-maison-des-associat
+ ions-vaux-le-penil-cc7e90d963/
+CATEGORIES:Culture & Ateliers
+GEO:48.53041;2.68352
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_6c6998c8d3@fontainebleaulive.fr
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:La Maison Tellier a 20 ans
@@ -36,7 +55,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_4d03399cc2@fontainebleaulive.fr
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Hip-Hop Est-ce Bien Sérieux ?

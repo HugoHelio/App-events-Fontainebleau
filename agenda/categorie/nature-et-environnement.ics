@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_a708d476ff@fontainebleaulive.fr
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Apéro des randonneurs — Fontainebleau
@@ -32,7 +32,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_ac19642dfe@fontainebleaulive.fr
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Apéro des randonneurs — Melun
@@ -52,7 +52,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_a3ee05f7b8@fontainebleaulive.fr
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Rando célibataires — Un grand tour dans le Massif des Trois Pign
@@ -75,7 +75,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_b61e94192f@fontainebleaulive.fr
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Apéro des randonneurs — Fontainebleau
@@ -95,7 +95,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_586ffb6993@fontainebleaulive.fr
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Apéro des randonneurs — Melun
@@ -115,7 +115,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_8802adafde@fontainebleaulive.fr
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Apéro des randonneurs — Fontainebleau
@@ -135,7 +135,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_bba247dc02@fontainebleaulive.fr
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Apéro des randonneurs — Melun
@@ -155,7 +155,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_d9ec8e5de3@fontainebleaulive.fr
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Rando célibataires — De Bourron-Marlotte à Nemours par la Dame 
@@ -250,7 +250,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_66c606f1b4@fontainebleaulive.fr
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Rando-resto — Fontainebleau
@@ -270,7 +270,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_dcce56b10d@fontainebleaulive.fr
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Rando-resto — Melun
@@ -289,8 +289,46 @@ GEO:48.39439;2.7638
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_c38c38fdae@fontainebleaulive.fr
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Don du sang — Salle des Fetes\, Milly la Foret
+LOCATION:Salle des Fetes\, Milly-la-Forêt
+DESCRIPTION:Public : 18–70 ans\n\nCollecte de don du sang de l'Établisse
+ ment français du sang (EFS).\n\nOrganisateur : https://openagenda.com/col
+ lectes-de-don-du-sang/events/don-du-sang-salle-des-fetes-milly-la-foret-84
+ 89409\n\nFiche : https://fontainebleaulive.fr/evenements/don-du-sang-salle
+ -des-fetes-milly-la-foret-c38c38fdae/\n\nInformations collectées automati
+ quement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/don-du-sang-salle-des-fetes-mil
+ ly-la-foret-c38c38fdae/
+CATEGORIES:Nature & Environnement
+GEO:48.40461;2.46755
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_f033a5b405@fontainebleaulive.fr
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Don du sang — Salle de la Foret\, Cesson
+LOCATION:Salle de la Foret\, Cesson
+DESCRIPTION:Public : 18–70 ans\n\nCollecte de don du sang de l'Établisse
+ ment français du sang (EFS).\n\nOrganisateur : https://openagenda.com/col
+ lectes-de-don-du-sang/events/don-du-sang-salle-de-la-foret-cesson-3677479\
+ n\nFiche : https://fontainebleaulive.fr/evenements/don-du-sang-salle-de-la
+ -foret-cesson-f033a5b405/\n\nInformations collectées automatiquement : v
+ érifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/don-du-sang-salle-de-la-foret-c
+ esson-f033a5b405/
+CATEGORIES:Nature & Environnement
+GEO:48.55319;2.59425
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_91a27e9454@fontainebleaulive.fr
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Rando-resto — Fontainebleau
@@ -331,7 +369,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_f94adfc30b@fontainebleaulive.fr
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Ciné-Débat « Le vivant qui se défend » et exposition photos d'
@@ -416,7 +454,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_70523848a9@fontainebleaulive.fr
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Visites guidées thématiques en forêt (Chemin des fontaines\, Tou
@@ -497,7 +535,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_5b1e2038a0@fontainebleaulive.fr
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Visites guidées thématiques en forêt

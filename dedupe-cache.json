@@ -3212,6 +3212,11 @@
       "reason": "Même sortie d'initiation à la bryologie proposée par l'ANVL aux mêmes date et horaires.",
       "at": "2026-10-21"
     },
+    "EVT_4d1768c830|EVT_ed82fbd359": {
+      "same": true,
+      "reason": "Même concert tribute U2 le même jour au même endroit.",
+      "at": "2026-12-17"
+    },
     "EVT_4da520497e|EVT_5266991852": {
       "same": true,
       "reason": "Même exploration guidée du sentier 17 par les Amis de la Forêt de Fontainebleau.",
@@ -3939,6 +3944,11 @@
       "reason": "Les deux fiches décrivent la brocante du 11 novembre au Grand Parquet.",
       "at": "2026-10-05"
     },
+    "EVT_613e066d0f|EVT_993dc02cf3": {
+      "same": true,
+      "reason": "Même spectacle d'Ilyes Djadel à la même date à l'Espace Pierre Bachelet.",
+      "at": "2026-12-17"
+    },
     "EVT_613e066d0f|EVT_f9b10f87af": {
       "same": true,
       "reason": "Les deux fiches font référence à la même représentation d'Ilyes Djadel à La Cartonnerie.",
@@ -4473,6 +4483,16 @@
       "reason": "Marchés de Noël dans deux communes différentes (Fontainebleau vs Bourron-Marlotte).",
       "at": "2026-12-06"
     },
+    "EVT_75c25ef44a|EVT_bf6d23ebbd": {
+      "same": true,
+      "reason": "Même spectacle de danse classique à la même date et au même lieu.",
+      "at": "2026-12-17"
+    },
+    "EVT_75c25ef44a|EVT_cc02286858": {
+      "same": true,
+      "reason": "Même spectacle de danse classique à la même date et au même lieu.",
+      "at": "2026-12-17"
+    },
     "EVT_765d7fa7b9|EVT_83378f7c04": {
       "same": false,
       "reason": "Deux événements distincts dans deux communes différentes.",
@@ -4504,6 +4524,17 @@
       "reason": "Même pièce de théâtre programmée le 16 janvier 2027 au Théâtre municipal.",
       "at": "2026-10-31",
       "v": 2
+    },
+    "EVT_77325303c8|EVT_a633b6fd44": {
+      "same": false,
+      "reason": "L'une est une exposition au château, l'autre est une randonnée en forêt.",
+      "at": "2026-12-17",
+      "v": 2
+    },
+    "EVT_773f0ca21c|EVT_c5e88dbb81": {
+      "same": true,
+      "reason": "Même jeu de Noël à Moret-Loing-et-Orvanne le même jour et au même endroit.",
+      "at": "2026-12-17"
     },
     "EVT_773f0ca21c|EVT_d3e57063ae": {
       "same": false,
@@ -4940,6 +4971,11 @@
       "reason": "Même bourse aux jouets le même jour dans la même salle à Écuelles (Moret-Loing-et-Orvanne).",
       "at": "2026-11-21"
     },
+    "EVT_8b254bb73b|EVT_99d35f220e": {
+      "same": true,
+      "reason": "Même concert de Frédéric François au même endroit à la même date.",
+      "at": "2026-12-17"
+    },
     "EVT_8b994a53f5|EVT_fa5c46c5da": {
       "same": true,
       "reason": "Même exposition de la table de Noël sous Louis XVI/Marie-Antoinette dans la Salle des Gardes du Château de Fontainebleau.",
@@ -5131,6 +5167,11 @@
       "reason": "Deux événements du Téléthon distincts dans des communes différentes.",
       "at": "2026-11-24"
     },
+    "EVT_912beb88b3|EVT_b931e29c93": {
+      "same": false,
+      "reason": "Deux collectes de don du sang différentes : l'une est continue à la Maison du don, l'autre est une collecte ponctuelle à l'Espace Saint-Jean.",
+      "at": "2026-12-17"
+    },
     "EVT_91b696b9a1|EVT_b6381a262c": {
       "same": true,
       "reason": "Il s'agit de la même représentation de la pièce de théâtre La Dictée le 21 novembre 2026.",
@@ -5276,6 +5317,11 @@
       "at": "2026-12-06",
       "v": 2
     },
+    "EVT_9b5f6a9e44|EVT_e15282438d": {
+      "same": true,
+      "reason": "Même projection de film de Noël à la même heure et au même endroit.",
+      "at": "2026-12-17"
+    },
     "EVT_9babe1b007|EVT_babb460543": {
       "same": true,
       "reason": "Il s'agit du même spectacle de théâtre jeune public présenté à l'Âne Vert Théâtre sur la même période.",
@@ -5345,6 +5391,11 @@
       "same": true,
       "reason": "Même animation contée pour enfants autour des Contes du chat perché le 18 octobre 2026 à Barbizon.",
       "at": "2026-10-03"
+    },
+    "EVT_a3a3916590|EVT_e1c2544ae7": {
+      "same": false,
+      "reason": "Deux messes dans des communes différentes (Fontainebleau vs Héricy).",
+      "at": "2026-12-17"
     },
     "EVT_a3a6504cba|EVT_c82b316def": {
       "same": true,
@@ -5655,6 +5706,21 @@
       "reason": "Même spectacle d'humour de Pablo Mira programmé la même soirée au Théâtre Municipal.",
       "at": "2026-10-24"
     },
+    "EVT_b931e29c93|EVT_c38c38fdae": {
+      "same": false,
+      "reason": "Deux lieux et communes différents pour le don du sang.",
+      "at": "2026-12-17"
+    },
+    "EVT_b931e29c93|EVT_cc7e90d963": {
+      "same": false,
+      "reason": "Deux collectes de sang dans des communes et lieux différents.",
+      "at": "2026-12-17"
+    },
+    "EVT_b931e29c93|EVT_f033a5b405": {
+      "same": false,
+      "reason": "Deux lieux et communes différents pour le don du sang.",
+      "at": "2026-12-17"
+    },
     "EVT_ba96acfe80|EVT_d260b5e470": {
       "same": true,
       "reason": "Il s'agit de la même journée mycologique organisée par l'ANVL en forêt de Fontainebleau le 4 novembre.",
@@ -5740,6 +5806,11 @@
       "same": false,
       "reason": "Ce sont deux événements distincts du programme : des concerts d'un côté et une visite théâtralisée de l'autre.",
       "at": "2026-09-27"
+    },
+    "EVT_bf6d23ebbd|EVT_cc02286858": {
+      "same": true,
+      "reason": "Même spectacle de danse de Victoria Dauberville au même endroit.",
+      "at": "2026-12-17"
     },
     "EVT_c0b78ab114|EVT_d3e57063ae": {
       "same": false,
@@ -5912,6 +5983,11 @@
       "reason": "Même pièce de théâtre programmée le même jour au Théâtre Municipal de Fontainebleau.",
       "at": "2026-12-14",
       "v": 2
+    },
+    "EVT_d2738127ef|EVT_e1c2544ae7": {
+      "same": false,
+      "reason": "Deux messes dans des communes différentes (Fontainebleau vs Héricy).",
+      "at": "2026-12-17"
     },
     "EVT_d27898b9bd|EVT_d879e37f6b": {
       "same": true,
@@ -6102,6 +6178,11 @@
       "same": true,
       "reason": "Même brocante d'automne organisée au Grand Parquet le 11 novembre 2026 aux mêmes horaires.",
       "at": "2026-10-15"
+    },
+    "EVT_ed82fbd359|EVT_ed82fbd359": {
+      "same": true,
+      "reason": "Même concert de tribute U2 à la même date et dans la même salle.",
+      "at": "2026-12-17"
     },
     "EVT_efe4049c33|EVT_fa1ca711af": {
       "same": true,

@@ -3,11 +3,30 @@ VERSION:2.0
 PRODID:-//Fontainebleau Live//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:cesson · Fontainebleau Live
+X-WR-CALNAME:Cesson · Fontainebleau Live
 X-WR-CALDESC:Sport\, culture et nature autour de Fontainebleau. Mis à jour
   automatiquement : vérifiez auprès de l’organisateur avant de vous dé
  placer.
 X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:EVT_f033a5b405@fontainebleaulive.fr
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Don du sang — Salle de la Foret\, Cesson
+LOCATION:Salle de la Foret\, Cesson
+DESCRIPTION:Public : 18–70 ans\n\nCollecte de don du sang de l'Établisse
+ ment français du sang (EFS).\n\nOrganisateur : https://openagenda.com/col
+ lectes-de-don-du-sang/events/don-du-sang-salle-de-la-foret-cesson-3677479\
+ n\nFiche : https://fontainebleaulive.fr/evenements/don-du-sang-salle-de-la
+ -foret-cesson-f033a5b405/\n\nInformations collectées automatiquement : v
+ érifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/don-du-sang-salle-de-la-foret-c
+ esson-f033a5b405/
+CATEGORIES:Nature & Environnement
+GEO:48.55319;2.59425
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

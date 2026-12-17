@@ -3,11 +3,31 @@ VERSION:2.0
 PRODID:-//Fontainebleau Live//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:saint-fargeau-ponthierry · Fontainebleau Live
+X-WR-CALNAME:Saint-Fargeau-Ponthierry · Fontainebleau Live
 X-WR-CALDESC:Sport\, culture et nature autour de Fontainebleau. Mis à jour
   automatiquement : vérifiez auprès de l’organisateur avant de vous dé
  placer.
 X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:EVT_661e94dd62@fontainebleaulive.fr
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Don du sang — Foyer des Heures Claires\, Saint Fargeau Ponthierry
+LOCATION:Foyer des Heures Claires\, Saint-Fargeau-Ponthierry
+DESCRIPTION:Public : 18–70 ans\n\nCollecte de don du sang de l'Établisse
+ ment français du sang (EFS).\n\nOrganisateur : https://openagenda.com/col
+ lectes-de-don-du-sang/events/don-du-sang-foyer-des-heures-claires-saint-fa
+ rgeau-ponthierry-574350\n\nFiche : https://fontainebleaulive.fr/evenements
+ /don-du-sang-foyer-des-heures-claires-saint-fargeau-ponthierr-saint-fargea
+ u-ponthierry-661e94dd62/\n\nInformations collectées automatiquement : vé
+ rifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/don-du-sang-foyer-des-heures-cl
+ aires-saint-fargeau-ponthierr-saint-fargeau-ponthierry-661e94dd62/
+CATEGORIES:Culture & Ateliers
+GEO:48.53149;2.55022
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
