@@ -3,34 +3,11 @@ VERSION:2.0
 PRODID:-//Fontainebleau Live//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Noisy-sur-École · Fontainebleau Live
+X-WR-CALNAME:noisy-sur-ecole · Fontainebleau Live
 X-WR-CALDESC:Sport\, culture et nature autour de Fontainebleau. Mis à jour
   automatiquement : vérifiez auprès de l’organisateur avant de vous dé
  placer.
 X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VEVENT
-UID:EVT_a3ee05f7b8@fontainebleaulive.fr
-DTSTAMP:20261217T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Rando célibataires — Un grand tour dans le Massif des Trois Pign
- ons
-LOCATION:Départ du parcours « Un grand tour dans le Massif des Trois Pign
- ons »\, Noisy-sur-École
-DESCRIPTION:Randonnée en petit groupe entre célibataires qui aiment march
- er : 21 km\, 337 m de dénivelé positif\, niveau difficile. Inscription g
- ratuite sur RandoDate.\n\nOrganisateur : https://openagenda.com/randodate/
- events/rando-celibataires-un-grand-tour-dans-le-massif-des-trois-pignons\n
- \nFiche : https://fontainebleaulive.fr/evenements/rando-celibataires-un-gr
- and-tour-dans-le-massif-des-trois-pi-noisy-sur-ecole-a3ee05f7b8/\n\nInform
- ations collectées automatiquement : vérifiez-les auprès de l’organisa
- teur.
-URL:https://fontainebleaulive.fr/evenements/rando-celibataires-un-grand-tou
- r-dans-le-massif-des-trois-pi-noisy-sur-ecole-a3ee05f7b8/
-CATEGORIES:Nature & Environnement
-GEO:48.39048;2.5526
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR
