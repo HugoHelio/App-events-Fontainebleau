@@ -186,7 +186,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_2eb6336494@fontainebleaulive.fr
-DTSTAMP:20261217T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Initiation à l'escalade de bloc en forêt de Fontainebleau
@@ -205,7 +205,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_143a5d8345@fontainebleaulive.fr
-DTSTAMP:20261217T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Nouveau ! Initiation au jeu de paume
@@ -225,7 +225,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_27ffec68c5@fontainebleaulive.fr
-DTSTAMP:20261217T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270301
 SUMMARY:Fontainebleau l'ouverture (CSO)
@@ -245,7 +245,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_01d5fd8115@fontainebleaulive.fr
-DTSTAMP:20261217T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270315
 SUMMARY:Concours Complet Militaire (CCE)
@@ -268,7 +268,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_5acaba35ee@fontainebleaulive.fr
-DTSTAMP:20261217T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Initiation à l'escalade de bloc en forêt de Fontainebleau
@@ -318,6 +318,30 @@ DESCRIPTION:Horaires : Matinée\n\nTarif : Payant\n\nTrail en forêt et cou
 URL:https://fontainebleaulive.fr/evenements/les-16-km-verts-du-vaudoue-le-v
  audoue-5fd70f5f4f/
 CATEGORIES:Sport & Outdoor
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_f590867788@fontainebleaulive.fr
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+SUMMARY:Jump & Joy - Grand National
+LOCATION:Le Grand Parquet\, Stade Equestre du Grand Parquet Route d'Orléan
+ s\, Fontainebleau\, 77300\, France\, Fontainebleau
+DESCRIPTION:Tarif : Accès libre.\n\n[vc_row][vc_column][vc_column_text] Le
+  Grand Parquet accueille le Jump & Joy ! Quatre jours de compétition inte
+ nse\, de passion équestre et de convivialité vous attendent au cœur du 
+ Grand Parquet. Cavaliers professionnels\, amateurs et jeunes talents se re
+ trouveront sur des parcours exigeants pour relever des défis sportifs et 
+ partager leur amour du saut d’obstacles. [/vc_column_text][/vc_column][/
+ …\n\nOrganisateur : https://www.fontainebleau-tourisme.com/fr/fiche/7656
+ 328/jump-joy-grand-national/\n\nFiche : https://fontainebleaulive.fr/evene
+ ments/jump-et-joy-grand-national-fontainebleau-f590867788/\n\nInformations
+  collectées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/jump-et-joy-grand-national-font
+ ainebleau-f590867788/
+CATEGORIES:Sport & Outdoor
+GEO:48.39283;2.67347
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

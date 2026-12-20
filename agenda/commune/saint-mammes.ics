@@ -3,11 +3,30 @@ VERSION:2.0
 PRODID:-//Fontainebleau Live//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:saint-mammes · Fontainebleau Live
+X-WR-CALNAME:Saint-Mammès · Fontainebleau Live
 X-WR-CALDESC:Sport\, culture et nature autour de Fontainebleau. Mis à jour
   automatiquement : vérifiez auprès de l’organisateur avant de vous dé
  placer.
 X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:EVT_8a43d03124@fontainebleaulive.fr
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Raconte-moi mon village – Dormelles – Réunion publique de pré
+ sentation
+LOCATION:Saint-Mammès
+DESCRIPTION:Horaires : 18h00\n\nOrganisateur : https://www.saint-mammes.com
+ /raconte-moi-mon-village-dormelles-appel-a-temoignages/\n\nFiche : https:/
+ /fontainebleaulive.fr/evenements/raconte-moi-mon-village-dormelles-reunion
+ -publique-de-presen-saint-mammes-8a43d03124/\n\nInformations collectées a
+ utomatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/raconte-moi-mon-village-dormell
+ es-reunion-publique-de-presen-saint-mammes-8a43d03124/
+CATEGORIES:Culture & Ateliers
+GEO:48.38915;2.80788
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

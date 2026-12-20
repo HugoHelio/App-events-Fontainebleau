@@ -11,6 +11,24 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:EVT_7f4a25e7c6@fontainebleaulive.fr
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+SUMMARY:Stage de céramique / atelier Muju
+LOCATION:Atelier Muju\, Thomery\, Thomery
+DESCRIPTION:Horaires : 15h à 18h\, 10h à 13h\n\nApprentissage et pratique
+  de la céramique lors d'un atelier créatif à Thomery.\n\nOrganisateur :
+  https://www.ccmsl.fr/actu-et-agendas/agenda.html#2026-12-19-stagedecerami
+ queateliermuju\n\nFiche : https://fontainebleaulive.fr/evenements/stage-de
+ -ceramique-atelier-muju-thomery-7f4a25e7c6/\n\nInformations collectées au
+ tomatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/stage-de-ceramique-atelier-muju
+ -thomery-7f4a25e7c6/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_a633b6fd44@fontainebleaulive.fr
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261220
@@ -32,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_fa55d203f8@fontainebleaulive.fr
-DTSTAMP:20261217T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Rayss Bek
@@ -47,6 +65,27 @@ DESCRIPTION:En regard de l'exposition Damaskus\, de la photographe Frizzi K
 URL:https://fontainebleaulive.fr/evenements/rayss-bek-thomery-fa55d203f8/
 CATEGORIES:Scène & Spectacles
 GEO:48.41243;2.78476
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_962cc63d25@fontainebleaulive.fr
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270301
+SUMMARY:Château Rosa Bonheur : Exposition : La druidesse de la forêt de F
+ ontainebleau
+LOCATION:Château Rosa Bonheur\, Thomery\, Thomery
+DESCRIPTION:Tarif : Plein tarif haute saison : 19\,90 euros Tarif réduit* 
+ : 14\,90 euros - de 6 ans :…\n\nExposition temporaire dédiée à la fig
+ ure artistique de la forêt de Fontainebleau au château Rosa Bonheur.\n\n
+ Organisateur : https://www.fontainebleau-tourisme.com/fr/fiche/7987900/cha
+ teau-rosa-bonheur-exposition-la-druidesse-de-la-foret-de-fontainebleau/\n\
+ nFiche : https://fontainebleaulive.fr/evenements/chateau-rosa-bonheur-expo
+ sition-la-druidesse-de-la-foret-de-thomery-962cc63d25/\n\nInformations col
+ lectées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/chateau-rosa-bonheur-exposition
+ -la-druidesse-de-la-foret-de-thomery-962cc63d25/
+CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
