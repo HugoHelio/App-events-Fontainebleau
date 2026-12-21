@@ -37,6 +37,8 @@ Ancien nom : Bleau Quest (abandonné le 21/11 : beaucoup de gens ne savent pas c
   ville. Parcourues et vérifiées sur place par le chef de projet (21/12). Reste : l'ONF avant de
   vendre une sortie dans les deux (§13 : le Bas-Bréau, la caverne et Apremont sont aussi en forêt
   domaniale).
+- **Être trouvé sur Google (21/12, §14 bis)** : texte de `/jeu/` lisible sans JavaScript (« jeu de piste
+  gratuit »), page `/sorties/en-famille/` ; relevé Search Console fin janvier.
 - **Invaders** : relevé complet depuis le 23/11 (six mosaïques encore en place, §7.1 bis).
 - **Agenda de la Ville lu à chaque scan depuis le 21/11** (pare-feu ouvert par la mairie, item 72c du
   doc de conception) : les sorties de fontainebleau.fr sont des fiches confirmées par une source lue,
@@ -446,6 +448,46 @@ classement avec trois équipes fictives.
 ## 14. Mesure
 GoatCounter, sans rien qui identifie le joueur : `quest-start`, `spot-unlock/<id>`,
 `spot-method/<gps|question|honneur>`, `event-checkin`, `level/<n>`, `reward/<id>` (récompense de niveau montrée), `set-complete/<série>`.
+
+## 14 bis. Être trouvé sur Google (décidé le 21/12)
+
+**Le constat.** Le chef de projet veut que Google amène des joueurs vers le jeu, sur les recherches
+« jeu de piste Fontainebleau » et « que faire avec des enfants à Fontainebleau ». Au 21/12, la
+Search Console donne à `/jeu/` 9 impressions en trois mois, aucun clic. La page est pourtant
+indexée. Sans JavaScript, elle ne contenait que son titre et « Le jeu a besoin de JavaScript » :
+aucun des mots cherchés.
+
+**Le mot.** Le jeu reste un jeu de **collection** (§2), mais les gens cherchent un « jeu de piste » :
+c'est le mot qu'emploient la page et les liens. Sur « jeu de piste Fontainebleau », Google ne
+montre au 21/12 que des offres payantes : rallye urbain dès 39 €, team building au château,
+l'application de Paris Region en forêt. **Aucun jeu de piste gratuit.**
+
+**Ce qui est fait (21/12) :**
+1. **`/jeu/` a du texte, lisible sans JavaScript** (`aboutHtml()` dans
+   `scripts/live-collection-page.js`). Le titre devient « Jeu de piste gratuit à Fontainebleau sur
+   téléphone ». Sous le jeu, la page décrit les trois quêtes (durée, nombre d'étapes, distance ;
+   jamais la liste des étapes), les 40 lieux par série, les cinq fils de l'histoire, une FAQ (aussi
+   en données structurées `FAQPage`) et un résumé en anglais. Les questions et leurs réponses n'y
+   sont jamais. On la voit en faisant défiler sous le jeu dans le navigateur. Elle est cachée
+   quand le jeu est installé sur l'écran d'accueil. Les écrans du jeu ne font plus défiler la page
+   en arrivant en bout de liste (`overscroll-behavior`).
+2. **Une page « Que faire avec des enfants à Fontainebleau ? »**, `/sorties/en-famille/`.
+   Permanente, reconstruite chaque jour, comme celle des concerts. En tête, la carte du jeu et le
+   jeu des animaux ; puis les sorties pour enfants des semaines à venir (règle `FAMILY` des pages de
+   vacances, sans les sorties pour 12 ans et plus, ni les apéros-contes ou les stages photo) ; une
+   FAQ (jeu de piste gratuit, pluie, escalade avec les cinq sites « 5 Must Climb ») ; les balades.
+   Liée depuis « Idées de sortie » sur l'accueil, depuis la page du jeu, et depuis chaque fiche
+   d'une sortie pour enfants.
+3. **« Jeu de piste gratuit » dans les liens vers le jeu** : la carte « Jouer » de l'accueil et des
+   pages du site, et le lien « Idées de sortie ».
+
+**À venir, côté chef de projet** : des liens depuis d'autres sites. Le chef de projet en parlera à la
+mairie au rendez-vous de janvier (un lien depuis fontainebleau.fr). L'office de tourisme, les
+blogs de parents et les écoles sont d'autres pistes.
+
+**Mesure** : Search Console, filtre *Page → Exact URL* sur `/jeu/` et `/sorties/en-famille/`.
+Compter 4 à 8 semaines, donc un premier relevé fin janvier, avant les vacances d'hiver. Dans
+GoatCounter, `jeu/quest-start`.
 
 ## 15. Jalons
 | Jalon | Contenu | Quand |

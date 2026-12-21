@@ -1018,6 +1018,9 @@ document.querySelectorAll('[data-copy]').forEach(function (b) {
 // make a concert a Christmas market. The intro texts are ours and hold no event data.
 
 const THEMES_DIR = 'sorties';
+// Family outings, on the TITLE only (see the school holidays below for why): also the evergreen
+// « en famille » page's rule (21/12).
+const FAMILY = /\b(enfants?|familles?|familial\w*|jeune public|contee?s?|jeu de piste|chasse au tresor|marionnettes?|magie|magicien\w*|illusionniste|halloween)\b/;
 const THEMES = [
   {
     slug: 'marches-de-noel',
@@ -1245,6 +1248,45 @@ const THEMES = [
       ['Why are not all bar gigs listed?', 'We only publish what a source we read announces, with a precise date: the town, the tourist office, the organisers, the box office. A bar’s weekly nights are best followed on its own pages.'],
     ],
   },
+  {
+    // 21/12 (project lead: « je veux que Google amène des joueurs vers le jeu », searches « que faire
+    // avec des enfants à Fontainebleau », « jeu de piste Fontainebleau »). The family outings of the
+    // coming weeks (the FAMILY rule of the holiday pages, not for 12 and over), and what children can
+    // do at any time: the treasure-hunt game (/jeu/) first, the forest animals game, the guides.
+    // Evergreen like the concerts: never a home tile nor a « En ce moment » chip.
+    slug: 'en-famille',
+    match: FAMILY,
+    // Grown-up outings the FAMILY words catch (« apéro-contes » at a hotel bar, a photo course called « magie de la forêt »).
+    not: /\b(apero\w*|aperitif\w*|stages? photo\w*)\b/,
+    kids: true,
+    evergreen: true,
+    name: 'En famille',
+    icon: '🧒',
+    cardLink: 'Sorties en famille', cardLinkEn: 'Family outings',
+    title: () => 'Que faire avec des enfants à Fontainebleau ? Sorties en famille',
+    h1: () => 'Que faire avec des enfants à Fontainebleau ?',
+    here: 'fontainebleau',
+    desc: () => 'Sorties pour les enfants à Fontainebleau et alentour, mises à jour chaque jour : spectacles, ateliers, contes, et un jeu de piste gratuit.',
+    intro: 'Les spectacles, ateliers, contes et animations pour les enfants des semaines à venir à Fontainebleau et dans les communes voisines, mis à jour chaque jour. Et à toute heure : un jeu de piste gratuit dans la ville, au château et en forêt, le jeu des animaux de la forêt et des balades en famille.',
+    off: 'Aucune sortie pour les enfants annoncée pour l’instant : les prochaines dates apparaîtront ici dès leur publication. Le jeu de piste et les balades, eux, se font toute l’année.',
+    nameEn: 'Family outings',
+    titleEn: () => 'What to do with children in Fontainebleau? Family outings',
+    h1En: () => 'What to do with children in Fontainebleau?',
+    introEn: 'Shows, workshops, storytelling and activities for children in the coming weeks in Fontainebleau and the neighbouring towns, updated every day. And at any time: a free treasure hunt in the town, the château grounds and the forest, the forest animals game and family walks.',
+    offEn: 'No outing for children announced yet: the next dates will appear here as soon as they are published. The treasure hunt and the walks are there all year round.',
+    faq: [
+      ['Y a-t-il un jeu de piste gratuit à Fontainebleau ?', 'Oui : Fontainebleau Live Collection, sur téléphone, sans inscription. Trois quêtes à pied (le centre-ville et Barbizon en 2 h 30, la forêt en 3 h) et 40 lieux à collectionner sur place, avec leur histoire. Il se joue aussi en groupe, un téléphone par équipe.'],
+      ['Que faire avec des enfants quand il pleut ?', 'Le château de Fontainebleau (fermé le mardi), les musées et les expositions, les spectacles et les ateliers listés sur cette page.'],
+      ['Où faire de l’escalade avec des enfants ?', 'Les circuits blancs et jaunes des sites de bloc sont faits pour les enfants : Bas Cuvier, Rocher Canon, la Canche aux Merciers, le Cul de Chien, l’Éléphant à Larchant. Ce sont aussi les cinq sites de la série « 5 Must Climb, en famille » du jeu.'],
+      ['Le programme est-il à jour ?', 'La page est reconstruite chaque jour à partir des annonces des communes, de l’office de tourisme, d’OpenAgenda et des sites des organisateurs. Pour les horaires et les réservations, le lien de l’organisateur est sur la page de chaque sortie.'],
+    ],
+    faqEn: [
+      ['Is there a free treasure hunt in Fontainebleau?', 'Yes: Fontainebleau Live Collection, on your phone, no sign-up. Three quests on foot (the town centre and Barbizon in 2 h 30, the forest in 3 h) and 40 places to collect on site, with their story. It can also be played as a group, one phone per team.'],
+      ['What to do with children when it rains?', 'The Château de Fontainebleau (closed on Tuesdays), the museums and exhibitions, the shows and workshops listed on this page.'],
+      ['Where to go bouldering with children?', 'The white and yellow circuits of the bouldering sites are made for children: Bas Cuvier, Rocher Canon, the Canche aux Merciers, the Cul de Chien, the Éléphant at Larchant. They are also the five sites of the game’s « 5 Must Climb, for families » series.'],
+      ['Is the programme up to date?', 'The page is rebuilt every day from the announcements of the towns, the tourist office, OpenAgenda and the organisers’ websites. For times and bookings, the organiser’s link is on each outing’s page.'],
+    ],
+  },
 ];
 
 // ─── School holidays (item 81) ───
@@ -1254,7 +1296,6 @@ const THEMES = [
 // Education ministry publishes them; once the last period is over, the page says so.
 // Family ideas are picked on the TITLE only, like the themes: ageMin/ageMax cannot do it (every
 // event in the window is "0-99" on 04/10), and a description mentioning children proves nothing.
-const FAMILY = /\b(enfants?|familles?|familial\w*|jeune public|contee?s?|jeu de piste|chasse au tresor|marionnettes?|magie|magicien\w*|illusionniste|halloween)\b/;
 const FAMILY_MAX = 8;
 
 const HOLIDAYS = [
@@ -1342,7 +1383,8 @@ const themeKey = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f
 // A theme picks its events by title (`match`), or, when it has `sections`, by venue AND title:
 // « Noël dans les châteaux » is a Christmas title at one of the three châteaux.
 const sectionOf = (t, e) => (t.sections || []).find((s) => s.at.test(themeKey(`${e.locationName || ''} ${e.title}`)) && (!s.city || s.city === e.citySlug));
-const inTheme = (t, e) => t.match.test(themeKey(e.title)) && !(t.not && t.not.test(themeKey(e.title))) && (!t.sections || Boolean(sectionOf(t, e)));
+const inTheme = (t, e) => t.match.test(themeKey(e.title)) && !(t.not && t.not.test(themeKey(e.title))) && (!t.sections || Boolean(sectionOf(t, e)))
+  && !(t.kids && Number(e.ageMin) >= 12);
 const themesOf = (e) => THEMES.filter((t) => inTheme(t, e));
 
 // Our own questions and answers, no event data in them: durable text, so a hub with two events
@@ -1556,10 +1598,10 @@ function themePage(t, events, today, allEvents = []) {
   const body = `<nav class="crumbs"><a href="/"${en('Home')}>Accueil</a> › <a href="/${THEMES_DIR}/"${en('Seasonal outings')}>Sorties de saison</a></nav>
 <h1${en(esc(t.h1En(year)))}>${esc(t.h1(year))}</h1>
 <p${en(esc(t.introEn))}>${esc(t.intro)}</p>
-${strip}${n ? `<p class="note"${en(`${enPl(n, 'upcoming date')}, soonest first.`)}>${n} date${n > 1 ? 's' : ''} à venir, de la plus proche à la plus lointaine.</p>
+${t.kids ? `${gamePromo()}\n${kidsPromo()}\n` : ''}${strip}${n ? `<p class="note"${en(`${enPl(n, 'upcoming date')}, soonest first.`)}>${n} date${n > 1 ? 's' : ''} à venir, de la plus proche à la plus lointaine.</p>
 ${t.sections ? sectionList(t, events) : hereList(t, events, today)}` : `<p${en(esc(t.offEn))}>${esc(t.off)}</p>`}
 ${t.gift && giftSeason(today) && giftShows(allEvents, today).length ? `<p><a href="/${THEMES_DIR}/${GIFT_SLUG}/"${en(`🎁 Christmas gift ideas ${giftYear(today)}: shows to give`)}>🎁 Idées de cadeaux de Noël ${giftYear(today)} : des spectacles à offrir</a></p>\n` : ''}${also.map((a) => `<p><a href="/${THEMES_DIR}/${a.slug}/"${en(esc(a.h1En(year).endsWith('?') ? `${a.h1En(year)} All dates` : `${a.h1En(year)}: all dates`))}>${esc(allDates(a.h1(year)))}</a></p>\n`).join('')}${related ? `<p><a href="/${THEMES_DIR}/${related.slug}/"${en(`${esc(related.nameEn)} ${relYear}: all outings`)}>${esc(related.name)} ${relYear} : toutes les sorties</a></p>\n` : ''}${faqHtml([...lead.fr, ...(t.faq || [])], [...lead.en, ...(t.faqEn || [])])}
-${t.promo ? `<p class="av-link"><a href="/${AVENT_DIR}/"${en(`🎄 The forest Advent calendar ${year}: one door a day for the children`)}>🎄 Le calendrier de l’Avent ${year} de la forêt : une case par jour pour les enfants</a></p>
+${t.kids ? guidesPromo(GUIDES, ['Les balades en famille', 'Family walks']).replace(kidsPromo(), '').replace(gamePromo(), '') : ''}${t.promo ? `<p class="av-link"><a href="/${AVENT_DIR}/"${en(`🎄 The forest Advent calendar ${year}: one door a day for the children`)}>🎄 Le calendrier de l’Avent ${year} de la forêt : une case par jour pour les enfants</a></p>
 ${guidesPromo(GUIDES, t.promo)}
 ` : ''}<div class="actions"><a class="btn alt" href="/"${en('Full agenda on the map')}>Tout l’agenda sur la carte</a> <a class="btn alt" href="/${WEEKEND_DIR}/"${en('This weekend')}>Ce week-end</a></div>${strip ? `\n<script>\n${CAROUSEL_SCRIPT}\n</script>` : ''}`;
   return layout({
@@ -1568,7 +1610,7 @@ ${guidesPromo(GUIDES, t.promo)}
     canonical: `${SITE_URL}/${THEMES_DIR}/${t.slug}/`,
     body,
     titleEn: `${t.titleEn(year)} | Fontainebleau Live`,
-  }).replace('</style>', `${t.faq ? `${FAQ_STYLE}\n` : ''}${t.promo ? `${PROMO_STYLE}\n` : ''}${strip ? `${CAROUSEL_STYLE}\n` : ''}</style>`);
+  }).replace('</style>', `${t.faq ? `${FAQ_STYLE}\n` : ''}${t.promo || t.kids ? `${PROMO_STYLE}\n` : ''}${strip ? `${CAROUSEL_STYLE}\n` : ''}</style>`);
 }
 
 // ───────────────────────────── This weekend (item 74.3) ─────────────────────────────
@@ -2664,7 +2706,7 @@ function kidsPromo() {
 
 /** The game's card (23/11, item 116e): Fontainebleau Live Collection, /jeu/. Same as the home page's. */
 function gamePromo() {
-  return `<a class="game-promo" href="/${JEU_DIR}/" data-track="game-promo"><img src="/public/assets/img/brand/Icon-FLC-192.png" width="56" height="56" alt="" loading="lazy"><span class="gm-txt">${bi('span', 'Nouveau · le jeu sur votre téléphone', 'New · the game on your phone', ' class="gm-kicker"')}${bi('b', 'Fontainebleau Live Collection', 'Fontainebleau Live Collection')}${bi('small', 'Explorez le château, la ville et la forêt : collectionnez 40 lieux et leurs histoires, et gagnez des XP aux sorties du jour. Gratuit.', 'Explore the château, the town and the forest: collect 40 places and their stories, and earn XP at today’s outings. Free.')}</span>${bi('span', 'Jouer →', 'Play →', ' class="gm-go"')}</a>`;
+  return `<a class="game-promo" href="/${JEU_DIR}/" data-track="game-promo"><img src="/public/assets/img/brand/Icon-FLC-192.png" width="56" height="56" alt="" loading="lazy"><span class="gm-txt">${bi('span', 'Jeu de piste gratuit · en famille', 'Free treasure hunt · for families', ' class="gm-kicker"')}${bi('b', 'Fontainebleau Live Collection', 'Fontainebleau Live Collection')}${bi('small', 'En ville, en forêt et à Barbizon : collectionnez 40 lieux et leurs histoires, et jouez trois quêtes en famille ou entre amis. Sur téléphone.', 'In town, in the forest and in Barbizon: collect 40 places and their stories, and play three quests with family or friends. On your phone.')}</span>${bi('span', 'Jouer →', 'Play →', ' class="gm-go"')}</a>`;
 }
 
 /** The promotion card: every guide, or the ones given (a commune's page). */

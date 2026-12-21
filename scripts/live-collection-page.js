@@ -119,6 +119,74 @@ function jeuContent() {
 // JSON inside <script>: no "</script>" or "<!--" can close or confuse it.
 const inline = (v) => JSON.stringify(v).replace(/</g, '\\u003c');
 
+const escHtml = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+// 21/12 (project lead: « je veux que Google amène des joueurs vers le jeu », searches « jeu de piste
+// Fontainebleau », « que faire avec des enfants à Fontainebleau »). Without JavaScript the page held a
+// title and « Le jeu a besoin de JavaScript »: nothing Google could match. This block is plain HTML
+// under the game, read by search engines and by anyone who scrolls; hidden once the game is
+// installed on the home screen. Every sentence must stay true for the game. The quests' steps are
+// not listed (the shop never lists them), the questions and their answers never.
+const ABOUT_FAQ = [
+  ['Le jeu est-il gratuit ?', 'Oui, gratuit, sans inscription et sans publicité. Un soutien à prix libre est possible dans la boutique du jeu ; il ne débloque aucun lieu ni aucune quête.'],
+  ['Faut-il installer une application ?', 'Non : le jeu s’ouvre dans le navigateur du téléphone, à l’adresse fontainebleaulive.fr/jeu/. Il peut s’ajouter à l’écran d’accueil comme une application.'],
+  ['Comment collectionne-t-on un lieu ?', 'Sur place : le téléphone compare votre position à celle du lieu, ou vous répondez à une question sur ce que vous voyez devant vous. Le lieu rejoint votre collection avec son histoire, et ses sources.'],
+  ['Combien de temps dure une quête ?', '2 h 30 pour le centre-ville et pour Barbizon, 3 h pour la forêt. Rien n’oblige à tout faire d’un coup : chaque lieu se collectionne aussi seul, au fil des promenades.'],
+  ['Peut-on jouer en groupe ?', 'Oui : l’organisateur crée une partie et envoie un lien aux équipes, un téléphone par équipe. Les étapes se suivent dans l’ordre, chronomètre lancé, et l’organisateur reçoit le classement à l’arrivée. Pour un anniversaire, une sortie de classe ou entre amis.'],
+  ['Et sans réseau en forêt ?', 'Avant de partir, depuis la ville, le bouton « Garder la carte du coin hors ligne » enregistre la carte sur le téléphone. En forêt, la carte et votre position s’affichent sans réseau.'],
+  ['Ma position est-elle envoyée quelque part ?', 'Non. Elle est comparée sur le téléphone et n’en sort jamais. La progression reste dans le navigateur ; un code de sauvegarde permet de la reprendre sur un autre appareil.'],
+  ['Le jeu existe-t-il en anglais ?', 'Oui, tout le jeu est en français et en anglais.'],
+];
+const ABOUT_FAQ_EN = [
+  ['Is the game free?', 'Yes: free, no sign-up, no ads. You can support it at a price of your choice in the game’s shop; that unlocks no place and no quest.'],
+  ['Do I need to install an app?', 'No: the game opens in your phone’s browser at fontainebleaulive.fr/jeu/. You can add it to your home screen like an app.'],
+  ['Can we play as a group?', 'Yes: the organiser creates a game and sends a link to the teams, one phone per team. The steps come in order, against the clock, and the organiser gets the ranking at the finish.'],
+];
+
+function aboutHtml() {
+  const byId = new Map(C.SPOTS.map((p) => [p.id, p]));
+  const crow = (ids) => { const pts = ids.map((id) => byId.get(id)).filter(Boolean); let d = 0; for (let i = 1; i < pts.length; i++) d += km(pts[i - 1], pts[i]); return Math.max(1, Math.round(d)); };
+  const nameOf = (s) => (typeof s.name === 'string' ? s.name : s.name.fr);
+  const sets = Object.entries(C.SETS).map(([k, v]) => {
+    const spots = C.SPOTS.filter((s) => s.set === k);
+    return spots.length ? `<li><b>${escHtml(v.fr)}</b> : ${spots.map((s) => escHtml(nameOf(s))).join(', ')}.</li>` : '';
+  }).join('');
+  const quests = C.SHOP.groups.map((g) => `<li><b>${escHtml(g.name.fr)}</b> · ${escHtml(g.dur)} · ${g.steps.length} étapes, environ ${crow(g.steps)} km à vol d’oiseau d’étape en étape. ${escHtml(g.pts.fr.join(' · '))}.</li>`).join('');
+  const qa = (xs) => xs.map(([q, a]) => `<details><summary>${escHtml(q)}</summary><p>${escHtml(a)}</p></details>`).join('');
+  return `<article class="about" id="a-propos" lang="fr">
+<h1>Jeu de piste gratuit à Fontainebleau, sur téléphone</h1>
+<p class="lead"><b>Fontainebleau Live Collection</b> est un jeu de piste gratuit dans les rues de Fontainebleau, au château, en forêt et à Barbizon. On se rend sur place, on collectionne les lieux et leurs histoires, et on gagne des points aux sorties du jour de l’agenda. En famille, entre amis ou en groupe ; sans inscription.</p>
+<p><a class="about-go" href="#">Jouer maintenant ↑</a></p>
+<h2>Trois quêtes à faire à pied</h2>
+<ul>${quests}</ul>
+<h2>${C.SPOTS.length} lieux à collectionner</h2>
+<p>Les lieux ont leur histoire, écrite à partir de sources citées dans le jeu et vérifiée sur place, et la plupart une question sur ce qu’on voit devant soi.</p>
+<ul>${sets}</ul>
+<p>Et cinq fils de l’histoire à suivre d’un lieu à l’autre : ${C.FILS.map((f) => escHtml(f.name.fr)).join(', ')}.</p>
+<h2>Questions fréquentes</h2>
+${qa(ABOUT_FAQ)}
+<h2>Aussi pour les enfants</h2>
+<ul>
+<li><a href="/sorties/en-famille/">Que faire avec des enfants à Fontainebleau : les sorties des prochaines semaines</a></li>
+<li><a href="/foret/">Le jeu des animaux de la forêt (6-11 ans)</a></li>
+<li><a href="/balades/">Les balades à pied, à vélo et en voiture, avec des jeux pour les enfants</a></li>
+<li><a href="/ce-week-end/">Que faire ce week-end à Fontainebleau</a></li>
+</ul>
+<section lang="en">
+<h2>In English: a free treasure hunt in Fontainebleau</h2>
+<p>Fontainebleau Live Collection is a free location game on your phone: walk the town, the château grounds, the forest and Barbizon, collect ${C.SPOTS.length} places and their stories, and play three quests (2 h 30 to 3 h) with family, friends or a group. The whole game is in English too.</p>
+${qa(ABOUT_FAQ_EN)}
+</section>
+<p class="about-foot"><a href="/">Fontainebleau Live</a> · <a href="/mentions-legales/">Mentions légales</a> · <a href="/conditions-de-vente/">Conditions de vente</a></p>
+</article>`;
+}
+
+const ABOUT_LD = () => ({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: ABOUT_FAQ.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+});
+
 function jeuPage({ events, today, helpers, analytics = '', siteUrl = 'https://fontainebleaulive.fr', feedback = '', version = null }) {
   const { week, season } = jeuEvents(events, today, helpers);
   const data = Object.assign(jeuContent(), {
@@ -130,14 +198,14 @@ function jeuPage({ events, today, helpers, analytics = '', siteUrl = 'https://fo
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Fontainebleau Live Collection, le jeu de Fontainebleau sur téléphone</title>
-<meta name="description" content="Un jeu gratuit sur téléphone : explorez le château, la ville et la forêt de Fontainebleau, collectionnez 40 lieux et leurs histoires, et gagnez des XP aux événements du jour.">
+<title>Jeu de piste gratuit à Fontainebleau sur téléphone | Fontainebleau Live Collection</title>
+<meta name="description" content="Un jeu de piste gratuit, en famille ou entre amis : ${C.SPOTS.length} lieux à collectionner dans la ville, au château, en forêt et à Barbizon, trois quêtes de 2 h 30 à 3 h. Sur téléphone, sans inscription.">
 <link rel="canonical" href="${siteUrl}/${JEU_DIR}/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Fontainebleau Live">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:title" content="Fontainebleau Live Collection">
-<meta property="og:description" content="Le jeu gratuit de Fontainebleau sur téléphone : 40 lieux à collectionner, leurs histoires, et les événements du jour.">
+<meta property="og:description" content="Le jeu de piste gratuit de Fontainebleau sur téléphone : ${C.SPOTS.length} lieux à collectionner, trois quêtes, en famille ou entre amis.">
 <meta property="og:url" content="${siteUrl}/${JEU_DIR}/">
 <meta property="og:image" content="${siteUrl}${ICON_DIR}/Icon-FLC-512.png">
 <meta property="og:image:width" content="512">
@@ -152,6 +220,7 @@ function jeuPage({ events, today, helpers, analytics = '', siteUrl = 'https://fo
 <meta name="apple-mobile-web-app-title" content="FL Collection">
 ${LEAFLET_CSS}
 <style>${STYLE}${GROUP_STYLE}</style>
+<script type="application/ld+json">${inline(ABOUT_LD())}</script>
 </head>
 <body>
 <div class="app" id="app">
@@ -184,6 +253,7 @@ ${LEAFLET_CSS}
 <button type="button" role="tab" aria-selected="false" data-tab="shop"><span data-ico="bag"></span><em data-t="tabShop"></em></button>
 </nav>
 </div>
+${aboutHtml()}
 <noscript><p style="padding:16px">Le jeu a besoin de JavaScript. · The game needs JavaScript.</p></noscript>
 ${LEAFLET_JS}
 <script type="application/json" id="jeu-data">${inline(data)}</script>
@@ -196,6 +266,8 @@ ${analytics}</body>
 }
 
 const STYLE = `
+.about{max-width:520px;margin:0 auto;padding:22px 18px 36px;background:#fff;color:#1f2622;font-size:15.5px;line-height:1.55}.about h1{font-size:22px;line-height:1.25;color:var(--ink);margin:0 0 10px}.about h2{font-size:17px;color:var(--ink);margin:22px 0 8px}.about ul{padding-left:18px}.about li{margin:6px 0}.about a{color:#2f6b44}.about details{border-top:1px solid var(--line);padding:8px 0}.about summary{font-weight:600;cursor:pointer}.about details p{margin:6px 0 2px}.about .lead{font-size:16.5px}.about-go{display:inline-block;background:var(--ink);color:#fff!important;padding:9px 16px;border-radius:999px;text-decoration:none;font-weight:700}.about-foot{margin-top:26px;font-size:13px;color:var(--muted)}
+@media (display-mode: standalone){.about{display:none}}
 :root{--ink:#1d3b29;--accent:#afe14f;--paper:#fff;--bg:#f4f3ef;--line:#e6e2da;--muted:#5b645e;--live:#e0262f;--gold:#e3a51a;
 --commun:#8a8f8b;--peu-commun:#2f8f5b;--rare:#2f63b8;--legendaire:#c28a14}
 *{box-sizing:border-box}
@@ -211,7 +283,7 @@ html,body{margin:0;height:100%;background:#d9d6cd;font:15px/1.4 "Segoe UI",-appl
 .pin,.evt,.art,.ev-row .ic{color:#fff}.pin .ico{font-size:16px}.evt .ico{font-size:13px}.evt.star .ico{font-size:16px}.art .ico{font-size:64px}.ev-row .ic .ico{font-size:20px}
 .lgrid .ico{font-size:20px;display:block;margin:0 auto 2px}.lbtn .ico,.locbtn .ico{font-size:22px;color:var(--ink)}
 .pin.inv{width:26px;height:26px;background:#2b2d42;font-size:14px}.pin.inv .ico{font-size:14px}
-.screen{flex:1;position:relative;overflow:auto;display:none}.screen.on{display:block}
+.screen{flex:1;position:relative;overflow:auto;overscroll-behavior:contain;display:none}.screen.on{display:block}
 #map{position:absolute;inset:0;background:#e8e4da;z-index:0}
 .leaflet-fog-pane canvas{position:absolute;left:0;top:0;pointer-events:none}
 #map.doux .leaflet-tile-pane{filter:saturate(.4) sepia(.25) brightness(1.05)}
