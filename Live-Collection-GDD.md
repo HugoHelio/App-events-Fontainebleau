@@ -9,7 +9,7 @@ Ancien nom : Bleau Quest (abandonné le 21/11 : beaucoup de gens ne savent pas c
 > Ce document décrit le jeu. Le document de conception du site fait toujours autorité pour la
 > technique, les données et les règles de confiance ; en cas de doute, c'est lui qui tranche.
 
-## Où on en est (25/11/2026, à lire en reprenant)
+## Où on en est (21/12/2026, à lire en reprenant)
 - **La maquette (M0) est terminée** : tous les écrans ont été revus avec le chef de projet entre le
   21 et le 22/11, la boutique comprise. `node scripts/live-collection-mock.js`, servie sur
   `http://localhost:8517/` (`PORT=…` si le port est pris, `--file` pour écrire la page seulement,
@@ -26,18 +26,18 @@ Ancien nom : Bleau Quest (abandonné le 21/11 : beaucoup de gens ne savent pas c
   (`scripts/live-collection-group.js`), réservée par e-mail. Son paiement en ligne (29 € / 59 €)
   attend le **médiateur de la consommation : CM2C, contacté le 23/11** (suivi, adhésion et contrat :
   chef de projet). Serveur du classement en direct : reporté aux premiers clients (§12.2).
-- **Questions validées** : les **7 étapes du centre-ville**, le 23/11, par le chef de projet qui fait
-  la boucle très souvent (`check` complet : 7 lieux sur 40 prêts). Les autres restent à vérifier
-  sur place (116i), puis la relecture des textes. Carte sans réseau faite le 25/11 (§11).
-- **Quêtes de groupe forêt et Barbizon préparées le 25/11** (§12.2), pas encore jouables en groupe
-  (`play` absent) : chaque étape a maintenant un texte sourcé et une question (croix du Calvaire,
+- **Questions validées** : les **7 étapes du centre-ville** le 23/11, puis **tous les lieux et les
+  quêtes le 21/12**, vérifiés sur place par le chef de projet (`check` complet : 38 lieux sur 40 ;
+  le Grand Veneur et la caverne des Brigands attendent une seconde source). Carte sans réseau faite
+  le 25/11 (§11), **essayée en forêt : elle marche** (21/12).
+- **Quêtes de groupe forêt et Barbizon préparées le 25/11** (§12.2), **jouables en groupe depuis le
+  21/12** (gratuitement, rien n'est vendu) : chaque étape a maintenant un texte sourcé et une question (croix du Calvaire,
   rocher Cassepot, caverne des Brigands, question du Bas-Bréau, tirés des pages de l'office de
   tourisme). La forêt est remise dans l'ordre pour finir à la croix du Calvaire, au-dessus de la
-  ville. Reste : le parcours fait à pied par le chef de projet (temps, balisage, point de départ),
-  les questions vérifiées sur place, et l'ONF avant de vendre une sortie dans les deux (§13 : le
-  Bas-Bréau, la caverne et Apremont sont aussi en forêt domaniale).
-- **En attente du chef de projet** : le reste des relevés d'Invaders dans les rues (§7.1 bis) ;
-  rien à relancer.
+  ville. Parcourues et vérifiées sur place par le chef de projet (21/12). Reste : l'ONF avant de
+  vendre une sortie dans les deux (§13 : le Bas-Bréau, la caverne et Apremont sont aussi en forêt
+  domaniale).
+- **Invaders** : relevé complet depuis le 23/11 (six mosaïques encore en place, §7.1 bis).
 - **Agenda de la Ville lu à chaque scan depuis le 21/11** (pare-feu ouvert par la mairie, item 72c du
   doc de conception) : les sorties de fontainebleau.fr sont des fiches confirmées par une source lue,
   donc éligibles à la couche événements et à l'événement du jour (§7), sans copie à la main.

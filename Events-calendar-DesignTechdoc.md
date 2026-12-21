@@ -1819,6 +1819,7 @@ Since v2.1 the file is an object (v1/v2 wrote a bare array; both are read by the
 | 2026-12-14 | **Le numéro de la fiche dans les liens Fnac** (chef de projet, après deux ventes Awin sans savoir pour quel spectacle) | `bookingFor()` ajoute `&clickref=<id>` au lien du bouton « Billets » ; Awin rend cette référence dans *Reports → Click References* et dans le détail des transactions. `ticketUrl`, le lien brut du flux, ne change pas : `isTicketUrl()` n’accepte que le format exact. La référence désigne la fiche, jamais le visiteur. Les ventes d’avant restent sans référence |
 | 2026-12-14 | **Relecture du scan de 15:53 UTC : 2 fiches masquées, 7 corrigées, et « Disparu(s) d’un flux » moins bruyant** | Les corrections de la revue 🧪 sont passées. « Dans les coulisses du Père Noël » est revenu sous un autre id (`EVT_84682cbd82`), corrigé de nouveau. Masquées : « Damaskus » (Théâtre de Vanves, placée à Thomery par OpenAgenda) et un doublon du marché d’Épisy. Corrigées sur les sites des organisateurs : concert de la Gendarmerie du 17/12 (18h30), gala de glace (deux soirs, 23 et 30/12), randonnée du 20/12 (Rosa Bonheur, pas le Mont Ury). **Correctif** : « The Dark Side of the Moon » et « The Wall » étaient signalés disparus alors que la Fnac les vend sous un titre voisin ; `absorb()` (`dedupe-judge.js`) garde maintenant la date de relevé la plus récente des deux fiches, seulement si la fiche fondue vient d’une source lue |
 | 2026-12-14 | **Facebook : plus de lien dans le carrousel, et un texte sans lien pour la page dans `/publier/`** (chef de projet) | Meta limite désormais la page à 2 publications ou commentaires avec lien par mois (message reçu le 14/12 ; au-delà, abonnement Meta One, refusé). Le texte Facebook du carrousel renvoie aux infos de la page, la dernière image affiche toujours l’adresse ; Instagram ne change pas. `/publier/` a deux boutons : pour un groupe (avec lien), pour la page (sans lien) |
+| 2026-12-21 | **Jeu vérifié sur place ; page des vacances d’hiver** (chef de projet : « les jeux et quêtes sont vérifiés, le hors ligne marche » ; dates de la zone C données par le chef de projet) | Les 40 lieux passent à « sur place » et « relu » dans `scripts/live-collection.js` (38 prêts ; le Grand Veneur et la caverne des Brigands attendent une seconde source) ; le profil du jeu ne dit plus « questions en cours de vérification ». Les quêtes forêt et Barbizon s’ouvrent en partie de groupe (`play`, chef de projet : « ouvre les quêtes de groupe en forêt, on ne vend rien pour le moment ») : jouables gratuitement avec un code ; les vendre attend l’ONF (116h), les liens de paiement des groupes restent vides. `/sorties/vacances-hiver/` ajoutée à `HOLIDAYS` : du samedi 06/02/2027 à la reprise du lundi 22/02 (même convention que la Toussaint et Noël). Trafic de novembre : environ 4 000 visites, sous le seuil de 5 000 ; suivi mois par mois en 2027 (97 bis clos). |
 
 ## 8. Risks & Open Questions
 
@@ -1868,7 +1869,7 @@ organisateurs.
 | 4 | **39. Coûts — fait le 03/11 : cache des sites, scans Gemini une fois par semaine. Comparatif du 03/11 : Flash-Lite 3.1 refusé pour les dates, adopté pour les fiches de l'office. 19/11 : comparatif relancé avec le candidat par défaut du workflow (3.1) — même refus : 95 dates identiques, 5 différentes, dont les expositions du château ramenées à la date du jour (« Marie-Antoinette et Louis XVI » donnée du 20/12 au 02/01) et un « Noël au Château » sans source. 19/11 : `gemini-3.5-flash-lite` refusé aussi (perd 6 fiches sur 12 du château, débuts au jour même, deux week-ends réduits à un jour). Fin des comparatifs : la hausse du 15/12 est acceptée** | 14,85 € de Gemini du 02/10 au 03/11 ; 102 clos le 03/11 | XS |
 | 5 | **106. Passer devant fontyblog.fr** — étape 1 (mesure Search Console), puis maillage vers `/foret/` et `/balades/`. **À faire le 21 ou 22/11, après le scan : contrôle et indexation de la page des marchés de Noël (106 (e))** | L'audience conditionne tout le reste ; 107 et 108 l'alimentent | M |
 | 6 | **100. Rapport du 27/10** — point 7 (décision), points 5-6 au prochain scan | Suivi | XS |
-| 7 | **97 bis. Relevé du trafic fin novembre** (GoatCounter + Search Console) — relevé intermédiaire fait le 17/11 (item 106) : 4 815 visites sur 30 jours, novembre probablement sous le seuil ; **14/12 : 4 900 visites du 14/11 au 14/12** (Google 1 875, chatgpt.com 160 contre 398 ; accueil 559, marchés de Noël 279, `/jeu/` 26) ; reste le total du 1er au 30/11 | Premier des trois mois du seuil | XS |
+| 7 | **97 bis. Relevé du trafic fin novembre** (GoatCounter + Search Console) — relevé intermédiaire fait le 17/11 (item 106) : 4 815 visites sur 30 jours, novembre probablement sous le seuil ; **14/12 : 4 900 visites du 14/11 au 14/12** (Google 1 875, chatgpt.com 160 contre 398 ; accueil 559, marchés de Noël 279, `/jeu/` 26) ; **clos le 21/12 : novembre autour de 4 000 visites**, sous le seuil de 5 000 ; suivi mois par mois en 2027 | Premier des trois mois du seuil | XS |
 | 8 | **105, étape 2. Mise en avant payante** — **bloquée** jusqu'au seuil ci-dessus | Rien à vendre avant | S |
 | 1 bis | **112. Calendrier de l'Avent de la forêt** (`/calendrier-de-l-avent/`) — page faite le 19/11 ; **14 nouveaux textes relus le 21/11** (4 corrigés), cases ouvertes à partir du 1er décembre | Revient chaque jour de décembre : trafic, recherche « calendrier de l'avent fontainebleau » | S |
 | — | ~~**109. Calendrier 2027 illustré**~~ — **abandonné le 20/11** (§7) : 0 paiement sur les fiches et le carnet ; plus tard, éventuellement en version imprimée | — | M |
@@ -1879,8 +1880,7 @@ organisateurs.
 | — | ~~**110. Jeu de piste en ville pour les anniversaires**~~ — fondu dans 116 le 20/11, puis remplacé par Bleau Quest | Idée C du 02/11 | — |
 
 Restes du chef de projet, hors ordre : déclarer les paiements des fiches comme recettes d'Helioso
-(104 bis) — plus tard, aucun paiement reçu au 20/11. La copie du flux de la Ville (101) se fait en
-séance avec Claude tous les 15 jours (prochaine le 11/11), sans tâche planifiée.
+(104 bis) — plus tard, aucun paiement reçu au 20/11.
 
 - [x] **92. Clos le 03/11** : le chef de projet a écrit au Domaine de Courances, qui a répondu et
   remercié. Historique ci-dessous.
@@ -2602,6 +2602,9 @@ séance avec Claude tous les 15 jours (prochaine le 11/11), sans tâche planifi�
       la fresque en simple point, les textes longs raccourcis. Reste : le lien Wikipédia du Grand
       Veneur, la cheminée de triangulation vue de la croix d'Augas (sur place), 15 sources sans lien,
       16 questions à vérifier sur place, la relecture du chef de projet.
+      **21/12 : lieux, questions et quêtes vérifiés sur place par le chef de projet** (`check` complet
+      pour 38 lieux sur 40 ; la mention « questions en cours de vérification » retirée du profil).
+      Reste : une seconde source pour le Grand Veneur et la caverne des Brigands, 16 sources sans lien.
     - [ ] **116e. Moteur** : page générée par `generate-pages.js` (**`/jeu/`**, décidé le 23/11),
       `textContent` partout, `localStorage` sous try/catch, code d'export de la progression,
       Leaflet de `vendor/`, géolocalisation demandée au moment du jeu et jamais envoyée ;
@@ -2649,7 +2652,9 @@ séance avec Claude tous les 15 jours (prochaine le 11/11), sans tâche planifi�
       groupe payant.
   - **M2-M3 — test et lancement**
     - [ ] **116i. Test sur place** : amis, puis un groupe d'étudiants de l'INSEAD ; grille
-      d'observation (temps, méthode de validation, abandons, moments forts).
+      d'observation (temps, méthode de validation, abandons, moments forts). **21/12** : le jeu, les
+      quêtes (centre-ville, forêt, Barbizon) et la carte sans réseau essayés sur place par le chef de
+      projet, ils marchent ; reste le test avec un groupe.
     - [x] **116j. Lancement, fait le 23/11** (avant 116i, décision du chef de projet, §7) : page indexable, liens (accueil, `/balades/`, communes,
       `/ce-week-end/`), carrousel dédié, quête de la semaine dans le carrousel du jeudi.
   - **M4-M5 — 2027**

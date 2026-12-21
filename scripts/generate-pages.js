@@ -1306,6 +1306,30 @@ const HOLIDAYS = [
       ['Le programme est-il à jour ?', 'La page est reconstruite chaque jour à partir des annonces des communes, de l’office de tourisme, d’OpenAgenda et des sites des organisateurs. Pour les horaires et les réservations, le lien de l’organisateur est sur la page de chaque sortie.'],
     ],
   },
+  {
+    // Added 21/12 (project lead's dates). Fontainebleau is in zone C (académie de Créteil): from
+    // Saturday 06/02/2027, back to school Monday 22/02/2027.
+    slug: 'vacances-hiver',
+    name: 'Vacances d’hiver',
+    periods: [{ from: '2027-02-06', to: '2027-02-22' }],
+    title: (y) => `Que faire pendant les vacances d’hiver ${y} autour de Fontainebleau ?`,
+    intro: 'Spectacles, ateliers pour les enfants, expositions, visites des châteaux et balades en forêt : toutes les sorties des vacances d’hiver (zone C) à Fontainebleau et dans les communes voisines, jour par jour.',
+    off: (y) => `Les vacances d’hiver ${y} sont terminées. Le programme des prochaines vacances d’hiver apparaîtra ici dès le mois de janvier.`,
+    nameEn: 'Winter school holidays',
+    titleEn: (y) => `What to do during the winter school holidays ${y} around Fontainebleau?`,
+    introEn: 'Shows, workshops for children, exhibitions, château visits and forest walks: every outing of the winter holidays (zone C) in Fontainebleau and the neighbouring towns, day by day.',
+    offEn: (y) => `The winter school holidays ${y} are over. The programme for next year’s winter holidays will appear here from January.`,
+    faqEn: [
+      ['When are the winter holidays in Fontainebleau?', 'Fontainebleau is in zone C (académie de Créteil): in 2027, from Saturday 6 February to Sunday 21 February, back to school on Monday 22 February.'],
+      ['What to do if it rains?', 'The Château de Fontainebleau (closed on Tuesdays), the museums and exhibitions listed below, shows and concerts.'],
+      ['Is the programme up to date?', 'The page is rebuilt every day from the announcements of the towns, the tourist office, OpenAgenda and the organisers’ websites. For times and bookings, the organiser’s link is on each outing’s page.'],
+    ],
+    faq: [
+      ['Quand sont les vacances d’hiver à Fontainebleau ?', 'Fontainebleau est en zone C (académie de Créteil) : en 2027, du samedi 6 au dimanche 21 février, reprise des cours le lundi 22 février.'],
+      ['Que faire s’il pleut ?', 'Le château de Fontainebleau (fermé le mardi), les musées et les expositions listés plus bas, les spectacles et les concerts.'],
+      ['Le programme est-il à jour ?', 'La page est reconstruite chaque jour à partir des annonces des communes, de l’office de tourisme, d’OpenAgenda et des sites des organisateurs. Pour les horaires et les réservations, le lien de l’organisateur est sur la page de chaque sortie.'],
+    ],
+  },
 ];
 
 /** The period on show: the first one not over yet, else the last one (and `over` is true). */

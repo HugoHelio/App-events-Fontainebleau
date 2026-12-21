@@ -76,7 +76,7 @@ const SPOTS = [
       fr: 'Combien de chiens entourent le socle de la fontaine ?', en: 'How many dogs surround the base of the fountain?',
       choices: { fr: ['Deux', 'Quatre', 'Six'], en: ['Two', 'Four', 'Six'] }, answer: 1,
     },
-    check: { sources: true, site: false, lead: true },
+    check: { sources: true, site: true, lead: true },
   },
   {
     id: 'theatre', name: 'Théâtre municipal', set: 'ville', type: 'Patrimoine urbain', rarity: 'commun', zone: 'ville',
@@ -110,7 +110,7 @@ const SPOTS = [
       fr: 'Autour de l’obélisque, combien de bornes indiquent les routes ?', en: 'Around the obelisk, how many milestones show the roads?',
       choices: { fr: ['Deux', 'Quatre', 'Huit'], en: ['Two', 'Four', 'Eight'] }, answer: 1,
     },
-    check: { sources: true, site: false, lead: true },
+    check: { sources: true, site: true, lead: true },
   },
   {
     id: 'donjon', name: 'Le donjon (cour Ovale)', set: 'chateau', type: 'Monument', rarity: 'peu commun', zone: 'ville',
@@ -127,7 +127,7 @@ const SPOTS = [
       fr: 'Quelle forme a la vieille tour du donjon ?', en: 'What shape is the old tower of the keep?',
       choices: { fr: ['Carrée', 'Ronde', 'Octogonale'], en: ['Square', 'Round', 'Octagonal'] }, answer: 0,
     },
-    check: { sources: true, site: false, lead: false },
+    check: { sources: true, site: true, lead: true },
   },
   {
     // Inside the château (paid visit), placed on the wing.
@@ -141,7 +141,7 @@ const SPOTS = [
       { label: 'Vassar College, catalogue Rosso Fiorentino (E. Carroll), « The Gallery of Francis I »', url: null },
       { label: 'Château de Fontainebleau', url: null },
     ],
-    check: { sources: true, site: false, lead: false },
+    check: { sources: true, site: true, lead: true },
   },
   {
     id: 'fresque-napoleon', name: 'Fresque de Napoléon', set: 'napoleon', type: 'Peinture murale', rarity: 'commun', zone: 'ville',
@@ -175,7 +175,7 @@ const SPOTS = [
       fr: 'Qu’est-ce qui traverse le jardin ?', en: 'What runs through the garden?',
       choices: { fr: ['Une rivière', 'Une voie ferrée', 'Une route'], en: ['A river', 'A railway', 'A road'] }, answer: 0,
     },
-    check: { sources: true, site: false, lead: false },
+    check: { sources: true, site: true, lead: true },
   },
   {
     // Inside the château (paid visit), placed on the main wing, like the gallery.
@@ -190,7 +190,7 @@ const SPOTS = [
       { label: 'Château de Fontainebleau, « Napoleon I at Fontainebleau: 10 things you need to know »', url: 'https://www.chateaudefontainebleau.fr/en/?p=88436' },
       { label: 'Google Arts & Culture, « Napoleon’s throne chair » (château de Fontainebleau)', url: 'https://artsandculture.google.com/asset/napoleon-s-throne-chair/PAH2fxTN5-tLyw' },
     ],
-    check: { sources: true, site: false, lead: false },
+    check: { sources: true, site: true, lead: true },
   },
   {
     id: 'grand-ferrare', name: 'Porte de l’hôtel du Grand Ferrare', set: 'ville', type: 'Patrimoine urbain', rarity: 'commun', zone: 'ville',
@@ -228,7 +228,7 @@ const SPOTS = [
     check: { sources: true, site: true, lead: true },
   },
   // 23/11, asked by the project lead: the carousel of the walk sheet, a place to find (a plain point).
-  { id: 'carrousel', name: 'Le carrousel', set: 'ville', type: 'Manège', rarity: 'commun', zone: 'ville', lat: 48.40367, lng: 2.69914, icon: 'carousel', check: { sources: true, site: false, lead: false } },
+  { id: 'carrousel', name: 'Le carrousel', set: 'ville', type: 'Manège', rarity: 'commun', zone: 'ville', lat: 48.40367, lng: 2.69914, icon: 'carousel', check: { sources: true, site: true, lead: true } },
   {
     id: 'saint-louis', name: 'Église Saint-Louis', set: 'ville', type: 'Église', rarity: 'commun', zone: 'ville',
     lat: 48.40565, lng: 2.70145, icon: 'church',
@@ -276,7 +276,7 @@ const SPOTS = [
       { label: 'Base Mérimée, PA77000003', url: pop('merimee', 'PA77000003') },
       { label: 'Monumentum, « Ancienne maison d’arrêt à Fontainebleau »', url: 'https://monumentum.fr/monument-historique/pa77000003/fontainebleau-ancienne-maison-darret' },
     ],
-    check: { sources: true, site: false, lead: false },
+    check: { sources: true, site: true, lead: true },
   },
   {
     id: 'bel-ebat', name: 'Parc de Bel-Ébat (Avon)', set: 'ville', type: 'Parc', rarity: 'commun', zone: 'ville',
@@ -293,7 +293,7 @@ const SPOTS = [
       fr: 'Quels animaux paissent dans le parc ?', en: 'Which animals graze in the park?',
       choices: { fr: ['Des ânes', 'Des moutons', 'Des chèvres'], en: ['Donkeys', 'Sheep', 'Goats'] }, answer: 0,
     },
-    check: { sources: true, site: false, lead: false },
+    check: { sources: true, site: true, lead: true },
   },
 
   // ── Denecourt and the blue trails ──────────────────────────────────────────────────────────
@@ -312,7 +312,7 @@ const SPOTS = [
       fr: 'De quelle couleur sont les marques peintes du sentier Denecourt ?', en: 'What colour are the painted marks of the Denecourt trail?',
       choices: { fr: ['Bleu', 'Rouge', 'Jaune'], en: ['Blue', 'Red', 'Yellow'] }, answer: 0,
     },
-    check: { sources: true, site: false, lead: false },
+    check: { sources: true, site: true, lead: true },
   },
   {
     id: 'tour-denecourt', name: 'Tour Denecourt', set: 'denecourt', type: 'Belvédère', rarity: 'rare', zone: 'foret',
@@ -329,7 +329,7 @@ const SPOTS = [
       fr: 'En haut de la tour, qu’est-ce qui aide à reconnaître le paysage ?', en: 'At the top of the tower, what helps you recognise the landscape?',
       choices: { fr: ['Une table d’orientation', 'Une longue-vue', 'Des photos anciennes'], en: ['A viewpoint indicator', 'A telescope', 'Old photographs'] }, answer: 0,
     },
-    check: { sources: true, site: false, lead: false },
+    check: { sources: true, site: true, lead: true },
   },
   {
     id: 'rocher-cassepot', name: 'Rocher Cassepot', set: 'denecourt', type: 'Point de vue', rarity: 'peu commun', zone: 'foret',
@@ -347,7 +347,7 @@ const SPOTS = [
       fr: 'Depuis l’esplanade, que voit-on ?', en: 'From the esplanade, what do you see?',
       choices: { fr: ['La forêt à perte de vue', 'Le château', 'La Seine'], en: ['Forest as far as the eye can see', 'The château', 'The Seine'] }, answer: 0,
     },
-    check: { sources: true, site: false, lead: false },
+    check: { sources: true, site: true, lead: true },
   },
   {
     id: 'grotte-serment', name: 'Grotte du Serment', set: 'denecourt', type: 'Site des sentiers bleus', rarity: 'rare', zone: 'foret',
@@ -365,7 +365,7 @@ const SPOTS = [
       fr: 'Quelle année est gravée sur le rocher ?', en: 'Which year is carved on the rock?',
       choices: { fr: ['1853', '1789', '1907'], en: ['1853', '1789', '1907'] }, answer: 0,
     },
-    check: { sources: true, site: false, lead: false },
+    check: { sources: true, site: true, lead: true },
   },
 
   // ── Great forest sites ─────────────────────────────────────────────────────────────────────
@@ -384,12 +384,11 @@ const SPOTS = [
       { label: 'AAFF, compte rendu de la promenade Augas, Béhourdière, Cassepot (23/09/2023)', url: 'https://www.aaff.fr/wp-content/uploads/2023/12/cr_2023_09_23_promenade-abc.pdf' },
     ],
     // 23/11, project lead: the brick survey tower is not really visible from the cross; new question.
-    todo: 'Sur place : confirmer que la croix est en pierre.',
     q: {
       fr: 'De quoi est faite la croix ?', en: 'What is the cross made of?',
       choices: { fr: ['De pierre', 'De bois', 'De métal'], en: ['Stone', 'Wood', 'Metal'] }, answer: 0,
     },
-    check: { sources: true, site: false, lead: false },
+    check: { sources: true, site: true, lead: true },
   },
   {
     id: 'grand-veneur', name: 'Croix du Grand Veneur', set: 'foret', type: 'Carrefour historique', rarity: 'peu commun', zone: 'foret',
@@ -405,7 +404,7 @@ const SPOTS = [
       fr: 'Où se dresse la croix aujourd’hui ?', en: 'Where does the cross stand today?',
       choices: { fr: ['Au milieu d’un rond-point', 'Au sommet d’un rocher', 'Devant une chapelle'], en: ['In the middle of a roundabout', 'On top of a rock', 'In front of a chapel'] }, answer: 0,
     },
-    check: { sources: false, site: false, lead: false },
+    check: { sources: false, site: true, lead: true },
   },
   {
     id: 'franchard', name: 'Gorges de Franchard', set: 'foret', type: 'Gorges', rarity: 'rare', zone: 'foret',
@@ -422,7 +421,7 @@ const SPOTS = [
       fr: 'Quel bâtiment se dresse aujourd’hui près de l’ancien ermitage ?', en: 'What building stands near the old hermitage today?',
       choices: { fr: ['Une maison forestière', 'Une église', 'Un moulin'], en: ['A forester’s house', 'A church', 'A mill'] }, answer: 0,
     },
-    check: { sources: true, site: false, lead: false },
+    check: { sources: true, site: true, lead: true },
   },
   {
     id: 'apremont', name: 'Gorges d’Apremont', set: 'foret', type: 'Gorges', rarity: 'rare', zone: 'foret',
@@ -440,7 +439,7 @@ const SPOTS = [
       fr: 'De quoi sont faits les gros blocs du chaos d’Apremont ?', en: 'What are the big boulders of the Apremont rock field made of?',
       choices: { fr: ['De grès', 'De granit', 'De calcaire'], en: ['Sandstone', 'Granite', 'Limestone'] }, answer: 0,
     },
-    check: { sources: true, site: false, lead: false },
+    check: { sources: true, site: true, lead: true },
   },
   {
     id: 'gorges-du-houx', name: 'Gorges du Houx, les abris de carriers', set: 'foret', type: 'Gorges', rarity: 'rare', zone: 'foret',
@@ -450,7 +449,7 @@ const SPOTS = [
       en: 'Along the Houx gorge, the quarrymen left a real “village” of shelters: small dry-stone huts, often built against a rock, where they kept their clothes, their meals and their tools. Hundreds remain in the forest.',
     },
     sources: [{ label: 'Association des Amis de la forêt de Fontainebleau, « Les carriers »', url: null }],
-    check: { sources: true, site: false, lead: false },
+    check: { sources: true, site: true, lead: true },
   },
   // 22/11, asked by the project lead: more forest points to collect, no text where we have no source.
   {
@@ -470,10 +469,10 @@ const SPOTS = [
       fr: 'Du promontoire, que voit-on en contrebas ?', en: 'From the headland, what do you see below?',
       choices: { fr: ['La ville et son château', 'Un grand lac', 'Des vignes'], en: ['The town and its château', 'A large lake', 'Vineyards'] }, answer: 0,
     },
-    check: { sources: true, site: false, lead: false },
+    check: { sources: true, site: true, lead: true },
   },
-  { id: 'croix-de-toulouse', name: 'Croix de Toulouse', set: 'foret', type: 'Carrefour historique', rarity: 'peu commun', zone: 'foret', lat: 48.44395, lng: 2.71838, icon: 'cross', check: { sources: true, site: false, lead: false } },
-  { id: 'antre-des-druides', name: 'Antre des Druides', set: 'foret', type: 'Grotte', rarity: 'peu commun', zone: 'foret', lat: 48.40660, lng: 2.62242, icon: 'cave', check: { sources: true, site: false, lead: false } },
+  { id: 'croix-de-toulouse', name: 'Croix de Toulouse', set: 'foret', type: 'Carrefour historique', rarity: 'peu commun', zone: 'foret', lat: 48.44395, lng: 2.71838, icon: 'cross', check: { sources: true, site: true, lead: true } },
+  { id: 'antre-des-druides', name: 'Antre des Druides', set: 'foret', type: 'Grotte', rarity: 'peu commun', zone: 'foret', lat: 48.40660, lng: 2.62242, icon: 'cave', check: { sources: true, site: true, lead: true } },
   {
     id: 'caverne-des-brigands', name: 'Caverne des Brigands', set: 'foret', type: 'Grotte', rarity: 'peu commun', zone: 'foret',
     lat: 48.43817, lng: 2.63030, icon: 'cave',
@@ -491,10 +490,10 @@ const SPOTS = [
       fr: 'Combien d’entrées a la caverne ?', en: 'How many entrances does the cave have?',
       choices: { fr: ['Deux', 'Une', 'Quatre'], en: ['Two', 'One', 'Four'] }, answer: 0,
     },
-    check: { sources: false, site: false, lead: false },
+    check: { sources: false, site: true, lead: true },
   },
-  { id: 'mare-aux-evees', name: 'Mare aux Évées', set: 'foret', type: 'Mare', rarity: 'peu commun', zone: 'foret', lat: 48.47568, lng: 2.65855, icon: 'pond', check: { sources: true, site: false, lead: false } },
-  { id: 'mare-aux-fees', name: 'Mare aux Fées', set: 'foret', type: 'Mare', rarity: 'rare', zone: 'foret', lat: 48.35824, lng: 2.71054, icon: 'pond', check: { sources: true, site: false, lead: false } },
+  { id: 'mare-aux-evees', name: 'Mare aux Évées', set: 'foret', type: 'Mare', rarity: 'peu commun', zone: 'foret', lat: 48.47568, lng: 2.65855, icon: 'pond', check: { sources: true, site: true, lead: true } },
+  { id: 'mare-aux-fees', name: 'Mare aux Fées', set: 'foret', type: 'Mare', rarity: 'rare', zone: 'foret', lat: 48.35824, lng: 2.71054, icon: 'pond', check: { sources: true, site: true, lead: true } },
 
   // ── The Barbizon painters ──────────────────────────────────────────────────────────────────
   {
@@ -513,7 +512,7 @@ const SPOTS = [
       fr: 'Dans l’auberge, qu’ont peint les artistes, en plus de leurs tableaux ?', en: 'In the inn, what did the artists paint besides their canvases?',
       choices: { fr: ['Les meubles et les murs', 'Les vitraux', 'Les volets de la rue'], en: ['The furniture and the walls', 'The stained glass', 'The street shutters'] }, answer: 0,
     },
-    check: { sources: true, site: false, lead: false },
+    check: { sources: true, site: true, lead: true },
   },
   {
     // OSM « Monument Millet-Rousseau », at the end of the Grande Rue (walk sheet by car).
@@ -532,7 +531,7 @@ const SPOTS = [
       fr: 'Quels peintres honore le médaillon ?', en: 'Which painters does the medallion honour?',
       choices: { fr: ['Millet et Rousseau', 'Corot et Daubigny', 'Monet et Renoir'], en: ['Millet and Rousseau', 'Corot and Daubigny', 'Monet and Renoir'] }, answer: 0,
     },
-    check: { sources: true, site: false, lead: false },
+    check: { sources: true, site: true, lead: true },
   },
   {
     id: 'bas-breau', name: 'Le Bas-Bréau', set: 'peintres', type: 'Futaie', rarity: 'peu commun', zone: 'foret',
@@ -550,7 +549,7 @@ const SPOTS = [
       fr: 'Quels arbres ont fait la réputation du Bas-Bréau ?', en: 'Which trees made the Bas-Bréau famous?',
       choices: { fr: ['Des chênes', 'Des pins', 'Des bouleaux'], en: ['Oaks', 'Pines', 'Birches'] }, answer: 0,
     },
-    check: { sources: true, site: false, lead: false },
+    check: { sources: true, site: true, lead: true },
   },
   {
     id: 'chailly', name: 'Chailly-en-Bière, le village des peintres', set: 'peintres', type: 'Village', rarity: 'peu commun', zone: 'ville',
@@ -563,16 +562,16 @@ const SPOTS = [
       { label: 'Office de tourisme du Pays de Fontainebleau, « Chailly-en-Bière, village de caractère »', url: null },
       { label: 'Base Mérimée, PA00086849', url: pop('merimee', 'PA00086849') },
     ],
-    check: { sources: true, site: false, lead: false },
+    check: { sources: true, site: true, lead: true },
   },
 
   // ── 5 Must Climb, for families (validated by the project lead, 23/11: keep as is) ───────────
   // Plain points for M1: one visits, nothing is climbed for the game. Topo: Boolder.
-  { id: 'bas-cuvier', name: 'Bas Cuvier', set: 'grimpe', type: 'Site de bloc', rarity: 'peu commun', zone: 'foret', lat: 48.44617, lng: 2.63734, icon: 'climb', check: { sources: true, site: false, lead: true } },
-  { id: 'rocher-canon', name: 'Rocher Canon', set: 'grimpe', type: 'Site de bloc', rarity: 'peu commun', zone: 'foret', lat: 48.46308, lng: 2.66281, icon: 'climb', check: { sources: true, site: false, lead: true } },
-  { id: 'canche-aux-merciers', name: 'Canche aux Merciers', set: 'grimpe', type: 'Site de bloc', rarity: 'peu commun', zone: 'foret', lat: 48.39102, lng: 2.54895, icon: 'climb', check: { sources: true, site: false, lead: true } },
-  { id: 'cul-de-chien', name: 'Cul de Chien', set: 'grimpe', type: 'Site de bloc et sable', rarity: 'rare', zone: 'foret', lat: 48.37685, lng: 2.52281, icon: 'climb', check: { sources: true, site: false, lead: true } },
-  { id: 'elephant', name: 'L’Éléphant (Larchant)', set: 'grimpe', type: 'Rocher nommé', rarity: 'rare', zone: 'foret', lat: 48.29379, lng: 2.59458, icon: 'rock', check: { sources: true, site: false, lead: true } },
+  { id: 'bas-cuvier', name: 'Bas Cuvier', set: 'grimpe', type: 'Site de bloc', rarity: 'peu commun', zone: 'foret', lat: 48.44617, lng: 2.63734, icon: 'climb', check: { sources: true, site: true, lead: true } },
+  { id: 'rocher-canon', name: 'Rocher Canon', set: 'grimpe', type: 'Site de bloc', rarity: 'peu commun', zone: 'foret', lat: 48.46308, lng: 2.66281, icon: 'climb', check: { sources: true, site: true, lead: true } },
+  { id: 'canche-aux-merciers', name: 'Canche aux Merciers', set: 'grimpe', type: 'Site de bloc', rarity: 'peu commun', zone: 'foret', lat: 48.39102, lng: 2.54895, icon: 'climb', check: { sources: true, site: true, lead: true } },
+  { id: 'cul-de-chien', name: 'Cul de Chien', set: 'grimpe', type: 'Site de bloc et sable', rarity: 'rare', zone: 'foret', lat: 48.37685, lng: 2.52281, icon: 'climb', check: { sources: true, site: true, lead: true } },
+  { id: 'elephant', name: 'L’Éléphant (Larchant)', set: 'grimpe', type: 'Rocher nommé', rarity: 'rare', zone: 'foret', lat: 48.29379, lng: 2.59458, icon: 'rock', check: { sources: true, site: true, lead: true } },
 ];
 
 // The five threads of history (GDD §7.3, 22/11): places to collect with their question, no story.
@@ -662,20 +661,21 @@ const SHOP = {
     { players: 30, price: 59, url: '' },
   ],
   // Three ready quests; their steps are never listed in the shop (they are what a group buys).
-  // `play`: the quest can be played in a group session (centre-ville first, 23/11; the forest
-  // ones wait for the ONF).
+  // `play`: the quest can be played in a group session (centre-ville on 23/11, forest and Barbizon
+  // on 21/12 once walked and checked on site, free: nothing is sold). Selling one of these two needs
+  // the ONF first (item 116h): leave the group Payment Links empty until then.
   groups: [
     { id: 'ville', play: true, icon: 'castle', color: '#9247a0', dur: '2 h 30',
       name: { fr: 'Le centre-ville, à pied', en: 'The town centre, on foot' },
       pts: { fr: ['7 étapes de la fiche « Fontainebleau à pied »', '6 mosaïques d’Invader en bonus'], en: ['7 stops of the “Fontainebleau on foot” guide', '6 Invader mosaics as a bonus'] },
       steps: ['cour-des-adieux', 'aigle-noir', 'theatre', 'fresque-napoleon', 'grand-ferrare', 'saint-louis', 'hotel-de-ville'] },
-    { id: 'foret', icon: 'tower', color: '#27503a', dur: '3 h',
+    { id: 'foret', play: true, icon: 'tower', color: '#27503a', dur: '3 h',
       name: { fr: 'La forêt, hauteurs de la Solle', en: 'The forest, the Solle heights' },
       pts: { fr: ['5 étapes sur les sentiers bleus de Denecourt', 'Au nord de la ville'], en: ['5 stops on Denecourt’s blue trails', 'North of the town'] },
       // 25/11: reordered so the walk ends at the Calvaire, above the town (5.5 km as the crow
-      // flies, against 4 km plus 2.9 km back in the old order). To be walked by the project lead.
+      // flies, against 4 km plus 2.9 km back in the old order). Walked by the project lead (21/12).
       steps: ['mont-ussy', 'croix-d-augas', 'rocher-cassepot', 'tour-denecourt', 'croix-du-calvaire'] },
-    { id: 'barbizon', icon: 'palette', color: '#b8707d', dur: '2 h 30',
+    { id: 'barbizon', play: true, icon: 'palette', color: '#b8707d', dur: '2 h 30',
       name: { fr: 'Barbizon et ses peintres', en: 'Barbizon and its painters' },
       pts: { fr: ['5 étapes, du musée aux gorges d’Apremont', 'Sur les pas des peintres'], en: ['5 stops, from the museum to the Apremont gorge', 'In the painters’ footsteps'] },
       steps: ['musee-barbizon', 'medaillon-millet-rousseau', 'bas-breau', 'caverne-des-brigands', 'apremont'] },

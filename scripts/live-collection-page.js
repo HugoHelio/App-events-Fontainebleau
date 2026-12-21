@@ -440,7 +440,7 @@ const CLIENT = String.raw`
     copy: ['Copier mon code', 'Copy my code'], copied: ['Code copié', 'Code copied'], paste: ['Coller un code', 'Paste a code'], load: ['Reprendre cette partie', 'Load this game'],
     badCode: ['Ce code n’est pas reconnu.', 'This code is not recognised.'], loaded: ['Partie reprise', 'Game loaded'], replace: ['Remplacer la partie de ce téléphone par celle du code ?', 'Replace this phone’s game with the one in the code?'],
     reset: ['Tout effacer', 'Erase everything'], resetAsk: ['Effacer toute votre progression sur ce téléphone ?', 'Erase all your progress on this phone?'],
-    testNote: ['Version bêta : les questions sont en cours de vérification sur place.', 'Beta version: the questions are being checked on site.'], version: ['Version du ', 'Version of '], report: ['Signaler une erreur', 'Report a mistake'],
+    testNote: ['Version bêta.', 'Beta version.'], version: ['Version du ', 'Version of '], report: ['Signaler une erreur', 'Report a mistake'],
     home: ['Fontainebleau Live', 'Fontainebleau Live'], legal: ['Mentions légales', 'Legal notice'],
     onbTag: ['Fontainebleau se collectionne', 'Collect Fontainebleau'], onbF1: ['Explorez le château, la ville et la forêt', 'Explore the château, the town and the forest'], onbF2: ['Collectionnez les lieux et leurs histoires', 'Collect places and their stories'], onbF3: ['Vivez les événements du jour : ils rapportent le plus', 'Live the events of the day: they earn the most'],
     free: ['Gratuit.', 'Free.'], start: ['Commencer', 'Start'], skip: ['Passer', 'Skip'], youCome: ['Vous venez…', 'You are here…'],
