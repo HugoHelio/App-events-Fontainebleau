@@ -11,6 +11,9 @@
  * Reads carrousel/<saturday>/post.json (written by carousel.js --publier). The images must already
  * be served by the site: the Instagram API fetches them by URL and accepts JPEG only.
  *
+ * Also posts a one-off dated message, posts/<date>/post.json (Christmas, New Year: 23/12), run by
+ * .github/workflows/posts-programmes.yml. Same format; one image is enough there.
+ *
  * Environment:
  *   META_PAGE_TOKEN   page access token that never expires (GitHub secret, never printed)
  *   META_PAGE_ID      Facebook page id, META_IG_USER_ID  Instagram professional account id
@@ -80,6 +83,12 @@ async function checkImages(urls) {
 
 async function instagram(post, urls, essai) {
   const ig = process.env.META_IG_USER_ID;
+  // A single image is posted directly: a carousel needs at least two.
+  if (urls.length === 1) {
+    const { id } = await withAlt((a) => graph('POST', `${ig}/media`, { image_url: urls[0], caption: post.caption.instagram, ...(a ? { alt_text: a } : {}) }), post.images[0].alt);
+    console.log('  Instagram : image reçue');
+    return essai ? null : publishContainer(ig, id);
+  }
   const children = [];
   for (const [i, url] of urls.entries()) {
     const alt = post.images[i].alt;
@@ -89,14 +98,18 @@ async function instagram(post, urls, essai) {
   }
   if (essai) return null;
   const { id: container } = await graph('POST', `${ig}/media`, { media_type: 'CAROUSEL', children: children.join(','), caption: post.caption.instagram });
+  return publishContainer(ig, container);
+}
+
+async function publishContainer(ig, container) {
   // Instagram fetches and checks the images in the background; publishing before FINISHED fails.
   let status = '';
   for (let i = 0; i < 30 && status !== 'FINISHED'; i++) {
     ({ status_code: status } = await graph('GET', container, { fields: 'status_code' }));
-    if (status === 'ERROR' || status === 'EXPIRED') throw new Error(`Instagram : carrousel refusé (${status})`);
+    if (status === 'ERROR' || status === 'EXPIRED') throw new Error(`Instagram : publication refusée (${status})`);
     if (status !== 'FINISHED') await sleep(5000);
   }
-  if (status !== 'FINISHED') throw new Error(`Instagram : carrousel toujours en préparation (${status})`);
+  if (status !== 'FINISHED') throw new Error(`Instagram : publication toujours en préparation (${status})`);
   const { id } = await graph('POST', `${ig}/media_publish`, { creation_id: container });
   const { permalink } = await graph('GET', id, { fields: 'permalink' }).catch(() => ({}));
   return permalink || `https://www.instagram.com/fontainebleaulive/`;
@@ -128,12 +141,13 @@ async function main() {
   for (const k of ['META_PAGE_TOKEN', 'META_PAGE_ID', 'META_IG_USER_ID']) if (!process.env[k]) throw new Error(`${k} manquant`);
 
   const rel = path.relative(ROOT, path.resolve(ROOT, dir)).replace(/\\/g, '/');
-  if (!/^carrousel\/\d{4}-\d{2}-\d{2}$/.test(rel)) throw new Error(`dossier inattendu : ${dir}`);
+  if (!/^(carrousel|posts)\/\d{4}-\d{2}-\d{2}$/.test(rel)) throw new Error(`dossier inattendu : ${dir}`);
   const post = JSON.parse(fs.readFileSync(path.join(ROOT, rel, 'post.json'), 'utf8'));
-  if (!post.images || post.images.length < 2 || post.images.length > 10) throw new Error('post.json : 2 à 10 images attendues (limite d’un carrousel Instagram)');
+  const min = rel.startsWith('posts/') ? 1 : 2;
+  if (!post.images || post.images.length < min || post.images.length > 10) throw new Error(`post.json : ${min} à 10 images attendues (limite d’un carrousel Instagram)`);
   const urls = post.images.map((im) => `${SITE_BASE}/${rel}/${encodeURIComponent(im.file)}`);
 
-  console.log(`${essai ? 'Essai (rien de publié)' : 'Publication'} : week-end du ${post.sat}, ${urls.length} images`);
+  console.log(`${essai ? 'Essai (rien de publié)' : 'Publication'} : ${post.sat ? `week-end du ${post.sat}` : `post du ${post.date}`}, ${urls.length} image(s)`);
   await checkImages(urls);
 
   const result = { instagram: null, facebook: null, errors: [] };

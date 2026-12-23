@@ -1,0 +1,86 @@
+name: Posts programmés
+
+# Publie posts/<date>/post.json sur Instagram et Facebook le jour de sa date (Noël, bonne année).
+# L'issue « Post du <date> » garde la trace : fermée = publié ou annulé, rien ne repart. Pour annuler
+# avant l'heure, supprimer le dossier posts/<date>/. Les crons de GitHub partent en retard, ou pas du
+# tout : plusieurs créneaux, le premier qui passe publie, les suivants ne reprennent que ce qui a échoué.
+# Heures UTC (Paris : +1 h l'hiver).
+on:
+  schedule:
+    - cron: '41 8,10,13,16 24 12 *'     # 24 décembre : 9 h 41, 11 h 41, 14 h 41, 17 h 41 à Paris
+    - cron: '41 15,16,18,20 31 12 *'    # 31 décembre : 16 h 41, 17 h 41, 19 h 41, 21 h 41 à Paris
+  workflow_dispatch:
+    inputs:
+      etape:
+        description: "essai (envoi sans publier) ou publier"
+        type: choice
+        options: [essai, publier]
+        default: essai
+      date:
+        description: "Dossier posts/<date> (AAAA-MM-JJ, vide = aujourd'hui)"
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+  issues: write
+
+env:
+  META_PAGE_ID: '1469563916238548'
+  META_IG_USER_ID: '17841433360437220'
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    concurrency:
+      group: posts-programmes
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Publication
+        env:
+          GH_TOKEN: ${{ github.token }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          DATE_IN: ${{ inputs.date }}
+          ESSAI: ${{ inputs.etape == 'essai' }}
+          RESULT_FILE: ${{ runner.temp }}/result.json
+        run: |
+          D="${DATE_IN:-$(TZ=Europe/Paris date +%F)}"
+          if ! [[ "$D" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then echo "Date invalide"; exit 1; fi
+          if [ ! -f "posts/$D/post.json" ]; then echo "::notice::Aucun post pour le $D."; exit 0; fi
+          if [ "$ESSAI" = "true" ]; then node scripts/publish-social.js "posts/$D" --essai; exit 0; fi
+
+          gh label create post-programme --color 2d543c --force
+          gh label create publie-instagram --color afe14f --force
+          gh label create publie-facebook --color afe14f --force
+          issue=$(gh issue list --label post-programme --state all --limit 100 --json number,title,state,labels \
+            --jq "[.[] | select(.title == \"Post du $D\")][0] // empty")
+          if [ -z "$issue" ]; then
+            url=$(gh issue create --title "Post du $D" --label post-programme --body "Publication de posts/$D sur Instagram et Facebook.")
+            N="${url##*/}"; done_labels=""
+          else
+            if [ "$(jq -r .state <<<"$issue")" = "CLOSED" ]; then echo "::notice::Post du $D déjà publié ou annulé."; exit 0; fi
+            N=$(jq -r .number <<<"$issue"); done_labels=$(jq -r '[.labels[].name] | join(",")' <<<"$issue")
+          fi
+          for net in instagram facebook; do
+            case ",$done_labels," in *",publie-$net,"*) continue ;; esac
+            rm -f "$RESULT_FILE"
+            node scripts/publish-social.js "posts/$D" "--only=$net" || true
+            link=$(jq -r ".$net // empty" "$RESULT_FILE" 2>/dev/null || true)
+            if [ -n "$link" ]; then
+              gh issue edit "$N" --add-label "publie-$net"
+              gh issue comment "$N" --body "✅ $net : $link"
+              done_labels="$done_labels,publie-$net"
+            else
+              gh issue comment "$N" --body "❌ $net : échec, voir $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            fi
+          done
+          case "$done_labels" in
+            *publie-instagram*publie-facebook*|*publie-facebook*publie-instagram*) gh issue close "$N" --reason completed ;;
+            *) exit 1 ;;
+          esac
