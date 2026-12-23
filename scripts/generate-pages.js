@@ -1690,6 +1690,7 @@ ul.agenda .t{font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}
 .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;background:#6b6257;vertical-align:1px}
 .c-sport{background:#0f8f9e}.c-nature{background:#5f8f2f}.c-scene{background:#4a5bb8}.c-culture{background:#9247a0}
 .free{display:inline-block;margin-left:6px;padding:0 8px;border-radius:999px;background:#ecf3e0;color:#3d5d1d;font-size:12px;font-weight:700;vertical-align:2px}
+.full{display:inline-block;margin-left:6px;padding:0 8px;border-radius:999px;background:#f6e3df;color:#8a2a1c;font-size:12px;font-weight:700;vertical-align:2px}
 .share{text-align:center;margin:8px 0 24px}
 .share-btn{display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border:1.5px solid var(--ink);border-radius:999px;background:var(--paper);color:var(--ink);font:inherit;font-weight:600;font-size:15px;cursor:pointer}
 .share-btn:hover{background:#e6efe9}
@@ -1706,8 +1707,11 @@ const endOf = (e) => (isIsoDate(e.endDate) ? e.endDate : e.startDate);
 
 // One line per outing: time on the left (bold), then a category dot, the title, a "Gratuit"
 // badge when the price says so, and the place. Plain list underneath, so it reads without CSS.
+// « Complet » first in the price (overrides.json, 23/12): the outing stays listed, with a badge, but
+// never goes on a carousel card.
+const isSoldOut = (e) => /^complet\b/i.test(String(e.price || '').trim());
 const freeAttr = (e) => (isFree(e) ? ' data-free="1"' : '');
-const agendaItem = (e, note = '') => `<li class="ev" data-cat="${CAT_CLASS[e.category] || ''}"${freeAttr(e)}><span class="t">${esc(timeOf(e.schedule))}</span><div><span class="dot ${CAT_CLASS[e.category] || ''}" title="${esc(e.category || '')}"></span><a href="${esc(e.pagePath)}">${esc(e.title)}</a>${isFree(e) ? ` <span class="free"${en('Free')}>Gratuit</span>` : ''}<small>${esc(place(e))}${note ? ` · ${esc(note)}` : ''}</small></div></li>`;
+const agendaItem = (e, note = '') => `<li class="ev" data-cat="${CAT_CLASS[e.category] || ''}"${freeAttr(e)}><span class="t">${esc(timeOf(e.schedule))}</span><div><span class="dot ${CAT_CLASS[e.category] || ''}" title="${esc(e.category || '')}"></span><a href="${esc(e.pagePath)}">${esc(e.title)}</a>${isFree(e) ? ` <span class="free"${en('Free')}>Gratuit</span>` : ''}${isSoldOut(e) ? ` <span class="full"${en('Sold out')}>Complet</span>` : ''}<small>${esc(place(e))}${note ? ` · ${esc(note)}` : ''}</small></div></li>`;
 const daySection = (s) => `<h2 class="day" id="${s.id}"${s.hEn ? en(esc(s.hEn)) : ''}>${esc(s.h)}</h2>\n<ul class="list${s.long ? '' : ' agenda'}">${s.list.map(s.long ? (e) => eventItem(e).replace('<li>', `<li data-cat="${CAT_CLASS[e.category] || ''}"${freeAttr(e)}>`) : (e) => agendaItem(e, s.note ? s.note(e) : '')).join('')}</ul>`;
 
 // "Gratuit" (item 77) is a switch of its own: it combines with a category instead of replacing it.
@@ -2121,7 +2125,7 @@ function standingKeys(events) {
 /** What may go on a card, among `open` (already cut to the dates); `all` finds standing offers. */
 function carouselPool(open, all) {
   const standing = all ? standingKeys(all) : new Set();
-  return open.filter((e) => !standing.has(seriesKey(e)) && !NOT_NEWS.some((re) => re.test(e.title))
+  return open.filter((e) => !standing.has(seriesKey(e)) && !isSoldOut(e) && !NOT_NEWS.some((re) => re.test(e.title))
     && CAROUSEL_SOURCES.has(e.source) && (e.urlStatus === 'ok' || e.source === 'francebillet') && spanDays(e) <= 4);
 }
 
