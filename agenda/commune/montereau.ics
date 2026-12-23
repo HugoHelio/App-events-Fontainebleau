@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_3f7842b69d@fontainebleaulive.fr
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:French Twins - Digital Illusionnists
@@ -30,7 +30,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_b199c0da53@fontainebleaulive.fr
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Bel-Ami - Tournée
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_5bd9919ed3@fontainebleaulive.fr
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Sam Sauvage - Tournée
@@ -69,7 +69,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_7a33365be4@fontainebleaulive.fr
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:BiblioTEK - Ecris ton histoire…
@@ -83,6 +83,26 @@ DESCRIPTION:BIBLIOTEK Ecris ton histoire… Dès 7 ans Compagnie HASPOP Cir
  tées automatiquement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/bibliotek-ecris-ton-histoire-mo
  ntereau-7a33365be4/
+CATEGORIES:Scène & Spectacles
+GEO:48.38476;2.95138
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_81279d87c1@fontainebleaulive.fr
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:La Jalousie - Tournée
+LOCATION:Le Majestic - Scène de Montereau\, MONTEREAU
+DESCRIPTION:« La Jalousie »\, pièce mythique de Sacha GUITRY\, portée p
+ ar une mise en scène élégante de Michel FAU\, des costumes et des déco
+ rs flamboyants\, rend ainsi hommage à cette figure iconique du théâtre
+ …\n\nOrganisateur : https://openagenda.com/fnac-spectacles/events/la-jal
+ ousie-tournee-5589252\n\nFiche : https://fontainebleaulive.fr/evenements/l
+ a-jalousie-tournee-montereau-81279d87c1/\n\nInformations collectées autom
+ atiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/la-jalousie-tournee-montereau-8
+ 1279d87c1/
 CATEGORIES:Scène & Spectacles
 GEO:48.38476;2.95138
 TRANSP:TRANSPARENT

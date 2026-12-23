@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_c38c38fdae@fontainebleaulive.fr
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Don du sang — Salle des Fetes\, Milly la Foret
@@ -31,7 +31,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_e5b13a67b8@fontainebleaulive.fr
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Le latin retrouvé – Médiathèque
@@ -48,8 +48,26 @@ CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_629517e324@fontainebleaulive.fr
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Balade guidée « Rocher de Milly »
+LOCATION:Massif forestier – Rocher de Milly\, Milly-la-Forêt
+DESCRIPTION:Horaires : 13h30 à 17h30\n\nTarif : Gratuit\n\nBalade guidée 
+ axée sur la géologie et la biodiversité autour du Rocher de Milly.\n\nO
+ rganisateur : https://www.aaff.fr/\n\nFiche : https://fontainebleaulive.fr
+ /evenements/balade-guidee-rocher-de-milly-milly-la-foret-629517e324/\n\nIn
+ formations collectées automatiquement : vérifiez-les auprès de l’orga
+ nisateur.
+URL:https://fontainebleaulive.fr/evenements/balade-guidee-rocher-de-milly-m
+ illy-la-foret-629517e324/
+CATEGORIES:Nature & Environnement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_240c082ac1@fontainebleaulive.fr
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Le latin retrouvé – Médiathèque
@@ -63,6 +81,25 @@ DESCRIPTION:Horaires : 10h à 12h\n\nTarif : gratuit\n\nRencontre autour de
 URL:https://fontainebleaulive.fr/evenements/le-latin-retrouve-mediatheque-m
  illy-la-foret-240c082ac1/
 CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_ab06eb9b55@fontainebleaulive.fr
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Les Arcades de l'Aqueduc (29ᵉ édition)
+LOCATION:Complexe sportif / Gymnase de Milly-la-Forêt\, Milly-la-Forêt
+DESCRIPTION:Horaires : Matinée (départs trails à 09h30 et 09h45)\n\nTari
+ f : Inscriptions en ligne sur Protiming\n\nTrails de 23 km et 13 km dans l
+ e massif du Coquibus\, randonnée guidée de 8 km et course enfants.\n\nOr
+ ganisateur : https://www.sadmilly.fr/\n\nFiche : https://fontainebleaulive
+ .fr/evenements/les-arcades-de-l-aqueduc-29-edition-milly-la-foret-ab06eb9b
+ 55/\n\nInformations collectées automatiquement : vérifiez-les auprès de
+  l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/les-arcades-de-l-aqueduc-29-edi
+ tion-milly-la-foret-ab06eb9b55/
+CATEGORIES:Sport & Outdoor
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

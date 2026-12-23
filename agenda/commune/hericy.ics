@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_e1c2544ae7@fontainebleaulive.fr
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261226
 SUMMARY:Messe de Noël
@@ -29,7 +29,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_e4bf80fd4a@fontainebleaulive.fr
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Cérémonie des vœux du Maire
@@ -45,8 +45,26 @@ CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_1c642d4192@fontainebleaulive.fr
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Barbara « Une vie en chansons »
+LOCATION:Salle de l'Orangerie\, Héricy
+DESCRIPTION:Horaires : 20:30\n\nUn spectacle musical retraçant le parcours
+  et les chansons de Barbara.\n\nOrganisateur : https://www.hericy.fr/agend
+ a/#2027-01-16-barbaraunevieenchansons\n\nFiche : https://fontainebleaulive
+ .fr/evenements/barbara-une-vie-en-chansons-hericy-1c642d4192/\n\nInformati
+ ons collectées automatiquement : vérifiez-les auprès de l’organisateu
+ r.
+URL:https://fontainebleaulive.fr/evenements/barbara-une-vie-en-chansons-her
+ icy-1c642d4192/
+CATEGORIES:Scène & Spectacles
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_c8022a3b71@fontainebleaulive.fr
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Don du sang — Salle de l'Orangerie\, Hericy

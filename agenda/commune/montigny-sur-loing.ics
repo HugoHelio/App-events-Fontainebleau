@@ -11,17 +11,34 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:EVT_862b144ed9@fontainebleaulive.fr
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Bourse aux Collectionneurs de Montigny-sur-Loing
+LOCATION:Salle municipale / Centre-ville\, Montigny-sur-Loing
+DESCRIPTION:Tarif : Entrée libre\n\nGrand rassemblement pour les passionn
+ és et collectionneurs d'objets divers.\n\nOrganisateur : https://trouveta
+ braderie.fr/\n\nFiche : https://fontainebleaulive.fr/evenements/bourse-aux
+ -collectionneurs-de-montigny-sur-loing-862b144ed9/\n\nInformations collect
+ ées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/bourse-aux-collectionneurs-de-m
+ ontigny-sur-loing-862b144ed9/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_190dc4fff9@fontainebleaulive.fr
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Vide-dressing de Montigny-sur-Loing
 LOCATION:Salle Georges Barrois\, Montigny-sur-Loing
-DESCRIPTION:Horaires : 09h00 - 17h00\n\nTarif : Gratuit\n\nVente de vêteme
- nts et accessoires d'occasion.\n\nOrganisateur : https://www.alentoor.fr/\
- n\nFiche : https://fontainebleaulive.fr/evenements/vide-dressing-de-montig
- ny-sur-loing-190dc4fff9/\n\nInformations collectées automatiquement : vé
- rifiez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : 09h00 - 17h00\n\nTarif : Accès libre\n\nVente de v
+ êtements et accessoires d'occasion.\n\nOrganisateur : https://www.alentoo
+ r.fr/\n\nFiche : https://fontainebleaulive.fr/evenements/vide-dressing-de-
+ montigny-sur-loing-190dc4fff9/\n\nInformations collectées automatiquement
+  : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/vide-dressing-de-montigny-sur-l
  oing-190dc4fff9/
 CATEGORIES:Culture & Ateliers

@@ -10,4 +10,24 @@ X-WR-CALDESC:Sport\, culture et nature autour de Fontainebleau. Mis à jour
 X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:EVT_ef24292a68@fontainebleaulive.fr
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Le Grand Noël au Château de Vaux-le-Vicomte
+LOCATION:Château de Vaux-le-Vicomte\, Maincy
+DESCRIPTION:Pour sa 21e édition\, vivez un Noël extraordinaire aux quatre
+  coins du monde. Pour la première fois\, embarquez pour un voyage féeriq
+ ue où chaque escale révèle ses propres merveilles.\n\nOrganisateur : ht
+ tp://www.vaux-le-vicomte.com/\n\nFiche : https://fontainebleaulive.fr/even
+ ements/le-grand-noel-au-chateau-de-vaux-le-vicomte-maincy-ef24292a68/\n\nI
+ nformations collectées automatiquement : vérifiez-les auprès de l’org
+ anisateur.
+URL:https://fontainebleaulive.fr/evenements/le-grand-noel-au-chateau-de-vau
+ x-le-vicomte-maincy-ef24292a68/
+CATEGORIES:Culture & Ateliers
+GEO:48.56585;2.7142
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
