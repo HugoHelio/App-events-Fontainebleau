@@ -179,6 +179,12 @@
       "reason": "Les dates de fin de l'événement diffèrent nettement (23 décembre vs 3 janvier).",
       "at": "2026-09-24"
     },
+    "ACT_003|EVT_04503825ee": {
+      "same": true,
+      "reason": "Il s'agit du même événement de Noël au château de Vaux-le-Vicomte, dont l'un des enregistrements provient d'une recherche web seule.",
+      "at": "2026-12-26",
+      "v": 2
+    },
     "ACT_003|EVT_3d99c552ab": {
       "same": false,
       "reason": "L'un décrit l'événement global de Noël tandis que l'autre est une offre spécifique de pré-ouverture.",
@@ -788,6 +794,11 @@
       "reason": "Il s'agit de la même exposition de photographies de l'église Saint-Jean-Baptiste à Nemours.",
       "at": "2026-10-04"
     },
+    "EVT_071aae67f1|EVT_8ae7324d62": {
+      "same": true,
+      "reason": "Même pièce de théâtre, même troupe, mêmes dates et lieu à Moret.",
+      "at": "2026-12-26"
+    },
     "EVT_076e0fae48|EVT_0ab982a6c4": {
       "same": true,
       "reason": "Les deux fiches décrivent la même promenade guidée organisée le 17 octobre 2026 par les AAFF au Mont Merle.",
@@ -1023,6 +1034,11 @@
       "reason": "Même atelier de latin à la médiathèque de Milly-la-Forêt à la même date et heure.",
       "at": "2026-12-04"
     },
+    "EVT_0c0e83fde4|EVT_0e400f4ba2": {
+      "same": true,
+      "reason": "Même spectacle théâtral au Théâtre municipal de Fontainebleau le 21 mars 2027 à 17h.",
+      "at": "2026-12-26"
+    },
     "EVT_0c0e83fde4|EVT_81c589d5b1": {
       "same": false,
       "reason": "L'un est un spectacle de théâtre jeune public et l'autre semble être une visite/présentation guidée.",
@@ -1199,6 +1215,11 @@
       "same": false,
       "reason": "L'un est une série de concerts au Château de Fontainebleau, l'autre un cycle de projections de films au cinéma l'Ermitage.",
       "at": "2026-10-15"
+    },
+    "EVT_0e400f4ba2|EVT_81c589d5b1": {
+      "same": true,
+      "reason": "Il s'agit du même spectacle 'Les Aventuriers de minuit' programmé le même jour à Fontainebleau.",
+      "at": "2026-12-26"
     },
     "EVT_0e4c7a2a57|EVT_c052f19193": {
       "same": true,
@@ -4506,6 +4527,11 @@
       "reason": "L'une est une visite guidée thématique et l'autre est l'exposition générale.",
       "at": "2026-12-14",
       "v": 2
+    },
+    "EVT_7114e12c9d|EVT_adbbae9ec9": {
+      "same": false,
+      "reason": "Deux stages distincts du même club le même jour (horaires et thèmes différents).",
+      "at": "2026-12-26"
     },
     "EVT_7141722f08|EVT_7b79741d7e": {
       "same": false,

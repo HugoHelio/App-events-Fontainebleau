@@ -3,11 +3,31 @@ VERSION:2.0
 PRODID:-//Fontainebleau Live//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:episy · Fontainebleau Live
+X-WR-CALNAME:Épisy · Fontainebleau Live
 X-WR-CALDESC:Sport\, culture et nature autour de Fontainebleau. Mis à jour
   automatiquement : vérifiez auprès de l’organisateur avant de vous dé
  placer.
 X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:EVT_ffdd73def9@fontainebleaulive.fr
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Enquête publique à Épisy : permanence du commissaire enquêteur 
+ le 5 janvier
+LOCATION:Mairie déléguée d’Épisy\, Épisy
+DESCRIPTION:Horaires : 9h à 12h\n\nLe commissaire enquêteur reçoit le pu
+ blic mardi 5 janvier 2027\, de 9h à 12h\, à la mairie déléguée d’É
+ pisy.\n\nOrganisateur : https://moretloingetorvanne.fr/events/enquete-publ
+ ique-a-episy-permanence-du-commissaire-enqueteur-le-5-janvier/\n\nFiche : 
+ https://fontainebleaulive.fr/evenements/enquete-publique-a-episy-permanenc
+ e-du-commissaire-enqueteur-ffdd73def9/\n\nInformations collectées automat
+ iquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/enquete-publique-a-episy-perman
+ ence-du-commissaire-enqueteur-ffdd73def9/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

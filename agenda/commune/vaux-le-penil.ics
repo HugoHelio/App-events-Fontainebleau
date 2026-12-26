@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_cc7e90d963@fontainebleaulive.fr
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Don du sang — Maison des Associations\, Vaux le Penil
@@ -31,7 +31,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_6c6998c8d3@fontainebleaulive.fr
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:La Maison Tellier a 20 ans
@@ -55,7 +55,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_4d03399cc2@fontainebleaulive.fr
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Hip-Hop Est-ce Bien Sérieux ?
@@ -73,6 +73,27 @@ DESCRIPTION:Tarif : 18\,20 €\n\nChorégraphie par Séverine Bidaud. Ce sp
  eur.
 URL:https://fontainebleaulive.fr/evenements/hip-hop-est-ce-bien-serieux-vau
  x-le-penil-4d03399cc2/
+CATEGORIES:Scène & Spectacles
+GEO:48.52794;2.68965
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_12bff92c37@fontainebleaulive.fr
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:N.Ormes - Agathe et Adrien - Tournée
+LOCATION:LA GRANGE DE LA FERME DES JEUX\, Vaux-le-Pénil
+DESCRIPTION:Tarif : 18\,20 €\n\n.N.Ormes Agathe & Adrien« N.Ormes » est
+  un spectacle de cirque à travers lequel le duo Agathe & Adrien repousse 
+ les limites et les attentes de leurs propres corps\, ainsi que des normes 
+ genrées.Le…\n\nOrganisateur : https://www.fnacspectacles.com/artist/n-o
+ rmes/n-ormes-agathe-et-adrien-tournee-3914914/\n\nFiche : https://fontaine
+ bleaulive.fr/evenements/n-ormes-agathe-et-adrien-tournee-vaux-le-penil-12b
+ ff92c37/\n\nInformations collectées automatiquement : vérifiez-les aupr
+ ès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/n-ormes-agathe-et-adrien-tourne
+ e-vaux-le-penil-12bff92c37/
 CATEGORIES:Scène & Spectacles
 GEO:48.52794;2.68965
 TRANSP:TRANSPARENT

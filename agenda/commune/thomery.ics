@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_fa55d203f8@fontainebleaulive.fr
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Rayss Bek
@@ -27,6 +27,29 @@ DESCRIPTION:En regard de l'exposition Damaskus\, de la photographe Frizzi K
 URL:https://fontainebleaulive.fr/evenements/rayss-bek-thomery-fa55d203f8/
 CATEGORIES:Scène & Spectacles
 GEO:48.41243;2.78476
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_962cc63d25@fontainebleaulive.fr
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270301
+SUMMARY:Château Rosa Bonheur : Exposition : La druidesse de la forêt de F
+ ontainebleau
+LOCATION:12 rue Rosa Bonheur Chateau Rosa Bonheur\, Thomery
+DESCRIPTION:Tarif : Plein tarif haute saison : 19\,90 euros Tarif réduit* 
+ : 14\,90 euros - de 6 ans :…\n\nLe Château de Rosa Bonheur prépare une
+  nouvelle exposition consacrée au lien profond qui unissait l’artiste 
+ à la forêt de Fontainebleau.\n\nOrganisateur : https://www.fontainebleau
+ -tourisme.com/fr/fiche/7987900/chateau-rosa-bonheur-exposition-la-druidess
+ e-de-la-foret-de-fontainebleau/\n\nFiche : https://fontainebleaulive.fr/ev
+ enements/chateau-rosa-bonheur-exposition-la-druidesse-de-la-foret-de-thome
+ ry-962cc63d25/\n\nInformations collectées automatiquement : vérifiez-les
+  auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/chateau-rosa-bonheur-exposition
+ -la-druidesse-de-la-foret-de-thomery-962cc63d25/
+CATEGORIES:Culture & Ateliers
+GEO:48.39616;2.78328
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

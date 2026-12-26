@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_1fbcf1799e@fontainebleaulive.fr
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Don du sang — Salle Marcel Pagnol\, Champagne sur Seine
@@ -25,6 +25,25 @@ DESCRIPTION:Public : 18–70 ans\n\nCollecte de don du sang de l'Établisse
  s automatiquement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/don-du-sang-salle-marcel-pagnol
  -champagne-sur-seine-1fbcf1799e/
+CATEGORIES:Culture & Ateliers
+GEO:48.39802;2.80806
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_1d7504352a@fontainebleaulive.fr
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Don du sang — Salle Marcel Pagnol\, Champagne sur Seine
+LOCATION:Salle Marcel Pagnol\, Champagne-sur-Seine
+DESCRIPTION:Public : 18–70 ans\n\nCollecte de don du sang de l'Établisse
+ ment français du sang (EFS).\n\nOrganisateur : https://openagenda.com/col
+ lectes-de-don-du-sang/events/don-du-sang-salle-marcel-pagnol-champagne-sur
+ -seine-3430512\n\nFiche : https://fontainebleaulive.fr/evenements/don-du-s
+ ang-salle-marcel-pagnol-champagne-sur-seine-1d7504352a/\n\nInformations co
+ llectées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/don-du-sang-salle-marcel-pagnol
+ -champagne-sur-seine-1d7504352a/
 CATEGORIES:Culture & Ateliers
 GEO:48.39802;2.80806
 TRANSP:TRANSPARENT

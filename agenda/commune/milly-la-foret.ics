@@ -11,8 +11,25 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:EVT_2b8e54fd4a@fontainebleaulive.fr
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Stage de Zumba – Club Mill’ Danses
+LOCATION:Milly-la-Forêt
+DESCRIPTION:Horaires : 10h30 à 12h30\n\nTarif : 10 €\n\nOrganisateur : h
+ ttps://www.milly-la-foret.fr/2026/12/25/10-01-27-stage-de-zumba-club-mill-
+ danses/\n\nFiche : https://fontainebleaulive.fr/evenements/stage-de-zumba-
+ club-mill-danses-milly-la-foret-2b8e54fd4a/\n\nInformations collectées au
+ tomatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/stage-de-zumba-club-mill-danses
+ -milly-la-foret-2b8e54fd4a/
+CATEGORIES:Sport & Outdoor
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_c38c38fdae@fontainebleaulive.fr
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Don du sang — Salle des Fetes\, Milly la Foret
@@ -31,7 +48,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_e5b13a67b8@fontainebleaulive.fr
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Le latin retrouvé – Médiathèque
@@ -45,6 +62,24 @@ DESCRIPTION:Horaires : 10h à 12h\n\nTarif : gratuit\n\nRencontre autour de
 URL:https://fontainebleaulive.fr/evenements/le-latin-retrouve-mediatheque-m
  illy-la-foret-e5b13a67b8/
 CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_882436e404@fontainebleaulive.fr
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Stage d’expression scénique – Club Mill’ Danses
+LOCATION:Milly-la-Forêt
+DESCRIPTION:Horaires : 11h à 14h30\n\nTarif : 15 € / 20 €\n\nOrganisat
+ eur : https://www.milly-la-foret.fr/2026/12/25/17-01-27-stage-dexpression-
+ scenique-club-mill-danses/\n\nFiche : https://fontainebleaulive.fr/eveneme
+ nts/stage-d-expression-scenique-club-mill-danses-milly-la-foret-882436e404
+ /\n\nInformations collectées automatiquement : vérifiez-les auprès de l
+ ’organisateur.
+URL:https://fontainebleaulive.fr/evenements/stage-d-expression-scenique-clu
+ b-mill-danses-milly-la-foret-882436e404/
+CATEGORIES:Scène & Spectacles
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -66,8 +101,45 @@ CATEGORIES:Nature & Environnement
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_7114e12c9d@fontainebleaulive.fr
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Stage chorégraphies mythiques – Claude François – Club Mill
+ ’ Danses
+LOCATION:Milly-la-Forêt
+DESCRIPTION:Horaires : 14h30 à 16h30\n\nTarif : 10 € / 15 €\n\nOrganis
+ ateur : https://www.milly-la-foret.fr/2026/12/25/24-01-27-stage-choregraph
+ ies-mythiques-claude-francois-club-mill-danses/\n\nFiche : https://fontain
+ ebleaulive.fr/evenements/stage-choregraphies-mythiques-claude-francois-clu
+ b-mill-dans-milly-la-foret-7114e12c9d/\n\nInformations collectées automat
+ iquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/stage-choregraphies-mythiques-c
+ laude-francois-club-mill-dans-milly-la-foret-7114e12c9d/
+CATEGORIES:Scène & Spectacles
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_adbbae9ec9@fontainebleaulive.fr
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Stage de Piloxing et de Zumboxing – Club Mill’ Danses
+LOCATION:Milly-la-Forêt
+DESCRIPTION:Horaires : 10h30 à 12h30\n\nTarif : 10 €\n\nOrganisateur : h
+ ttps://www.milly-la-foret.fr/2026/12/25/24-01-27-stage-de-piloxing-et-de-z
+ umboxing-club-mill-danses/\n\nFiche : https://fontainebleaulive.fr/eveneme
+ nts/stage-de-piloxing-et-de-zumboxing-club-mill-danses-milly-la-foret-adbb
+ ae9ec9/\n\nInformations collectées automatiquement : vérifiez-les auprè
+ s de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/stage-de-piloxing-et-de-zumboxi
+ ng-club-mill-danses-milly-la-foret-adbbae9ec9/
+CATEGORIES:Sport & Outdoor
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_240c082ac1@fontainebleaulive.fr
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Le latin retrouvé – Médiathèque
@@ -81,6 +153,43 @@ DESCRIPTION:Horaires : 10h à 12h\n\nTarif : gratuit\n\nRencontre autour de
 URL:https://fontainebleaulive.fr/evenements/le-latin-retrouve-mediatheque-m
  illy-la-foret-240c082ac1/
 CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_a27f640c0f@fontainebleaulive.fr
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Stage d’initiation au Heels – Club Mill’ Danses
+LOCATION:Milly-la-Forêt
+DESCRIPTION:Horaires : 10h30 à 12h30\n\nTarif : Non spécifié\n\nOrganisa
+ teur : https://www.milly-la-foret.fr/2026/12/25/31-01-27-stage-dinitiation
+ -au-heels-club-mill-danses/\n\nFiche : https://fontainebleaulive.fr/evenem
+ ents/stage-d-initiation-au-heels-club-mill-danses-milly-la-foret-a27f640c0
+ f/\n\nInformations collectées automatiquement : vérifiez-les auprès de 
+ l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/stage-d-initiation-au-heels-clu
+ b-mill-danses-milly-la-foret-a27f640c0f/
+CATEGORIES:Sport & Outdoor
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_dc3755edc4@fontainebleaulive.fr
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Don du sang — Salle des Fetes\, Milly la Foret
+LOCATION:Salle des Fetes\, Milly-la-Forêt
+DESCRIPTION:Public : 18–70 ans\n\nCollecte de don du sang de l'Établisse
+ ment français du sang (EFS).\n\nOrganisateur : https://openagenda.com/col
+ lectes-de-don-du-sang/events/don-du-sang-salle-des-fetes-milly-la-foret-46
+ 24269\n\nFiche : https://fontainebleaulive.fr/evenements/don-du-sang-salle
+ -des-fetes-milly-la-foret-dc3755edc4/\n\nInformations collectées automati
+ quement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/don-du-sang-salle-des-fetes-mil
+ ly-la-foret-dc3755edc4/
+CATEGORIES:Nature & Environnement
+GEO:48.40461;2.46755
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

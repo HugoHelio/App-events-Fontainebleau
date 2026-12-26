@@ -11,6 +11,23 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:EVT_ddd49dc97d@fontainebleaulive.fr
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Première réunion du Collectif Jeunes - Festival Jeunesse MSL
+LOCATION:Salle APROTER\, site Prugnat\, Saint-Mammès
+DESCRIPTION:Horaires : 14h à 15h30\n\nPublic : Dès 11 ans\n\nOrganisateur
+  : https://www.saint-mammes.com/collectif-jeunes/\n\nFiche : https://fonta
+ inebleaulive.fr/evenements/premiere-reunion-du-collectif-jeunes-festival-j
+ eunesse-msl-saint-mammes-ddd49dc97d/\n\nInformations collectées automatiq
+ uement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/premiere-reunion-du-collectif-j
+ eunes-festival-jeunesse-msl-saint-mammes-ddd49dc97d/
+CATEGORIES:Scène & Spectacles
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_8a43d03124@fontainebleaulive.fr
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270113
