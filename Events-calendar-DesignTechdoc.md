@@ -1829,6 +1829,7 @@ Since v2.1 the file is an object (v1/v2 wrote a bare array; both are read by the
 | 2026-12-28 | **Bilan de santé : deux fiches corrigées à la source** | « Paisible Retraite » (31/12, Thalie Théâtre) : trois séances complètes, pastille « Complet ». « Concert en famille & Marathon de fantaisies d’opéra » (28/02) : signalé absent de la saison de la Ville, il fait partie du festival Cadences Libres (fiche de l’office) ; deux horaires, 11h et 17h, et lien corrigé. Portées aussi dans `data.json`, sans attendre le scan |
 | 2026-12-28 | **Six fiches masquées** (chef de projet) | Quatre réunions administratives (deux permanences d’enquête publique et une réunion photovoltaïque à Épisy, fibre optique à Moret) : pas des sorties. Deux balades ANVL du 30/12, Gemini seul, non revues depuis octobre et non confirmées. `hidden` dans `overrides.json` : supprimer la ligne rétablit la fiche au scan suivant, si une source la donne encore |
 | 2026-12-28 | **Trail des Carriers et Cani Trophy : à Villiers-sous-Grez en 2027** (chef de projet : compléter la fiche du trail) | Les deux fiches Gemini les plaçaient à Fontainebleau. Les pages officielles (chronoteam.org) donnent Villiers-sous-Grez les 30 et 31/01, et un nouveau nom pour le trail, « Trail du Rocher Saint-Étienne ». L’ancien nom reste dans le titre : c’est lui qu’on cherche dans Google |
+| 2026-12-28 | **Ne plus perdre les pages que Google connaît ; page « Fontainebleau Outdoor Festival »** (chef de projet : « ok ») | La Search Console listait près de 500 adresses en 404. (1) Une fiche terminée dont le titre relève d'une page de saison (marchés de Noël, messes, Halloween, brame, champignons, festival) mène à cette page, qui revient chaque année (`seasonOf()`, `moveTo()`, balise `fl-redirect` = `theme:<slug>`) ; 163 anciennes fiches rétablies depuis git. Les autres fiches terminées restent en 404, sans page équivalente. (2) Une commune de la zone garde sa page quand sa liste est vide (`quietCityPage()`) : elle le dit et montre les sorties des communes à moins de 12 km ; les anciennes communes de Moret et « Vernou » mènent à la commune actuelle (`TOWN_MOVED`). Hors zone (Montereau, Flagy…) : toujours 404. (3) `/sorties/fontainebleau-outdoor-festival/` : l'organisateur n'a publié ni dates ni programme pour 2027, la page le dit et liste les deux épreuves déjà datées. (4) L'extrait Google de chaque page de vacances a ses propres mots (`ideas`) : celui de l'hiver parlait d'Halloween. |
 
 ## 8. Risks & Open Questions
 
@@ -2441,6 +2442,9 @@ Restes du chef de projet, hors ordre : déclarer les paiements des fiches comme 
     Search Console (106).
   - **RGPD** : prospection par courriel vers des adresses professionnelles, en lien avec leur
     activité, avec un moyen simple de ne plus être contacté ; aucune adresse de particulier.
+- [ ] **117. Page Fontainebleau Outdoor Festival (28/12) — à tenir à jour.** Dès que Grand Parquet
+  Endurance publie dates et programme, reprendre `intro` et `faq` du thème dans `generate-pages.js`
+  (la FAQ est datée du 28/12/2026).
 - [ ] **112. Calendrier de l'Avent de la forêt (19/11).** `/calendrier-de-l-avent/`, généré depuis
   `scripts/avent.js` : 24 cases, douze animaux (les dix du jeu, le pic vert et le lièvre), chacun
   deux jours (la devinette du jeu, puis « en hiver »), façades de cases en dessins de Noël (SVG),

@@ -629,6 +629,39 @@ function absorbedBy(html, events, byToken, today) {
   return best ? best.x : null;
 }
 
+/**
+ * 28/12: a yearly event that is over (Christmas market, Halloween, the rut) kept its Google traffic
+ * and sent it to a 404. Its address now leads to the permanent page of its season, which comes back
+ * every year. Seasonal themes only: an ended concert has no such page, it still goes. The most
+ * precise theme wins, « Noël » is the last resort. No noindex: the page defers to its target.
+ */
+const THEME_TARGET = 'theme:';
+function seasonOf(html) {
+  const target = metaContent(html, TARGET_META) || '';
+  if (target.startsWith(THEME_TARGET)) return THEMES.find((t) => t.slug === target.slice(THEME_TARGET.length)) || null;
+  let title = '';
+  try { title = (JSON.parse(metaContent(html, FACTS_META) || 'null') || {}).t || ''; } catch { /* the h1 will do */ }
+  if (!title) title = unescapeAttr((/<h1[^>]*>([^<]*)<\/h1>/.exec(html) || [])[1] || '');
+  const hits = title ? THEMES.filter((t) => !t.evergreen && inTheme(t, { title })) : [];
+  return hits.find((t) => t.slug !== 'noel') || hits[0] || null;
+}
+
+/** A bare page that sends to `to` (a path): there can be hundreds, so no layout. */
+function moveTo(to, name, target = '') {
+  return `<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(name)} | Fontainebleau Live</title>
+<link rel="canonical" href="${esc(SITE_URL + to)}">
+${target ? `<meta name="${TARGET_META}" content="${esc(target)}">\n` : ''}<meta http-equiv="refresh" content="0; url=${esc(to)}">
+</head>
+<body><p><a href="${esc(to)}">${esc(name)}</a></p></body>
+</html>
+`;
+}
+
 function redirectPage(e) {
   const target = SITE_URL + e.pagePath;
   return layout({
@@ -700,16 +733,16 @@ function townCentre(c) {
   return { lat: med(list.map((e) => Number(e.lat))), lng: med(list.map((e) => Number(e.lng))) };
 }
 
-function nearbyTowns(c, cities) {
+function nearbyTowns(c, cities, maxKm = NEARBY_KM) {
   if (c.events.length >= NEARBY_BELOW || !c.centre) return [];
   return cities.filter((o) => o !== c && o.centre)
     .map((o) => ({ c: o, km: distKm(c.centre, o.centre) }))
-    .filter((x) => x.km <= NEARBY_KM)
+    .filter((x) => x.km <= maxKm)
     .sort((a, b) => a.km - b.km || a.c.name.localeCompare(b.c.name, 'fr'))
     .slice(0, NEARBY_TOWNS);
 }
 
-function nearbyHtml(c, near) {
+function nearbyHtml(c, near, maxKm = NEARBY_KM) {
   if (!near.length) return '';
   // Outings first: a two-month exhibition would take a slot every time.
   const next = (o) => {
@@ -724,7 +757,7 @@ function nearbyHtml(c, near) {
   };
   return `
 <h2>Autour de ${esc(c.name)}</h2>
-<p>Dans les communes voisines, à moins de ${NEARBY_KM} km :</p>
+<p>Dans les communes voisines, à moins de ${maxKm} km :</p>
 ${near.map(town).join('\n')}`;
 }
 
@@ -774,6 +807,59 @@ ${proBox('commune', `Mairie, commerce, hébergement ou association à ${c.name} 
   return layout({
     title: `Que faire à ${c.name} ? Agenda des activités | Fontainebleau Live`,
     description: truncate(`${n} activité${n > 1 ? 's' : ''} à venir à ${c.name}, autour de Fontainebleau : sport, nature, culture, sorties en famille.`, 155),
+    canonical: `${SITE_URL}/${CITIES_DIR}/${c.slug}/`,
+    body,
+  }).replace('</style>', `${PARTNER_STYLE}\n${PROMO_STYLE}\n${places.length ? `${VISIT_STYLE}\n` : ''}</style>`);
+}
+
+// ─── A commune with nothing announced (28/12) ───
+// Its page used to be deleted, a 404 on an address Google held, until the next event brought it
+// back. In the zone, the page now stays: it says so, and shows what is on in the nearest communes.
+// Positions of the communes of the zone (BAN city centre, else the median of their past events):
+// only used to sort the neighbours and round a distance.
+const TOWN_AT = {
+  'avon': [48.4130, 2.7289], 'thomery': [48.4023, 2.7815], 'samoreau': [48.4218, 2.7587],
+  'vulaines-sur-seine': [48.4331, 2.7645], 'samois-sur-seine': [48.4561, 2.7535], 'bourron-marlotte': [48.3430, 2.7058],
+  'hericy': [48.4470, 2.7794], 'bois-le-roi': [48.4729, 2.6924], 'champagne-sur-seine': [48.4023, 2.8003],
+  'recloses': [48.3471, 2.6453], 'montigny-sur-loing': [48.3355, 2.7482], 'barbizon': [48.4457, 2.6077],
+  'saint-mammes': [48.3861, 2.8178], 'fontaine-le-port': [48.4848, 2.7597], 'ury': [48.3442, 2.6029],
+  'la-genevraye': [48.3207, 2.7484], 'chailly-en-biere': [48.4672, 2.6092], 'chartrettes': [48.4881, 2.7124],
+  'moret-loing-et-orvanne': [48.3566, 2.8211], 'arbonne-la-foret': [48.4110, 2.5647], 'villiers-sous-grez': [48.3205, 2.6437],
+  'vernou-la-celle-sur-seine': [48.3918, 2.8491], 'livry-sur-seine': [48.5124, 2.6917], 'acheres-la-foret': [48.3510, 2.5670],
+  'la-rochette': [48.5213, 2.6580], 'villiers-en-biere': [48.4943, 2.5992], 'fleury-en-biere': [48.4440, 2.5496],
+  'le-chatelet-en-brie': [48.5062, 2.8034], 'villecerf': [48.3274, 2.8552], 'vaux-le-penil': [48.5279, 2.6896],
+  'nonville': [48.2906, 2.7821], 'la-chapelle-la-reine': [48.3183, 2.5694], 'dammarie-les-lys': [48.5151, 2.6204],
+  'pamfou': [48.4556, 2.8281], 'la-grande-paroisse': [48.3856, 2.9244], 'perthes': [48.4839, 2.5339],
+  'villemer': [48.3036, 2.8229], 'noisy-sur-ecole': [48.3838, 2.5029], 'sivry-courtry': [48.5276, 2.7523],
+  'le-vaudoue': [48.3526, 2.5208], 'larchant': [48.2862, 2.6018], 'saint-pierre-les-nemours': [48.2653, 2.6754],
+  'nemours': [48.2667, 2.7031], 'melun': [48.5413, 2.6557], 'le-mee-sur-seine': [48.5399, 2.6341],
+  'milly-la-foret': [48.4017, 2.4583], 'courances': [48.4405, 2.4754], 'maincy': [48.5528, 2.6960],
+  'vert-saint-denis': [48.5636, 2.6157], 'blandy-les-tours': [48.5644, 2.7801], 'saint-fargeau-ponthierry': [48.5315, 2.5446],
+  'cesson': [48.5662, 2.6034],
+};
+const QUIET_KM = 12;
+// Former communes and old spellings: their page leads to the commune of today.
+const TOWN_MOVED = {
+  'moret-sur-loing': 'moret-loing-et-orvanne', 'veneux-les-sablons': 'moret-loing-et-orvanne', 'episy': 'moret-loing-et-orvanne',
+  'montarlot': 'moret-loing-et-orvanne', 'ecuelles': 'moret-loing-et-orvanne', 'vernou': 'vernou-la-celle-sur-seine',
+};
+
+function quietCityPage(c, places, near, hasFeed) {
+  const about = CITY_ABOUT[c.slug];
+  const body = `<nav class="crumbs"><a href="/">Accueil</a> › <a href="/${CITIES_DIR}/">Communes</a></nav>
+<h1>Que faire à ${esc(c.name)} ?</h1>
+<p>Aucune sortie annoncée à ${esc(c.name)} pour l’instant, dans les sources que nous lisons. La page est mise à jour chaque jour : les prochaines dates apparaîtront ici dès leur publication.</p>${near.length ? '' : `
+<p><a href="/${WEEKEND_DIR}/">Que faire ce week-end autour de Fontainebleau ?</a></p>`}${nearbyHtml(c, near, QUIET_KM)}${about ? `
+<h2>${esc(c.name)} en quelques mots</h2>
+<p>${esc(about)}</p>` : ''}${guidesHtml(c)}${visitHtml(places, `À visiter à ${c.name}`)}
+<div class="actions"><a class="btn alt" href="/">Tout l’agenda sur la carte</a> <a class="btn alt" href="/${WEEKEND_DIR}/">Ce week-end</a></div>${hasFeed ? `
+<h2>Être prévenu des prochaines sorties à ${esc(c.name)}</h2>
+<p class="note">Un abonnement : les activités s’ajouteront à votre agenda toutes seules dès qu’elles seront annoncées.</p>
+<div class="actions">${subscribeLinks(`/${AGENDA_DIR}/commune/${c.slug}.ics`)}</div>` : ''}
+${proBox('commune', `Mairie, commerce ou association à ${c.name} : vous organisez quelque chose ? Dites-le-nous, l’annonce est gratuite.`)}`;
+  return layout({
+    title: `Que faire à ${c.name} ? Agenda des activités | Fontainebleau Live`,
+    description: truncate(`Les sorties à ${c.name} et dans les communes voisines, autour de Fontainebleau : sport, nature, culture, sorties en famille. Mis à jour chaque jour.`, 155),
     canonical: `${SITE_URL}/${CITIES_DIR}/${c.slug}/`,
     body,
   }).replace('</style>', `${PARTNER_STYLE}\n${PROMO_STYLE}\n${places.length ? `${VISIT_STYLE}\n` : ''}</style>`);
@@ -1193,6 +1279,42 @@ const THEMES = [
     offEn: 'Mushroom season is mostly the autumn: outings will appear here as soon as they are announced.',
   },
   {
+    // 28/12: searched every month (« fontainebleau outdoor festival 2027 », « canicross fontainebleau »)
+    // with no page of ours. Its organiser (Grand Parquet Endurance) has announced a 2027 edition but
+    // neither dates nor programme: the page says so. Chronoteam, which takes the entries, ties the
+    // Rocher Saint-Étienne trail and the Cani Trophy to it. Update `intro`/`faq` when they publish.
+    slug: 'fontainebleau-outdoor-festival',
+    match: /\b(outdoor festival|cani ?trophy|trail du rocher saint.etienne|trail des carriers)\b/,
+    name: 'Fontainebleau Outdoor Festival',
+    icon: '🏃', short: 'Outdoor Festival', shortEn: 'Outdoor Festival',
+    cardLink: 'Fontainebleau Outdoor Festival', cardLinkEn: 'Fontainebleau Outdoor Festival',
+    title: (y) => `Fontainebleau Outdoor Festival ${y} : trail, canicross, dates`,
+    h1: (y) => `Fontainebleau Outdoor Festival ${y}`,
+    desc: (y) => `Fontainebleau Outdoor Festival ${y} : ce qui est annoncé. Trail du Rocher Saint-Étienne et Cani Trophy à Villiers-sous-Grez, dates et inscriptions.`,
+    intro: 'Trail, canicross et sport nature : le Fontainebleau Outdoor Festival est organisé par l’association Grand Parquet Endurance. Après les incendies de l’été 2026 en forêt, l’édition 2027 change de site et de parcours. Voici les courses déjà ouvertes, et ce qui reste à annoncer.',
+    off: 'Aucune course annoncée pour l’instant : les prochaines dates apparaîtront ici dès leur publication par les organisateurs.',
+    links: [
+      ['La page officielle de l’édition 2027 (Grand Parquet Endurance)', 'https://grandparquetendurance.com/index.php/fontainebleau-outdoor-festival-2027/', 'The official page of the 2027 edition (in French)'],
+      ['Inscriptions au Trail du Rocher Saint-Étienne (Chronoteam)', 'https://www.chronoteam.org/trail-du-rocher-saint-etienne-2027/', 'Entries for the Rocher Saint-Étienne trail (in French)'],
+      ['Inscriptions au Cani Trophy Villiers (Chronoteam)', 'https://www.chronoteam.org/cani-trophy-villiers-2027/', 'Entries for the Cani Trophy Villiers (in French)'],
+    ],
+    nameEn: 'Fontainebleau Outdoor Festival',
+    titleEn: (y) => `Fontainebleau Outdoor Festival ${y}: trail running, canicross, dates`,
+    h1En: (y) => `Fontainebleau Outdoor Festival ${y}`,
+    introEn: 'Trail running, canicross and nature sports: the Fontainebleau Outdoor Festival is organised by the Grand Parquet Endurance association. After the forest fires of summer 2026, the 2027 edition moves to a new site with new courses. Here are the races already open, and what is still to be announced.',
+    offEn: 'No race announced yet: the next dates will appear here as soon as the organisers publish them.',
+    faq: [
+      ['Quelles sont les dates du Fontainebleau Outdoor Festival 2027 ?', 'Au 28 décembre 2026, la page officielle ne donnait encore ni dates ni programme : elle annonçait un nouveau site, de nouveaux parcours et des démarches en cours. Deux épreuves ont en revanche une date et des inscriptions ouvertes chez Chronoteam : le Trail du Rocher Saint-Étienne, le samedi 30 janvier 2027, et le Cani Trophy Villiers, les 30 et 31 janvier 2027, à Villiers-sous-Grez.'],
+      ['Où faire du canicross près de Fontainebleau en 2027 ?', 'Au Cani Trophy de Villiers-sous-Grez, les 30 et 31 janvier 2027 : canicross, cani-VTT, canipédicycle et canimarche, avec des courses pour les enfants le dimanche.'],
+      ['Le Trail des Carriers a-t-il encore lieu ?', 'Il est remplacé en 2027 par le Trail du Rocher Saint-Étienne, au départ de Villiers-sous-Grez : 16 km ou 10 km, et des courses pour les jeunes. Les inscriptions ferment le 22 janvier.'],
+    ],
+    faqEn: [
+      ['When is the Fontainebleau Outdoor Festival 2027?', 'As of 28 December 2026 the official page gave neither dates nor programme: it announced a new site, new courses and paperwork under way. Two events do have a date and open entries at Chronoteam: the Rocher Saint-Étienne trail on Saturday 30 January 2027, and the Cani Trophy Villiers on 30 and 31 January 2027, in Villiers-sous-Grez.'],
+      ['Where to do canicross near Fontainebleau in 2027?', 'At the Cani Trophy in Villiers-sous-Grez, on 30 and 31 January 2027: canicross, bikejoring, dog scootering and dog walking, with children’s races on the Sunday.'],
+      ['Is the Trail des Carriers still on?', 'In 2027 it is replaced by the Rocher Saint-Étienne trail, starting from Villiers-sous-Grez: 16 km or 10 km, plus races for young people. Entries close on 22 January.'],
+    ],
+  },
+  {
     slug: 'halloween',
     match: /\bhalloween\b/,
     name: 'Halloween',
@@ -1301,6 +1423,7 @@ const FAMILY_MAX = 8;
 const HOLIDAYS = [
   {
     slug: 'vacances-toussaint',
+    ideas: 'balades en forêt, spectacles, ateliers, Halloween',   // in the snippet Google shows
     name: 'Vacances de la Toussaint',
     // Same dates for every zone at Toussaint.
     periods: [{ from: '2026-10-17', to: '2026-11-02' }],
@@ -1326,6 +1449,7 @@ const HOLIDAYS = [
     // Added 17/11 (item 81). Dates by DATE, not title: it does not repeat /sorties/noel/, which
     // gathers what says "Noël" whenever it happens; this one is everything on during the holidays.
     slug: 'vacances-noel',
+    ideas: 'marchés de Noël, spectacles, châteaux, ateliers pour enfants',   // in the snippet Google shows
     name: 'Vacances de Noël',
     // Same dates for every zone at Christmas: from Saturday 19/12/2026, back to school 04/01/2027.
     periods: [{ from: '2026-12-19', to: '2027-01-04' }],
@@ -1351,6 +1475,7 @@ const HOLIDAYS = [
     // Added 21/12 (project lead's dates). Fontainebleau is in zone C (académie de Créteil): from
     // Saturday 06/02/2027, back to school Monday 22/02/2027.
     slug: 'vacances-hiver',
+    ideas: 'spectacles, ateliers, expositions, balades en forêt',   // in the snippet Google shows
     name: 'Vacances d’hiver',
     periods: [{ from: '2027-02-06', to: '2027-02-22' }],
     title: (y) => `Que faire pendant les vacances d’hiver ${y} autour de Fontainebleau ?`,
@@ -1600,7 +1725,9 @@ function themePage(t, events, today, allEvents = []) {
 <p${en(esc(t.introEn))}>${esc(t.intro)}</p>
 ${t.kids ? `${gamePromo()}\n${kidsPromo()}\n` : ''}${strip}${n ? `<p class="note"${en(`${enPl(n, 'upcoming date')}, soonest first.`)}>${n} date${n > 1 ? 's' : ''} à venir, de la plus proche à la plus lointaine.</p>
 ${t.sections ? sectionList(t, events) : hereList(t, events, today)}` : `<p${en(esc(t.offEn))}>${esc(t.off)}</p>`}
-${t.gift && giftSeason(today) && giftShows(allEvents, today).length ? `<p><a href="/${THEMES_DIR}/${GIFT_SLUG}/"${en(`🎁 Christmas gift ideas ${giftYear(today)}: shows to give`)}>🎁 Idées de cadeaux de Noël ${giftYear(today)} : des spectacles à offrir</a></p>\n` : ''}${also.map((a) => `<p><a href="/${THEMES_DIR}/${a.slug}/"${en(esc(a.h1En(year).endsWith('?') ? `${a.h1En(year)} All dates` : `${a.h1En(year)}: all dates`))}>${esc(allDates(a.h1(year)))}</a></p>\n`).join('')}${related ? `<p><a href="/${THEMES_DIR}/${related.slug}/"${en(`${esc(related.nameEn)} ${relYear}: all outings`)}>${esc(related.name)} ${relYear} : toutes les sorties</a></p>\n` : ''}${faqHtml([...lead.fr, ...(t.faq || [])], [...lead.en, ...(t.faqEn || [])])}
+${t.links ? `<h2${en('Official pages')}>Pages officielles</h2>
+<ul>${t.links.map(([label, url, labelEn]) => `<li><a href="${esc(url)}" rel="noopener" target="_blank"${en(esc(labelEn))}>${esc(label)}</a></li>`).join('')}</ul>
+` : ''}${t.gift && giftSeason(today) && giftShows(allEvents, today).length ? `<p><a href="/${THEMES_DIR}/${GIFT_SLUG}/"${en(`🎁 Christmas gift ideas ${giftYear(today)}: shows to give`)}>🎁 Idées de cadeaux de Noël ${giftYear(today)} : des spectacles à offrir</a></p>\n` : ''}${also.map((a) => `<p><a href="/${THEMES_DIR}/${a.slug}/"${en(esc(a.h1En(year).endsWith('?') ? `${a.h1En(year)} All dates` : `${a.h1En(year)}: all dates`))}>${esc(allDates(a.h1(year)))}</a></p>\n`).join('')}${related ? `<p><a href="/${THEMES_DIR}/${related.slug}/"${en(`${esc(related.nameEn)} ${relYear}: all outings`)}>${esc(related.name)} ${relYear} : toutes les sorties</a></p>\n` : ''}${faqHtml([...lead.fr, ...(t.faq || [])], [...lead.en, ...(t.faqEn || [])])}
 ${t.kids ? guidesPromo(GUIDES, ['Les balades en famille', 'Family walks']).replace(kidsPromo(), '').replace(gamePromo(), '') : ''}${t.promo ? `<p class="av-link"><a href="/${AVENT_DIR}/"${en(`🎄 The forest Advent calendar ${year}: one door a day for the children`)}>🎄 Le calendrier de l’Avent ${year} de la forêt : une case par jour pour les enfants</a></p>
 ${guidesPromo(GUIDES, t.promo)}
 ` : ''}<div class="actions"><a class="btn alt" href="/"${en('Full agenda on the map')}>Tout l’agenda sur la carte</a> <a class="btn alt" href="/${WEEKEND_DIR}/"${en('This weekend')}>Ce week-end</a></div>${strip ? `\n<script>\n${CAROUSEL_SCRIPT}\n</script>` : ''}`;
@@ -1900,7 +2027,7 @@ ${FILTER_SCRIPT}${strip ? `\n${CAROUSEL_SCRIPT}` : ''}
 
   return layout({
     title: `${h.title(year)} | Fontainebleau Live`,
-    description: truncate(p.over ? h.off(year) : `${first(`Du ${shortDate(p.from).replace(/^\S+ /, '')} au ${shortDate(p.to).replace(/^\S+ /, '')}`)} ${year} : ${n ? `${n} sorties` : 'les sorties'} à Fontainebleau et alentour — balades en forêt, spectacles, ateliers, Halloween. Mis à jour chaque jour.`, 155),
+    description: truncate(p.over ? h.off(year) : `${first(`Du ${shortDate(p.from).replace(/^\S+ /, '')} au ${shortDate(p.to).replace(/^\S+ /, '')}`)} ${year}, ${n ? `${n} sorties` : 'les sorties'} à Fontainebleau et alentour : ${h.ideas}. Mis à jour chaque jour.`, 155),
     canonical: `${SITE_URL}/${THEMES_DIR}/${h.slug}/`,
     body,
     titleEn: `${h.titleEn(year)} | Fontainebleau Live`,
@@ -2514,14 +2641,15 @@ ${shareScript(`${SITE_URL}/${TODAY_DIR}/`, 'Que faire aujourd’hui autour de Fo
 // have a page, so the title does not change with every scan.
 const HUB_TOWNS = [['barbizon', 'Barbizon'], ['samois-sur-seine', 'Samois'], ['moret-loing-et-orvanne', 'Moret'], ['thomery', 'Thomery'], ['nemours', 'Nemours']];
 
-function citiesIndex(cities, events, today) {
+function citiesIndex(cities, events, today, quiet = []) {
   // Only the hubs with something to come; the past ones stay reachable from /sorties/.
   const seasonal = seasonalHubs(events, today).filter((x) => x.live).map((t) => `<a href="/${THEMES_DIR}/${t.slug}/">${esc(t.name)}</a>`).join(' · ') || `<a href="/${THEMES_DIR}/">Toutes les sorties de saison</a>`;
   const towns = HUB_TOWNS.filter(([slug]) => cities.some((c) => c.slug === slug)).slice(0, 3).map(([, name]) => name);
   const body = `<nav class="crumbs"><a href="/">Accueil</a></nav>
 <h1>Les sorties commune par commune autour de Fontainebleau</h1>
 <p>Les activités à venir dans les ${cities.length} communes où quelque chose est annoncé. Pour tout voir d’un coup sur une carte et un calendrier : <a href="/">l’agenda complet de Fontainebleau et ses environs</a>.</p>
-<ul class="list">${cities.map((c) => `<li><a href="/${CITIES_DIR}/${c.slug}/">${esc(c.name)}</a><small>${c.events.length} activité${c.events.length > 1 ? 's' : ''} à venir</small></li>`).join('')}</ul>
+<ul class="list">${cities.map((c) => `<li><a href="/${CITIES_DIR}/${c.slug}/">${esc(c.name)}</a><small>${c.events.length} activité${c.events.length > 1 ? 's' : ''} à venir</small></li>`).join('')}</ul>${quiet.length ? `
+<p class="note">Rien d’annoncé pour l’instant, mais des sorties tout près : ${quiet.map((c) => `<a href="/${CITIES_DIR}/${c.slug}/">${esc(c.name)}</a>`).join(' · ')}</p>` : ''}
 <h2>Aujourd’hui et ce week-end</h2>
 <p><a href="/${TODAY_DIR}/">Que faire aujourd’hui autour de Fontainebleau ?</a></p>
 <p><a href="/${WEEKEND_DIR}/">Que faire ce week-end autour de Fontainebleau ?</a></p>
@@ -3572,7 +3700,7 @@ function subscribeLinks(feedPath) {
 <a class="btn alt" href="${esc(webcal)}">Apple / Outlook</a>`;
 }
 
-function build(payload, { today, existingEventDirs = [], existingFeeds = [], registry = [], places = [], withdrawn = [], readPage = readSitePage }) {
+function build(payload, { today, existingEventDirs = [], existingFeeds = [], registry = [], places = [], withdrawn = [], existingCityDirs = [], zoneTowns = [], readPage = readSitePage }) {
   const list = Array.isArray(payload) ? payload : (payload && Array.isArray(payload.events) ? payload.events : null);
   if (!list) throw new Error('data.json: no event list');
   const generatedAt = !Array.isArray(payload) && payload.generatedAt;
@@ -3603,7 +3731,18 @@ function build(payload, { today, existingEventDirs = [], existingFeeds = [], reg
   }
   // A commune page lists what is coming: a monument shows there if it opens in the next 30 days.
   for (const c of cities) files.set(`${CITIES_DIR}/${c.slug}/index.html`, cityPage(c, placesOpen(places, today, addDays(today, 30), c.name), nearbyTowns(c, cities)));
-  files.set(`${CITIES_DIR}/index.html`, citiesIndex(cities, events, today));
+  // A commune of the zone that had a page keeps it when its list is empty.
+  const quiet = zoneTowns.map((name) => ({ name, slug: slugify(name, 50), events: [] }))
+    .filter((c) => existingCityDirs.includes(c.slug) && !byCity.has(c.slug))
+    .map((c) => ({ ...c, centre: TOWN_AT[c.slug] ? { lat: TOWN_AT[c.slug][0], lng: TOWN_AT[c.slug][1] } : null }));
+  for (const c of quiet) {
+    files.set(`${CITIES_DIR}/${c.slug}/index.html`, quietCityPage(c, placesOpen(places, today, addDays(today, 30), c.name), nearbyTowns(c, cities, QUIET_KM), existingFeeds.includes(`${AGENDA_DIR}/commune/${c.slug}.ics`)));
+  }
+  for (const [old, slug] of Object.entries(TOWN_MOVED)) {
+    const to = [...cities, ...quiet].find((c) => c.slug === slug);
+    if (to && existingCityDirs.includes(old) && !byCity.has(old)) files.set(`${CITIES_DIR}/${old}/index.html`, moveTo(`/${CITIES_DIR}/${slug}/`, `Que faire à ${to.name} ?`));
+  }
+  files.set(`${CITIES_DIR}/index.html`, citiesIndex(cities, events, today, quiet));
   files.set(`${WEEKEND_DIR}/index.html`, weekendPage(events, today, places));
   files.set(`${TODAY_DIR}/index.html`, todayPage(events, today));
   // Always written, even empty: the address is the point (see THEMES).
@@ -3630,7 +3769,7 @@ function build(payload, { today, existingEventDirs = [], existingFeeds = [], reg
   const jeuVer = jeuVersion(jeuPrev);
   files.set(`${JEU_DIR}/version.json`, JSON.stringify(jeuVer, null, 2) + '\n');
   files.set(`${JEU_DIR}/index.html`, jeuPage({ events, today, helpers: { addDays, spanDays }, analytics: analyticsTags(), siteUrl: SITE_URL, feedback: FEEDBACK_FORM, version: jeuVer }));
-  files.set('sitemap.xml', sitemap(cities, events, generatedAt ? parisToday(new Date(generatedAt)) : null));
+  files.set('sitemap.xml', sitemap([...cities, ...quiet], events, generatedAt ? parisToday(new Date(generatedAt)) : null));
   const feeds = buildFeeds(events, existingFeeds);
   for (const [rel, content] of feeds.files) files.set(rel, content);
 
@@ -3646,6 +3785,7 @@ function build(payload, { today, existingEventDirs = [], existingFeeds = [], reg
   // than break a link Google already holds. Anything else is over or withdrawn: removed.
   const remove = [];
   let absorbed = 0;
+  let seasonal = 0;
   for (const dir of existingEventDirs) {
     if (liveDirs.has(dir)) continue;
     let live = byToken.get(tokenOfDir(dir));
@@ -3653,11 +3793,15 @@ function build(payload, { today, existingEventDirs = [], existingFeeds = [], reg
       live = absorbedBy(readPage(`${EVENTS_DIR}/${dir}/index.html`), events, byToken, today);
       if (live) absorbed++;
     }
+    const season = live ? null : seasonOf(readPage(`${EVENTS_DIR}/${dir}/index.html`));
     if (live) files.set(`${EVENTS_DIR}/${dir}/index.html`, redirectPage(live));
-    else remove.push(`${EVENTS_DIR}/${dir}`);
+    else if (season) {
+      files.set(`${EVENTS_DIR}/${dir}/index.html`, moveTo(`/${THEMES_DIR}/${season.slug}/`, season.name, THEME_TARGET + season.slug));
+      seasonal++;
+    } else remove.push(`${EVENTS_DIR}/${dir}`);
   }
 
-  return { files, remove, homePicks: homePicks(events, today), homeSeasons: homeSeasons(events, today), stats: { events: events.length, cities: cities.length, absorbed, ...feeds.stats } };
+  return { files, remove, homePicks: homePicks(events, today), homeSeasons: homeSeasons(events, today), stats: { events: events.length, cities: cities.length, absorbed, seasonal, quiet: quiet.length, ...feeds.stats } };
 }
 
 function readSitePage(rel) {
@@ -3685,13 +3829,19 @@ function readRegistry() {
   }
 }
 
+/** The communes of the zone. Required here: fetch-events.js itself loads this file. */
+function zoneTownNames() {
+  const { COMMUNE_TABLE, inZone } = require('./fetch-events');
+  return COMMUNE_TABLE.map((c) => c[0]).filter(inZone);
+}
+
 function main() {
   const payload = JSON.parse(fs.readFileSync(path.join(ROOT, 'data.json'), 'utf8'));
   const existingFeeds = ['categorie', 'commune'].flatMap((d) => {
     const dir = path.join(ROOT, AGENDA_DIR, d);
     return fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith('.ics')).map((f) => `${AGENDA_DIR}/${d}/${f}`) : [];
   });
-  const { files, remove, homePicks: picks, homeSeasons: seasons, stats } = build(payload, { today: parisToday(), existingEventDirs: listDirs(EVENTS_DIR), existingFeeds, registry: readRegistry(), places: loadPlaces(), withdrawn: withdrawnList(readOverrides()) });
+  const { files, remove, homePicks: picks, homeSeasons: seasons, stats } = build(payload, { today: parisToday(), existingEventDirs: listDirs(EVENTS_DIR), existingFeeds, registry: readRegistry(), places: loadPlaces(), withdrawn: withdrawnList(readOverrides()), existingCityDirs: listDirs(CITIES_DIR), zoneTowns: zoneTownNames() });
 
   // The one hand-written file the generator touches, and only between its markers (item 86).
   const indexFile = path.join(ROOT, 'index.html');
@@ -3699,7 +3849,7 @@ function main() {
   if (home) files.set('index.html', home);
   else console.warn('generate-pages: marqueurs home-picks absents de index.html, suggestions de l’accueil non écrites');
 
-  // Communes with nothing left are dropped too.
+  // Communes out of the zone with nothing left are dropped too.
   const liveCityDirs = new Set([...files.keys()].filter((f) => f.startsWith(`${CITIES_DIR}/`)).map((f) => f.split('/')[1]));
   for (const d of listDirs(CITIES_DIR)) if (!liveCityDirs.has(d)) remove.push(`${CITIES_DIR}/${d}`);
 
@@ -3719,7 +3869,7 @@ function main() {
   }
   for (const rel of remove) fs.rmSync(path.join(ROOT, rel), { recursive: true, force: true });
 
-  const line = `generate-pages: ${stats.events} événement(s), ${stats.cities} commune(s), ${picks.length} suggestion(s) sur l’accueil · agendas : ${stats.feedEvents} événement(s), ${stats.longLeftOut} de plus de ${FEED_MAX_DAYS} jours écarté(s) · ${written} fichier(s) écrit(s), ${remove.length} dossier(s) supprimé(s)${stats.absorbed ? `, ${stats.absorbed} redirigé(s) vers la fiche qui les a reprises` : ''}`;
+  const line = `generate-pages: ${stats.events} événement(s), ${stats.cities} commune(s), ${picks.length} suggestion(s) sur l’accueil · ${stats.quiet} commune(s) sans sortie, ${stats.seasonal} ancienne(s) fiche(s) vers une page de saison · agendas : ${stats.feedEvents} événement(s), ${stats.longLeftOut} de plus de ${FEED_MAX_DAYS} jours écarté(s) · ${written} fichier(s) écrit(s), ${remove.length} dossier(s) supprimé(s)${stats.absorbed ? `, ${stats.absorbed} redirigé(s) vers la fiche qui les a reprises` : ''}`;
   console.log(line);
   if (process.env.GITHUB_STEP_SUMMARY) {
     try { fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `\n### 📄 Pages statiques\n\n${line}\n`); } catch { /* non-fatal */ }
