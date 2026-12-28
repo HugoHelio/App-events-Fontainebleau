@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fontainebleau Live//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Villiers-sous-Grez · Fontainebleau Live
+X-WR-CALDESC:Sport\, culture et nature autour de Fontainebleau. Mis à jour
+  automatiquement : vérifiez auprès de l’organisateur avant de vous dé
+ placer.
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:EVT_be58c3ac92@fontainebleaulive.fr
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:Cani Trophy Villiers 2027
+LOCATION:Foyer rural et stade municipal\, Villiers-sous-Grez
+DESCRIPTION:Horaires : Samedi : canicross à 10h\, cani-VTT à 11h \; diman
+ che : épreuves de 9h à 14h45\n\nDeux jours de sports canins : canicross\
+ , cani-VTT\, canipédicycle et canimarche\, avec des courses pour les enfa
+ nts le dimanche. Samedi au foyer rural\, dimanche au stade municipal.\n\nO
+ rganisateur : https://www.chronoteam.org/cani-trophy-villiers-2027/\n\nFic
+ he : https://fontainebleaulive.fr/evenements/cani-trophy-villiers-2027-vil
+ liers-sous-grez-be58c3ac92/\n\nInformations collectées automatiquement : 
+ vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/cani-trophy-villiers-2027-villi
+ ers-sous-grez-be58c3ac92/
+CATEGORIES:Sport & Outdoor
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_d042b64d77@fontainebleaulive.fr
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Trail du Rocher Saint-Étienne (ex-Trail des Carriers)
+LOCATION:Foyer rural Jean-Louis Garban\, Villiers-sous-Grez
+DESCRIPTION:Horaires : 16 km à 15h\, 10 km à 15h20 \; courses des jeunes 
+ à partir de 12h45\n\nTarif : 16 km : 17 € \; 10 km : 12 € \; jeunes :
+  5 € (700 m gratuit)\n\nTrail nature de 16 km (360 m de dénivelé) et 1
+ 0 km (215 m)\, avec quatre courses pour les jeunes. 300 coureurs au plus s
+ ur les courses adultes\, inscription en ligne avant le 22 janvier. La cour
+ se remplace le Trail des Carriers\, qui partait du Grand Parquet à Fontai
+ nebleau.\n\nOrganisateur : https://www.chronoteam.org/trail-du-rocher-sain
+ t-etienne-2027/\n\nFiche : https://fontainebleaulive.fr/evenements/trail-d
+ u-rocher-saint-etienne-ex-trail-des-carriers-villiers-sous-grez-d042b64d77
+ /\n\nInformations collectées automatiquement : vérifiez-les auprès de l
+ ’organisateur.
+URL:https://fontainebleaulive.fr/evenements/trail-du-rocher-saint-etienne-e
+ x-trail-des-carriers-villiers-sous-grez-d042b64d77/
+CATEGORIES:Sport & Outdoor
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
