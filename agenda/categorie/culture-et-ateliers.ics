@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_73de22621f@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Atelier aquarelle botanique "Au gui l'an neuf"
@@ -30,18 +30,37 @@ CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_7d3b1f5bd9@fontainebleaulive.fr
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Braderie solidaire
+LOCATION:CAC\, 2 rue du Clos Blanchet\, Moret-Loing-et-Orvanne
+DESCRIPTION:Horaires : 14h à 18h\n\nBraderie caritative ouverte au public.
+ \n\nOrganisateur : https://www.ccmsl.fr/actu-et-agendas/agenda.html#2026-1
+ 2-30-braderiesolidaire\n\nFiche : https://fontainebleaulive.fr/evenements/
+ braderie-solidaire-moret-loing-et-orvanne-7d3b1f5bd9/\n\nInformations coll
+ ectées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/braderie-solidaire-moret-loing-
+ et-orvanne-7d3b1f5bd9/
+CATEGORIES:Culture & Ateliers
+GEO:48.37221;2.81435
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_1fbcf1799e@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Don du sang — Salle Marcel Pagnol\, Champagne sur Seine
 LOCATION:Salle Marcel Pagnol\, Champagne-sur-Seine
-DESCRIPTION:Public : 18–70 ans\n\nCollecte de don du sang de l'Établisse
- ment français du sang (EFS).\n\nOrganisateur : https://openagenda.com/col
- lectes-de-don-du-sang/events/don-du-sang-salle-marcel-pagnol-champagne-sur
- -seine\n\nFiche : https://fontainebleaulive.fr/evenements/don-du-sang-sall
- e-marcel-pagnol-champagne-sur-seine-1fbcf1799e/\n\nInformations collectée
- s automatiquement : vérifiez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : 15h à 19h30\n\nPublic : 18–70 ans\n\nCollecte de 
+ don du sang de l'Établissement français du sang (EFS).\n\nOrganisateur :
+  https://openagenda.com/collectes-de-don-du-sang/events/don-du-sang-salle-
+ marcel-pagnol-champagne-sur-seine\n\nFiche : https://fontainebleaulive.fr/
+ evenements/don-du-sang-salle-marcel-pagnol-champagne-sur-seine-1fbcf1799e/
+ \n\nInformations collectées automatiquement : vérifiez-les auprès de l
+ ’organisateur.
 URL:https://fontainebleaulive.fr/evenements/don-du-sang-salle-marcel-pagnol
  -champagne-sur-seine-1fbcf1799e/
 CATEGORIES:Culture & Ateliers
@@ -50,7 +69,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_1077e57a94@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Marché Saint-Louis
@@ -71,7 +90,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_f9924eb467@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Château de Fontainebleau - Billet d'Entrée
@@ -94,7 +113,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_f1a9b77e3d@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Art Urbain & workshops tous les 1er et 3eme samedis du mois
@@ -114,7 +133,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_ef24292a68@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Le Grand Noël au Château de Vaux-le-Vicomte
@@ -134,7 +153,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_6b0068027f@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Don du sang — La Scene du Loing\, Nemours
@@ -153,7 +172,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_129f36cd9f@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:CÉRÉMONIE DES VOEUX DU MAIRE AUX BELLIFONTAINS
@@ -194,7 +213,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_e4bf80fd4a@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Cérémonie des vœux du Maire
@@ -211,7 +230,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_deb775a28f@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Vœux du Maire à la population
@@ -231,7 +250,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_cc7e90d963@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Don du sang — Maison des Associations\, Vaux le Penil
@@ -268,7 +287,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_f970d6e89c@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:VISITE DE QUARTIER PROVENCEAUX
@@ -287,7 +306,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_5978341773@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Visites guidées du musée
@@ -306,7 +325,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_af22905a22@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Voeux du Maire
@@ -323,7 +342,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_9f5e0c6168@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Conférence : "Le peintre Cesare Detti (1847-1914) et Bourron -Marl
@@ -342,8 +361,27 @@ CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_5524f4e8ce@fontainebleaulive.fr
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Conférence " Rencontrer "
+LOCATION:Maison des Associations\, 25 Ter rue du Port\, Moret-Loing-et-Orva
+ nne
+DESCRIPTION:Horaires : 16h\n\nConférence thématique intitulée Rencontrer
+ .\n\nOrganisateur : https://www.ccmsl.fr/actu-et-agendas/agenda.html#2027-
+ 01-10-conferencerencontrer\n\nFiche : https://fontainebleaulive.fr/eveneme
+ nts/conference-rencontrer-moret-loing-et-orvanne-5524f4e8ce/\n\nInformatio
+ ns collectées automatiquement : vérifiez-les auprès de l’organisateur
+ .
+URL:https://fontainebleaulive.fr/evenements/conference-rencontrer-moret-loi
+ ng-et-orvanne-5524f4e8ce/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_a1344a4c74@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:CONVERSATIONS AVEC L'HISTOIRE : APÉRO-CAUSERIE
@@ -363,7 +401,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_74f2821824@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Don du sang — Hotel de Ville\, Fontainebleau
@@ -420,7 +458,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_441e3d6b6b@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Atelier MaPrimeAdapt'
@@ -438,8 +476,28 @@ CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_900ec809be@fontainebleaulive.fr
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Cercle des parents à la Maison de l'Enfance
+LOCATION:Maison de l'Enfance\, 6 rue Anne-Marie Javouhey\, Fontainebleau
+DESCRIPTION:Horaires : 10h à 11h30\n\nAtelier de rencontre et d'échange s
+ écurisé pour les parents et futurs parents d'enfants de 0 à 3 ans.\n\nO
+ rganisateur : https://www.fontainebleau.fr/index.php?id=133&no_cache=1&L=0
+ &tx_news_pi1%5Bnews%5D=6060&cHash=ba6a2cd2c7514b9366ccd33153db6c58\n\nFich
+ e : https://fontainebleaulive.fr/evenements/cercle-des-parents-a-la-maison
+ -de-l-enfance-fontainebleau-900ec809be/\n\nInformations collectées automa
+ tiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/cercle-des-parents-a-la-maison-
+ de-l-enfance-fontainebleau-900ec809be/
+CATEGORIES:Culture & Ateliers
+GEO:48.41262;2.7004
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_e5b13a67b8@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Le latin retrouvé – Médiathèque
@@ -457,7 +515,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_6d309d70b5@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Visite guidée de l'Ecole Militaire d'Equitation
@@ -472,6 +530,25 @@ DESCRIPTION:Tarif : Tarif: - adulte: 16 € - enfants (6-12 ans): 10€.\n\
 URL:https://fontainebleaulive.fr/evenements/visite-guidee-de-l-ecole-milita
  ire-d-equitation-fontainebleau-6d309d70b5/
 CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_1cbd96da27@fontainebleaulive.fr
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Après-midi Jeux & Galette des Rois
+LOCATION:Foyer polyvalent\, 16 rue des Joncs\, Moret-Loing-et-Orvanne
+DESCRIPTION:Horaires : 14h\n\nAprès-midi ludique autour des jeux suivie d'
+ une dégustation de la galette des rois.\n\nOrganisateur : https://www.ccm
+ sl.fr/actu-et-agendas/agenda.html#2027-01-17-apresmidijeuxgalettedesrois\n
+ \nFiche : https://fontainebleaulive.fr/evenements/apres-midi-jeux-et-galet
+ te-des-rois-moret-loing-et-orvanne-1cbd96da27/\n\nInformations collectées
+  automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/apres-midi-jeux-et-galette-des-
+ rois-moret-loing-et-orvanne-1cbd96da27/
+CATEGORIES:Culture & Ateliers
+GEO:48.349;2.85177
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -511,8 +588,45 @@ CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_24d7390b35@fontainebleaulive.fr
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Prenez de l'élan
+LOCATION:2 Rue Grande\, Saint-Mammès
+DESCRIPTION:Horaires : 10h à 12h\n\nÉvénement de rencontre ou d'échange
+  local.\n\nOrganisateur : https://www.ccmsl.fr/actu-et-agendas/agenda.html
+ #2027-01-19-prenezdelelan\n\nFiche : https://fontainebleaulive.fr/evenemen
+ ts/prenez-de-l-elan-saint-mammes-24d7390b35/\n\nInformations collectées a
+ utomatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/prenez-de-l-elan-saint-mammes-2
+ 4d7390b35/
+CATEGORIES:Culture & Ateliers
+GEO:48.38866;2.80824
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_03543259e4@fontainebleaulive.fr
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:En attendant l'ortho\, je fais quoi ?
+LOCATION:Médiathèque Sarah Bernhardt\, 5 rue Claude Bernard\, Moret-Loing
+ -et-Orvanne
+DESCRIPTION:Horaires : 17h à 19h\n\nAteliers d'accompagnement pour les fam
+ illes en attente de prise en charge orthophonique.\n\nOrganisateur : https
+ ://www.ccmsl.fr/actu-et-agendas/agenda.html#2027-01-20-enattendantlorthoje
+ faisquoi\n\nFiche : https://fontainebleaulive.fr/evenements/en-attendant-l
+ -ortho-je-fais-quoi-moret-loing-et-orvanne-03543259e4/\n\nInformations col
+ lectées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/en-attendant-l-ortho-je-fais-qu
+ oi-moret-loing-et-orvanne-03543259e4/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_fb2c39233f@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Conférence de l'INSEAD : "La finance et son impact sur le climat :
@@ -554,7 +668,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_ffe3f9ee44@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Don du sang — Salle Robillard\, Le Chatelet en Brie
@@ -573,7 +687,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_d1eeb3658b@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:La Nuit de la Lecture à Avon
@@ -591,7 +705,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_8cccbf91a6@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270125
 SUMMARY:Nuit de la lecture
@@ -648,7 +762,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_2211400d58@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Don du sang — Salle Marcel Paul\, Bois le Roi
@@ -667,7 +781,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_f9ef869b0c@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Don du sang — Salle Roland Dagnaud\, Moret-Loing-Et-Orvanne
@@ -686,8 +800,28 @@ GEO:48.37378;2.82061
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_9033a8c199@fontainebleaulive.fr
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270131
+SUMMARY:Braderie d'hiver des commerçants
+LOCATION:Fontainebleau\, Fontainebleau
+DESCRIPTION:Horaires : 10h à 19h\n\nBraderie d'hiver organisée par plus d
+ e 30 commerçants locaux proposant des promotions et des animations.\n\nOr
+ ganisateur : https://www.fontainebleau.fr/index.php?id=133&no_cache=1&L=0&
+ tx_news_pi1%5Bnews%5D=6067&cHash=64302e99cd988a504572025bc130d340\n\nFiche
+  : https://fontainebleaulive.fr/evenements/braderie-d-hiver-des-commercant
+ s-fontainebleau-9033a8c199/\n\nInformations collectées automatiquement : 
+ vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/braderie-d-hiver-des-commercant
+ s-fontainebleau-9033a8c199/
+CATEGORIES:Culture & Ateliers
+GEO:48.40168;2.70086
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_912beb88b3@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Don du sang — Espace Saint-Jean\, Melun
@@ -706,7 +840,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_a014893f28@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Don du sang — Salle Leon Bera\, Avon
@@ -725,7 +859,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_240c082ac1@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Le latin retrouvé – Médiathèque
@@ -743,7 +877,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_3f0b4eab3a@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Loto
@@ -780,7 +914,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_df0ba9c872@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Visite guidée de l'Ecole Militaire d'Equitation
@@ -819,8 +953,28 @@ CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_5c3d8665dc@fontainebleaulive.fr
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Cercle des parents à la Maison de l'Enfance
+LOCATION:Maison de l'Enfance\, 6 rue Anne-Marie Javouhey\, Fontainebleau
+DESCRIPTION:Horaires : 10h à 11h30\n\nEspace d'échange et de parole confi
+ dentiel pour les parents et futurs parents d'enfants de 0 à 3 ans.\n\nOrg
+ anisateur : https://www.fontainebleau.fr/index.php?id=133&no_cache=1&L=0&t
+ x_news_pi1%5Bnews%5D=6061&cHash=9a725b2d86990b83b3c8ae441ec01131\n\nFiche 
+ : https://fontainebleaulive.fr/evenements/cercle-des-parents-a-la-maison-d
+ e-l-enfance-fontainebleau-5c3d8665dc/\n\nInformations collectées automati
+ quement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/cercle-des-parents-a-la-maison-
+ de-l-enfance-fontainebleau-5c3d8665dc/
+CATEGORIES:Culture & Ateliers
+GEO:48.41262;2.7004
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_d630d23f4e@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Don du sang — La Scene du Loing\, Nemours
@@ -838,8 +992,27 @@ GEO:48.2822;2.69738
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_abfed257aa@fontainebleaulive.fr
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Soirée Zen
+LOCATION:Centre aquatique du grand Jardin\, route de Saint-mammès à Moret
+  sur Loing\, Moret-Loing-et-Orvanne
+DESCRIPTION:Horaires : 19h30 à 22h30\n\nUne soirée de détente avec accè
+ s aux saunas\, hammam\, grotte de sel\, douches relaxantes et espace tisan
+ erie.\n\nOrganisateur : https://www.ccmsl.fr/actu-et-agendas/agenda.html#2
+ 027-02-06-soireezen\n\nFiche : https://fontainebleaulive.fr/evenements/soi
+ ree-zen-moret-loing-et-orvanne-abfed257aa/\n\nInformations collectées aut
+ omatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/soiree-zen-moret-loing-et-orvan
+ ne-abfed257aa/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_7a7730f977@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270214
 SUMMARY:Sur le fil des émotions - Fontainebleau (77)
@@ -859,7 +1032,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_1ceb4a4263@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Don du sang — Hotel de Ville\, Fontainebleau
@@ -878,7 +1051,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_dd672ac538@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Visite guidée de l'Ecole Militaire d'Equitation
@@ -914,7 +1087,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_661e94dd62@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Don du sang — Foyer des Heures Claires\, Saint Fargeau Ponthierry
@@ -934,7 +1107,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_cbbfef58ac@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Les rendez-vous de la Solle
@@ -971,7 +1144,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_962cc63d25@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270301
 SUMMARY:Château Rosa Bonheur : Exposition : La druidesse de la forêt de F
@@ -1011,7 +1184,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_c8022a3b71@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Don du sang — Salle de l'Orangerie\, Hericy
@@ -1030,7 +1203,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_371e1a0206@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Visite guidée de l'Ecole Militaire d'Equitation
@@ -1049,7 +1222,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_cd46a7b08e@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Les rendez-vous de la Solle
@@ -1084,7 +1257,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_3462d38b13@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Don du sang — La Scene du Loing\, Nemours
@@ -1103,7 +1276,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_6270439e18@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Visite de quartier Damesme
@@ -1122,7 +1295,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_3e3723c311@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Visite guidée de l'Ecole Militaire d'Equitation
@@ -1141,7 +1314,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_c798a5ff65@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
 SUMMARY:Les rendez-vous de la Solle
@@ -1160,7 +1333,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_1fcf4af598@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:Don du sang — Hotel de Ville\, Fontainebleau
@@ -1179,7 +1352,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_8a733230c5@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Visite guidée exclusive du théâtre municipal de Fontainebleau
@@ -1201,7 +1374,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_981771c47f@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Les rendez-vous de la Solle
@@ -1255,7 +1428,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_72b4457149@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:Don du sang — Mairie\, Le Mee sur Seine
@@ -1274,7 +1447,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_392f7a07ef@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:Les rendez-vous de la Solle
@@ -1292,8 +1465,28 @@ CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_23c2053b89@fontainebleaulive.fr
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Cercle des parents à la Maison de l'Enfance
+LOCATION:La Maison de l'Enfance\, 6 rue Anne-Marie Javouhey\, Fontainebleau
+DESCRIPTION:Horaires : 10h à 11h30\n\nPublic : Jusqu’à 3 ans\n\nUn atel
+ ier d'échange pour les futurs parents et ceux ayant un enfant jusqu'à 3 
+ ans\, animé par des professionnels pour partager conseils et soutien.\n\n
+ Organisateur : https://www.fontainebleau.fr/index.php?id=133&no_cache=1&L=
+ 0&tx_news_pi1%5Bnews%5D=6062&cHash=f323711c08d429e0a85ae8cb1c87fc9f\n\nFic
+ he : https://fontainebleaulive.fr/evenements/cercle-des-parents-a-la-maiso
+ n-de-l-enfance-fontainebleau-23c2053b89/\n\nInformations collectées autom
+ atiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/cercle-des-parents-a-la-maison-
+ de-l-enfance-fontainebleau-23c2053b89/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_1d7504352a@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Don du sang — Salle Marcel Pagnol\, Champagne sur Seine
@@ -1312,7 +1505,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_77c30ec639@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Les rendez-vous de la Solle
@@ -1331,7 +1524,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_81c589d5b1@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:"Les aventurières de minuit"
@@ -1366,7 +1559,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_73aa92ea3d@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Les rendez-vous de la Solle
@@ -1385,7 +1578,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_6a1c4f2966@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Vérino - Rodéo - Tournée
@@ -1393,15 +1586,52 @@ LOCATION:Espace Pierre Bachelet\, Dammarie-les-Lys
 DESCRIPTION:Tarif : De 39\,80 € à 45\,20 €\n\nVerino explore une nouve
  lle fois la complexité des tensions qui nous habitent. Ancré dans le sol
   mais les pieds dans le vide\, il navigue avec agilité pour tenter de tro
- uver un peu de stabilité au…\n\nOrganisateur : https://www.fnacspectacl
- es.com/artist/verino/verino-rodeo-tournee-3773363/\n\nFiche : https://font
- ainebleaulive.fr/evenements/verino-rodeo-tournee-dammarie-les-lys-6a1c4f29
- 66/\n\nInformations collectées automatiquement : vérifiez-les auprès de
-  l’organisateur.
+ uver un peu de stabilité au…\n\nOrganisateur : https://openagenda.com/s
+ eeticket/events/verino-2442316\n\nFiche : https://fontainebleaulive.fr/eve
+ nements/verino-rodeo-tournee-dammarie-les-lys-6a1c4f2966/\n\nInformations 
+ collectées automatiquement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/verino-rodeo-tournee-dammarie-l
  es-lys-6a1c4f2966/
 CATEGORIES:Culture & Ateliers
 GEO:48.51877;2.62261
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_8300c914ad@fontainebleaulive.fr
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Stage photographique magie de la forêt
+LOCATION:Fontainebleau
+DESCRIPTION:Tarif : Tarif unique : 49 €. Activité soumise à un nombre m
+ inimum de participants.\n\nStage de perfectionnement photographique axé s
+ ur l'atmosphère magique de la forêt.\n\nOrganisateur : https://www.fonta
+ inebleau-tourisme.com/fr/fiche/6851770/stage-photographique-magie-de-la-fo
+ ret/\n\nFiche : https://fontainebleaulive.fr/evenements/stage-photographiq
+ ue-magie-de-la-foret-fontainebleau-8300c914ad/\n\nInformations collectées
+  automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/stage-photographique-magie-de-l
+ a-foret-fontainebleau-8300c914ad/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_346891866a@fontainebleaulive.fr
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Visite guidée de l'Ecole Militaire d'Equitation
+LOCATION:Fontainebleau
+DESCRIPTION:Tarif : Tarif: - adulte: 16 € - enfants (6-12 ans): 10€.\n\
+ nVisite guidée pour explorer l'École Militaire d'Équitation à Fontaine
+ bleau.\n\nOrganisateur : https://www.fontainebleau-tourisme.com/fr/fiche/6
+ 050934/visite-guidee-de-lecole-militaire-dequitation/\n\nFiche : https://f
+ ontainebleaulive.fr/evenements/visite-guidee-de-l-ecole-militaire-d-equita
+ tion-fontainebleau-346891866a/\n\nInformations collectées automatiquement
+  : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/visite-guidee-de-l-ecole-milita
+ ire-d-equitation-fontainebleau-346891866a/
+CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-26T12:27:38.050Z",
-  "windowEnd": "2027-03-26",
+  "generatedAt": "2026-12-29T14:34:45.788Z",
+  "windowEnd": "2027-03-29",
   "villagesScanAt": "2026-12-23",
   "geminiScanAt": "2026-12-23",
   "events": [
@@ -27,7 +27,7 @@
       "descriptionEn": "An exhibition retracing the history of waste and discarded objects to understand the daily life of our ancestors.",
       "url": "https://www.musee-prehistoire-idf.fr/fr/actualites/exposition-ca-en-jette-quand-larcheologie-sinteresse-nos-dechets",
       "urlStatus": "ok",
-      "urlCheckedAt": "2026-12-20",
+      "urlCheckedAt": "2026-12-29",
       "lastSeen": "2026-09-23",
       "pageUrl": "/evenements/exposition-ca-en-jette-quand-l-archeologie-s-interesse-a-nos-nemours-ed0e5a9ede/"
     },
@@ -53,9 +53,9 @@
       "descriptionEn": "A major heritage exhibition celebrating the 240th anniversary of the last royal stay, bringing together over 120 artworks from the Louvre and Versailles.",
       "url": "https://www.chateaudefontainebleau.fr/exposition-marie-antoinette-et-louis-xvi-a-fontainebleau-splendeur-et-douceur-de-vivre/",
       "urlStatus": "ok",
-      "urlCheckedAt": "2026-12-20",
+      "urlCheckedAt": "2026-12-29",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/exposition-marie-antoinette-et-louis-xvi-a-fontainebleau-spl-act002/"
     },
     {
@@ -163,7 +163,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/exposition-christoff-debusschere-barbizon-90244cb0dc/"
     },
     {
@@ -188,9 +188,9 @@
       "descriptionEn": "A themed art exhibition based on the enchanted forest.",
       "url": "https://maisonartisansdartfontainebleau.com/",
       "urlStatus": "ok",
-      "urlCheckedAt": "2026-12-26",
+      "urlCheckedAt": "2026-12-29",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/exposition-collective-foret-enchantee-fontainebleau-d28735bdc0/"
     },
     {
@@ -269,7 +269,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-23",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/spectacle-theatral-immersif-blandy-enchante-un-noel-en-peril-blandy-les-tours-act022/"
     },
     {
@@ -297,60 +297,6 @@
       "urlCheckedAt": "2026-12-23",
       "lastSeen": "2026-12-06",
       "pageUrl": "/evenements/peintures-de-christoff-debusschere-barbizon-01a25fc444/"
-    },
-    {
-      "id": "EVT_ee9e754f5e",
-      "title": "Les animations de Noël : le village de Noël à Fontainebleau",
-      "category": "Culture & Ateliers",
-      "ageMin": 0,
-      "ageMax": 99,
-      "city": "Fontainebleau",
-      "locationName": "Place de la République",
-      "lat": 48.40634,
-      "lng": 2.70104,
-      "geoSource": "ban",
-      "geoApprox": false,
-      "dateType": "event",
-      "startDate": "2026-12-14",
-      "endDate": "2026-12-27",
-      "schedule": "10h à 13h et 14h à 19h (2026-12-24 : 10h–13h & 14h–17h30 ; 2026-12-25 : 15h–19h)",
-      "price": "Gratuit",
-      "organizer": "Ville de Fontainebleau",
-      "description": "Le village de Noël de Fontainebleau vous accueille pour ses animations festives.",
-      "descriptionEn": "Fontainebleau's Christmas village welcomes you for its festive activities.",
-      "url": "https://www.fontainebleau-tourisme.com/fr/fiche/8038234/les-animations-de-noel-le-village-de-noel-a-fontainebleau/",
-      "urlStatus": "ok",
-      "urlCheckedAt": "2026-12-23",
-      "source": "site",
-      "lastSeen": "2026-12-26",
-      "pageUrl": "/evenements/les-animations-de-noel-le-village-de-noel-a-fontainebleau-ee9e754f5e/"
-    },
-    {
-      "id": "EVT_c5189d561f",
-      "title": "Noël à Fontainebleau : une enquête à l'anglaise",
-      "category": "Culture & Ateliers",
-      "ageMin": 0,
-      "ageMax": 99,
-      "city": "Fontainebleau",
-      "locationName": "Place de la République",
-      "lat": 48.40634,
-      "lng": 2.70104,
-      "geoSource": "ban",
-      "geoApprox": false,
-      "dateType": "event",
-      "startDate": "2026-12-14",
-      "endDate": "2026-12-27",
-      "schedule": "16h30 - 20h",
-      "price": "",
-      "organizer": "Ville de Fontainebleau",
-      "description": "Une célébration de Noël aux accents britanniques avec des illuminations, un marché, une parade et une enquête ludique.",
-      "descriptionEn": "A British-style Christmas celebration featuring light displays, a market, a parade, and a fun mystery game.",
-      "url": "https://www.fontainebleau.fr/index.php?id=133&no_cache=1&L=0&tx_news_pi1%5Bnews%5D=5957&cHash=c6fee456f8c3a70bc342a12d34f182c8",
-      "urlStatus": "unverified",
-      "urlCheckedAt": "2026-12-23",
-      "source": "site",
-      "lastSeen": "2026-12-26",
-      "pageUrl": "/evenements/noel-a-fontainebleau-une-enquete-a-l-anglaise-c5189d561f/"
     },
     {
       "id": "EVT_b931e29c93",
@@ -430,9 +376,9 @@
       "descriptionEn": "Téléthon in Bourron-Marlotte.",
       "url": "https://bourronmarlotte.fr/agenda/telethon/",
       "urlStatus": "ok",
-      "urlCheckedAt": "2026-12-20",
+      "urlCheckedAt": "2026-12-29",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/telethon-bourron-marlotte-7a106b9c1f/"
     },
     {
@@ -483,9 +429,9 @@
       "descriptionEn": "An art exhibition featuring works by Raphaelle Emery.",
       "url": "https://www.fontainebleau-tourisme.com/fr/fiche/8090556/exposition-de-raphaelle-emery/",
       "urlStatus": "ok",
-      "urlCheckedAt": "2026-12-20",
+      "urlCheckedAt": "2026-12-29",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/exposition-mes-heroines-par-raphaelle-emery-a-la-galerie-kel-fontainebleau-a14fe58eb3/"
     },
     {
@@ -512,7 +458,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "datatourisme",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/le-grand-noel-au-chateau-de-vaux-le-vicomte-maincy-04503825ee/"
     },
     {
@@ -547,7 +493,7 @@
         "offer": "tiqets-chateau-fontainebleau"
       },
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/feeries-de-noel-au-chateau-de-fontainebleau-488f9c102a/"
     },
     {
@@ -574,7 +520,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-23",
       "source": "site",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/spectacle-de-noel-la-reine-des-neiges-theatre-et-acrobatie-fontainebleau-ded0ad2c0d/"
     },
     {
@@ -627,7 +573,7 @@
       "urlStatus": "unverified",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/les-p-tites-mains-a-la-mediatheque-de-la-charite-royale-fontainebleau-812094c047/"
     },
     {
@@ -657,33 +603,6 @@
       "pageUrl": "/evenements/gala-de-noel-du-club-des-sports-de-glace-dammarie-les-lys-37e8ed85fe/"
     },
     {
-      "id": "EVT_3f7842b69d",
-      "title": "French Twins - Digital Illusionnists",
-      "category": "Scène & Spectacles",
-      "ageMin": 0,
-      "ageMax": 99,
-      "city": "MONTEREAU",
-      "locationName": "Le Majestic - Scène de Montereau",
-      "lat": 48.38476,
-      "lng": 2.95138,
-      "geoSource": "feed",
-      "geoApprox": false,
-      "dateType": "event",
-      "startDate": "2026-12-26",
-      "endDate": "2026-12-26",
-      "schedule": "20h30–22h30",
-      "price": "Complet",
-      "organizer": "",
-      "description": "Spectacle de magie et d’illusion numérique des French Twins, au Majestic de Montereau. Complet : plus de place à la vente.",
-      "descriptionEn": "Magic and digital illusion show by French Twins at Le Majestic in Montereau. Sold out: no more tickets available.",
-      "url": "https://openagenda.com/fnac-spectacles/events/french-twins-digital-illusionnists",
-      "urlStatus": "ok",
-      "urlCheckedAt": "2026-12-26",
-      "source": "openagenda",
-      "lastSeen": "2026-12-26",
-      "pageUrl": "/evenements/french-twins-digital-illusionnists-montereau-3f7842b69d/"
-    },
-    {
       "id": "EVT_55f29c675e",
       "title": "Le petit train du château de Fontainebleau",
       "category": "Culture & Ateliers",
@@ -707,89 +626,8 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/le-petit-train-du-chateau-de-fontainebleau-55f29c675e/"
-    },
-    {
-      "id": "EVT_afe605852e",
-      "title": "RDV ACTUA’LITTÉ À LA MÉDIATHÈQUE DE LA CHARITÉ ROYALE",
-      "category": "Culture & Ateliers",
-      "ageMin": 0,
-      "ageMax": 99,
-      "city": "Fontainebleau",
-      "locationName": "",
-      "lat": 48.40781,
-      "lng": 2.70278,
-      "geoSource": "city",
-      "geoApprox": true,
-      "dateType": "event",
-      "startDate": "2026-12-26",
-      "endDate": "2026-12-26",
-      "schedule": "à 10h",
-      "price": "Gratuit sur réservation",
-      "organizer": "",
-      "description": "Un cercle de lecture convivial pour échanger sur l'actualité littéraire et découvrir des nouveautés en avant-première autour d'une boisson chaude.",
-      "descriptionEn": "A friendly book club to discuss literary news and discover sneak previews over a hot drink.",
-      "url": "https://www.fontainebleau.fr/index.php?id=133&no_cache=1&L=0&tx_news_pi1%5Bnews%5D=5926&cHash=a45ff3f91b7834ba21bc53db1ef0f6b3",
-      "urlStatus": "unverified",
-      "urlCheckedAt": "2026-12-26",
-      "source": "site",
-      "lastSeen": "2026-12-26",
-      "pageUrl": "/evenements/rdv-actua-litte-a-la-mediatheque-de-la-charite-royale-fontainebleau-afe605852e/"
-    },
-    {
-      "id": "EVT_d9ec8e5de3",
-      "title": "Rando célibataires — De Bourron-Marlotte à Nemours par la Dame Jouanne",
-      "category": "Nature & Environnement",
-      "ageMin": 0,
-      "ageMax": 99,
-      "city": "Bourron-Marlotte",
-      "locationName": "Départ du parcours « De Bourron-Marlotte à Nemours par la Dame Jouanne »",
-      "lat": 48.33286,
-      "lng": 2.69228,
-      "geoSource": "feed",
-      "geoApprox": false,
-      "dateType": "event",
-      "startDate": "2026-12-27",
-      "endDate": "2026-12-27",
-      "schedule": "",
-      "price": "",
-      "organizer": "",
-      "description": "Randonnée en petit groupe entre célibataires qui aiment marcher : 22,5 km, 170 m de dénivelé positif, niveau difficile. Inscription gratuite sur RandoDate.",
-      "descriptionEn": "Small group hike for singles who love walking: 22.5 km, 170 m elevation gain, difficult level. Free registration on RandoDate.",
-      "url": "https://openagenda.com/randodate/events/rando-celibataires-de-bourron-marlotte-a-nemours-par-la-dame-jouanne",
-      "urlStatus": "ok",
-      "urlCheckedAt": "2026-12-23",
-      "image": "https://img.openagenda.com/main/0f8e70fe040b41fb943299dadd421607.base.image.jpg",
-      "source": "openagenda",
-      "lastSeen": "2026-12-26",
-      "pageUrl": "/evenements/rando-celibataires-de-bourron-marlotte-a-nemours-par-la-dame-d9ec8e5de3/"
-    },
-    {
-      "id": "EVT_d9bf5f0cea",
-      "title": "Randonnée en Forêt de Fontainebleau - Rocher Canon",
-      "category": "Sport & Outdoor",
-      "ageMin": 0,
-      "ageMax": 99,
-      "city": "Fontainebleau",
-      "locationName": "Secteur du Rocher Canon, Forêt de Fontainebleau",
-      "lat": 48.40781,
-      "lng": 2.70278,
-      "geoSource": "city",
-      "geoApprox": true,
-      "dateType": "event",
-      "startDate": "2026-12-27",
-      "endDate": "2026-12-27",
-      "schedule": "9h00–12h00",
-      "price": "Sur réservation",
-      "organizer": "En marche vers la forme",
-      "description": "Marche nordique et randonnée encadrée dans le secteur du Rocher Canon en forêt de Fontainebleau.",
-      "descriptionEn": "Nordic walking and guided hike in the Rocher Canon area of the forêt de Fontainebleau.",
-      "url": "https://enmarchesverslaforme.com/",
-      "urlStatus": "unverified",
-      "urlCheckedAt": "2026-12-23",
-      "lastSeen": "2026-12-23",
-      "pageUrl": "/evenements/randonnee-en-foret-de-fontainebleau-rocher-canon-d9bf5f0cea/"
     },
     {
       "id": "EVT_73de22621f",
@@ -815,8 +653,35 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-23",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/atelier-aquarelle-botanique-au-gui-l-an-neuf-barbizon-73de22621f/"
+    },
+    {
+      "id": "EVT_7d3b1f5bd9",
+      "title": "Braderie solidaire",
+      "category": "Culture & Ateliers",
+      "ageMin": 0,
+      "ageMax": 99,
+      "city": "Moret-Loing-et-Orvanne",
+      "locationName": "CAC, 2 rue du Clos Blanchet",
+      "lat": 48.37221,
+      "lng": 2.81435,
+      "geoSource": "ban",
+      "geoApprox": false,
+      "dateType": "event",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "schedule": "14h à 18h",
+      "price": "",
+      "organizer": "",
+      "description": "Braderie caritative ouverte au public.",
+      "descriptionEn": "Charity yard sale open to the public.",
+      "url": "https://www.ccmsl.fr/actu-et-agendas/agenda.html#2026-12-30-braderiesolidaire",
+      "urlStatus": "ok",
+      "urlCheckedAt": "2026-12-29",
+      "source": "site",
+      "lastSeen": "2026-12-29",
+      "pageUrl": "/evenements/braderie-solidaire-moret-loing-et-orvanne-7d3b1f5bd9/"
     },
     {
       "id": "EVT_1fbcf1799e",
@@ -833,9 +698,9 @@
       "dateType": "event",
       "startDate": "2026-12-30",
       "endDate": "2026-12-30",
-      "schedule": "",
+      "schedule": "15h à 19h30",
       "price": "",
-      "organizer": "",
+      "organizer": "EFS",
       "description": "Collecte de don du sang de l'Établissement français du sang (EFS).",
       "descriptionEn": "Blood donation drive organized by the Établissement français du sang (EFS).",
       "url": "https://openagenda.com/collectes-de-don-du-sang/events/don-du-sang-salle-marcel-pagnol-champagne-sur-seine",
@@ -843,7 +708,7 @@
       "urlCheckedAt": "2026-12-26",
       "image": "https://img.openagenda.com/main/bf3629f3225f4a708e698c372f1985a1.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/don-du-sang-salle-marcel-pagnol-champagne-sur-seine-1fbcf1799e/"
     },
     {
@@ -870,7 +735,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/feu-d-artifice-le-chatelet-en-brie-d20490c775/"
     },
     {
@@ -897,7 +762,7 @@
       "urlStatus": "unverified",
       "urlCheckedAt": "2026-12-23",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/marche-saint-louis-fontainebleau-1077e57a94/"
     },
     {
@@ -924,7 +789,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "datatourisme",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/music-hall-j-ai-mange-ma-fourchette-fontainebleau-7444455eaa/"
     },
     {
@@ -977,7 +842,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-23",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/reveillon-de-la-saint-sylvestre-avec-lb-salsa-samois-sur-seine-4762e2cdf5/"
     },
     {
@@ -1004,7 +869,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/reveillon-de-la-st-sylvestre-ury-55d5b44a0c/"
     },
     {
@@ -1029,9 +894,9 @@
       "descriptionEn": "A festive musical cabaret show immerses you in the heart of a jazz club to celebrate New Year's Eve.",
       "url": "https://www.fontainebleau.fr/index.php?id=133&no_cache=1&L=0&tx_news_pi1%5Bnews%5D=5704&cHash=406902d57564b848db4d96dcd6ee5772",
       "urlStatus": "unverified",
-      "urlCheckedAt": "2026-12-26",
+      "urlCheckedAt": "2026-12-29",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/spectacle-de-la-saint-sylvestre-fantasmagloria-au-theatre-mu-fontainebleau-25ae1e91a6/"
     },
     {
@@ -1056,7 +921,7 @@
       "descriptionEn": "Open daily except Tuesday, from 9:30 am to 5:00 pm (October to March) and 9:30 am to 6:00 pm (April to September). Closed on December 25, January 1, and May 1. The castle ticket includes access to the Grands Appartements tour, the Musée Napoléon Ier, and temporary exhibitions. Ticket valid for 1 year from the date of purchase, all day on the day of your visit. It allows you to…",
       "url": "https://www.fnacspectacles.com/artist/chateau-fontainebleau/",
       "urlStatus": "unverified",
-      "urlCheckedAt": "2026-12-20",
+      "urlCheckedAt": "2026-12-29",
       "ticketUrl": "https://www.awin1.com/pclick.php?p=47168890173&a=3117734&m=12494",
       "booking": {
         "url": "https://www.awin1.com/pclick.php?p=47168890173&a=3117734&m=12494&clickref=EVT_f9924eb467",
@@ -1067,7 +932,7 @@
         "samePage": true
       },
       "source": "francebillet",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/chateau-de-fontainebleau-billet-d-entree-f9924eb467/"
     },
     {
@@ -1094,7 +959,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/art-urbain-et-workshops-tous-les-1er-et-3eme-samedis-du-mois-fontainebleau-f1a9b77e3d/"
     },
     {
@@ -1129,7 +994,7 @@
         "offer": "tiqets-chateau-fontainebleau"
       },
       "source": "site",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/installation-la-table-de-noel-les-arts-de-la-table-sous-loui-fontainebleau-fa5c46c5da/"
     },
     {
@@ -1234,7 +1099,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-23",
       "source": "datatourisme",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/le-grand-noel-au-chateau-de-vaux-le-vicomte-maincy-ef24292a68/"
     },
     {
@@ -1287,7 +1152,7 @@
       "urlStatus": "unverified",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/avant-premiere-du-film-les-jours-d-apres-au-cinema-ermitage-fontainebleau-f3a419cfb9/"
     },
     {
@@ -1315,7 +1180,7 @@
       "urlCheckedAt": "2026-12-26",
       "image": "https://img.openagenda.com/main/9381ec88c3da4740ada7df3c5338864c.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/don-du-sang-la-scene-du-loing-nemours-6b0068027f/"
     },
     {
@@ -1340,9 +1205,9 @@
       "descriptionEn": "Screenings followed by debates organized at the cinema L'Ermitage in Fontainebleau.",
       "url": "https://www.fontainebleau-tourisme.com/fr/fiche/7557871/seances-debats-a-lermitage/",
       "urlStatus": "ok",
-      "urlCheckedAt": "2026-12-20",
+      "urlCheckedAt": "2026-12-29",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/seances-debats-a-l-ermitage-fontainebleau-aa862f87c7/"
     },
     {
@@ -1369,7 +1234,7 @@
       "urlStatus": "unverified",
       "urlCheckedAt": "2026-12-23",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/ceremonie-des-voeux-du-maire-aux-bellifontains-fontainebleau-129f36cd9f/"
     },
     {
@@ -1449,7 +1314,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/ceremonie-des-voeux-du-maire-hericy-e4bf80fd4a/"
     },
     {
@@ -1502,7 +1367,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/voeux-du-maire-a-la-population-le-chatelet-en-brie-deb775a28f/"
     },
     {
@@ -1529,7 +1394,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-23",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/pablo-mira-cherche-encore-le-titre-de-son-spectacle-au-theat-fontainebleau-c46e43d182/"
     },
     {
@@ -1557,7 +1422,7 @@
       "urlCheckedAt": "2026-12-26",
       "image": "https://img.openagenda.com/main/147fe011d79342b9aab7aa6d03504049.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/don-du-sang-maison-des-associations-vaux-le-penil-cc7e90d963/"
     },
     {
@@ -1635,7 +1500,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/premiere-reunion-du-collectif-jeunes-festival-jeunesse-msl-saint-mammes-ddd49dc97d/"
     },
     {
@@ -1662,7 +1527,7 @@
       "urlStatus": "unverified",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/visite-de-quartier-provenceaux-fontainebleau-f970d6e89c/"
     },
     {
@@ -1689,7 +1554,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-23",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/visites-guidees-du-musee-barbizon-5978341773/"
     },
     {
@@ -1716,7 +1581,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/voeux-du-maire-samois-sur-seine-af22905a22/"
     },
     {
@@ -1741,7 +1606,7 @@
       "descriptionEn": "Christmas concert featuring the Chœur Liturgique du Pôle Missionnaire and the Chorale des Enfants.",
       "url": "https://polefontainebleau.fr/actualites/noel-avec-la-chorale-des-enfants-et-le-choeur-liturgique-du-pole/",
       "urlStatus": "ok",
-      "urlCheckedAt": "2026-12-20",
+      "urlCheckedAt": "2026-12-29",
       "source": "site",
       "lastSeen": "2026-12-14",
       "pageUrl": "/evenements/concert-de-noel-par-la-chorale-des-enfants-et-le-choeur-litu-fontainebleau-cada7be2c2/"
@@ -1769,7 +1634,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-23",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/concert-exceptionnel-de-noel-fontainebleau-d5ebbdb06b/"
     },
     {
@@ -1796,8 +1661,35 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/conference-le-peintre-cesare-detti-1847-1914-et-bourron-marl-bourron-marlotte-9f5e0c6168/"
+    },
+    {
+      "id": "EVT_5524f4e8ce",
+      "title": "Conférence \" Rencontrer \"",
+      "category": "Culture & Ateliers",
+      "ageMin": 0,
+      "ageMax": 99,
+      "city": "Moret-Loing-et-Orvanne",
+      "locationName": "Maison des Associations, 25 Ter rue du Port",
+      "lat": 48.35661,
+      "lng": 2.82107,
+      "geoSource": "city",
+      "geoApprox": true,
+      "dateType": "event",
+      "startDate": "2027-01-10",
+      "endDate": "2027-01-10",
+      "schedule": "16h",
+      "price": "",
+      "organizer": "",
+      "description": "Conférence thématique intitulée Rencontrer.",
+      "descriptionEn": "Thematic lecture entitled Rencontrer.",
+      "url": "https://www.ccmsl.fr/actu-et-agendas/agenda.html#2027-01-10-conferencerencontrer",
+      "urlStatus": "ok",
+      "urlCheckedAt": "2026-12-29",
+      "source": "site",
+      "lastSeen": "2026-12-29",
+      "pageUrl": "/evenements/conference-rencontrer-moret-loing-et-orvanne-5524f4e8ce/"
     },
     {
       "id": "EVT_a1344a4c74",
@@ -1823,7 +1715,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/conversations-avec-l-histoire-apero-causerie-fontainebleau-a1344a4c74/"
     },
     {
@@ -1877,7 +1769,7 @@
       "urlCheckedAt": "2026-12-23",
       "image": "https://img.openagenda.com/main/a49354b80c1c417e9e03a14103e844b3.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/rando-resto-fontainebleau-le-vaudoue-66c606f1b4/"
     },
     {
@@ -1905,7 +1797,7 @@
       "urlCheckedAt": "2026-12-23",
       "image": "https://img.openagenda.com/main/f5ced28279eb44ffad480f4377fd82e7.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/rando-resto-melun-fontainebleau-dcce56b10d/"
     },
     {
@@ -1931,7 +1823,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/stage-de-zumba-club-mill-danses-milly-la-foret-2b8e54fd4a/"
     },
     {
@@ -1956,9 +1848,9 @@
       "descriptionEn": "The Cinéparadis cinema in Fontainebleau offers film screenings followed by discussions.",
       "url": "https://www.fontainebleau-tourisme.com/fr/fiche/7135678/seances-debats-au-cineparadis/",
       "urlStatus": "ok",
-      "urlCheckedAt": "2026-12-20",
+      "urlCheckedAt": "2026-12-29",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/seances-debats-au-cineparadis-fontainebleau-10f7afc95c/"
     },
     {
@@ -1985,7 +1877,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/don-du-sang-hotel-de-ville-fontainebleau-74f2821824/"
     },
     {
@@ -2009,7 +1901,7 @@
       "description": "",
       "url": "https://www.saint-mammes.com/raconte-moi-mon-village-dormelles-appel-a-temoignages/",
       "urlStatus": "ok",
-      "urlCheckedAt": "2026-12-20",
+      "urlCheckedAt": "2026-12-29",
       "source": "site",
       "lastSeen": "2026-12-23",
       "pageUrl": "/evenements/raconte-moi-mon-village-dormelles-reunion-publique-de-presen-saint-mammes-8a43d03124/"
@@ -2065,7 +1957,7 @@
       "urlCheckedAt": "2026-12-26",
       "image": "https://img.openagenda.com/main/7ac0e700705f4d15a9534653c624903e.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/don-du-sang-salle-des-fetes-milly-la-foret-c38c38fdae/"
     },
     {
@@ -2092,8 +1984,35 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-23",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/atelier-maprimeadapt-le-chatelet-en-brie-441e3d6b6b/"
+    },
+    {
+      "id": "EVT_900ec809be",
+      "title": "Cercle des parents à la Maison de l'Enfance",
+      "category": "Culture & Ateliers",
+      "ageMin": 0,
+      "ageMax": 99,
+      "city": "Fontainebleau",
+      "locationName": "Maison de l'Enfance, 6 rue Anne-Marie Javouhey",
+      "lat": 48.41262,
+      "lng": 2.7004,
+      "geoSource": "ban",
+      "geoApprox": false,
+      "dateType": "event",
+      "startDate": "2027-01-15",
+      "endDate": "2027-01-15",
+      "schedule": "10h à 11h30",
+      "price": "",
+      "organizer": "Maison de l'Enfance et association 1 000 Jours Ensemble",
+      "description": "Atelier de rencontre et d'échange sécurisé pour les parents et futurs parents d'enfants de 0 à 3 ans.",
+      "descriptionEn": "Safe meet-up and discussion workshop for parents and expectant parents of children aged 0 to 3.",
+      "url": "https://www.fontainebleau.fr/index.php?id=133&no_cache=1&L=0&tx_news_pi1%5Bnews%5D=6060&cHash=ba6a2cd2c7514b9366ccd33153db6c58",
+      "urlStatus": "unverified",
+      "urlCheckedAt": "2026-12-29",
+      "source": "site",
+      "lastSeen": "2026-12-29",
+      "pageUrl": "/evenements/cercle-des-parents-a-la-maison-de-l-enfance-fontainebleau-900ec809be/"
     },
     {
       "id": "EVT_613e066d0f",
@@ -2128,7 +2047,7 @@
       },
       "image": "https://img.openagenda.com/main/399e587064564bc9a884cdd80a86023e.base.image.jpg",
       "source": "francebillet",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/humour-ilyes-djadel-deja-dammarie-les-lys-613e066d0f/"
     },
     {
@@ -2156,7 +2075,7 @@
       "urlCheckedAt": "2026-12-26",
       "image": "https://img.openagenda.com/main/f4843900e20c4d1aadc0ef212a818f60.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/le-seigneur-des-anneaux-et-le-hobbit-melun-0ee3bd5d46/"
     },
     {
@@ -2181,7 +2100,7 @@
       "descriptionEn": "Experience the extraordinary music of Middle-earth live with the European Symphonic Orchestra & Cho... Howard Shore's iconic score for Tolkien's universe comes to life in an unforgettable concert.",
       "url": "https://www.fnacspectacles.com/artist/the-lord-of-the-rings-the-hobbit/",
       "urlStatus": "unverified",
-      "urlCheckedAt": "2026-12-26",
+      "urlCheckedAt": "2026-12-29",
       "ticketUrl": "https://www.awin1.com/pclick.php?p=44068536322&a=3117734&m=12494",
       "booking": {
         "url": "https://www.awin1.com/pclick.php?p=44068536322&a=3117734&m=12494&clickref=EVT_ea0b1a2959",
@@ -2192,7 +2111,7 @@
         "samePage": true
       },
       "source": "francebillet",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/the-lord-of-the-rings-et-the-hobbit-a-symphonic-experience-melun-ea0b1a2959/"
     },
     {
@@ -2229,7 +2148,7 @@
       },
       "image": "https://img.openagenda.com/main/2372acd17fac4770929bfb95b2c82163.base.image.jpg",
       "source": "francebillet",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/the-music-of-hans-zimmer-et-others-a-celebration-of-film-mus-melun-52e67e12f3/"
     },
     {
@@ -2254,9 +2173,9 @@
       "descriptionEn": "Play staged at the Théâtre Municipal de Fontainebleau.",
       "url": "https://www.fontainebleau.fr/index.php?id=133&no_cache=1&L=0&tx_news_pi1%5Bnews%5D=5712&cHash=c021132011cf7656ea93661beb29d003",
       "urlStatus": "unverified",
-      "urlCheckedAt": "2026-12-26",
+      "urlCheckedAt": "2026-12-29",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/le-dernier-cedre-du-liban-au-theatre-municipal-de-fontainebl-fontainebleau-da809f81eb/"
     },
     {
@@ -2283,8 +2202,35 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-23",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/barbara-une-vie-en-chansons-hericy-1c642d4192/"
+    },
+    {
+      "id": "EVT_da7a0a4ea0",
+      "title": "Concerts à la ferme",
+      "category": "Scène & Spectacles",
+      "ageMin": 0,
+      "ageMax": 99,
+      "city": "Moret-Loing-et-Orvanne",
+      "locationName": "Fontaine de Dy",
+      "lat": 48.37895,
+      "lng": 2.78603,
+      "geoSource": "ban",
+      "geoApprox": false,
+      "dateType": "event",
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-16",
+      "schedule": "18h",
+      "price": "",
+      "organizer": "Tous mes rêves chantent",
+      "description": "Représentation musicale et repas à la ferme.",
+      "descriptionEn": "Musical performance and farm meal.",
+      "url": "https://www.ccmsl.fr/actu-et-agendas/agenda.html#2027-01-16-concertsalaferme",
+      "urlStatus": "ok",
+      "urlCheckedAt": "2026-12-29",
+      "source": "site",
+      "lastSeen": "2026-12-29",
+      "pageUrl": "/evenements/concerts-a-la-ferme-moret-loing-et-orvanne-da7a0a4ea0/"
     },
     {
       "id": "EVT_75c25ef44a",
@@ -2319,7 +2265,7 @@
       },
       "image": "https://img.openagenda.com/main/168ea869b7b244b38e84592afd6e9971.base.image.jpg",
       "source": "francebillet",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/danse-classique-victoria-dauberville-classique-un-ballet-pas-dammarie-les-lys-75c25ef44a/"
     },
     {
@@ -2347,7 +2293,7 @@
       "urlCheckedAt": "2026-12-26",
       "image": "https://img.openagenda.com/main/f8651432d5d946e78b976eaf74866834.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/don-du-sang-salle-de-la-foret-cesson-f033a5b405/"
     },
     {
@@ -2374,7 +2320,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-23",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/le-latin-retrouve-mediatheque-milly-la-foret-e5b13a67b8/"
     },
     {
@@ -2401,8 +2347,35 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/visite-guidee-de-l-ecole-militaire-d-equitation-fontainebleau-6d309d70b5/"
+    },
+    {
+      "id": "EVT_1cbd96da27",
+      "title": "Après-midi Jeux & Galette des Rois",
+      "category": "Culture & Ateliers",
+      "ageMin": 0,
+      "ageMax": 99,
+      "city": "Moret-Loing-et-Orvanne",
+      "locationName": "Foyer polyvalent, 16 rue des Joncs",
+      "lat": 48.349,
+      "lng": 2.85177,
+      "geoSource": "ban",
+      "geoApprox": false,
+      "dateType": "event",
+      "startDate": "2027-01-17",
+      "endDate": "2027-01-17",
+      "schedule": "14h",
+      "price": "",
+      "organizer": "",
+      "description": "Après-midi ludique autour des jeux suivie d'une dégustation de la galette des rois.",
+      "descriptionEn": "Fun games afternoon followed by a galette des rois tasting.",
+      "url": "https://www.ccmsl.fr/actu-et-agendas/agenda.html#2027-01-17-apresmidijeuxgalettedesrois",
+      "urlStatus": "ok",
+      "urlCheckedAt": "2026-12-29",
+      "source": "site",
+      "lastSeen": "2026-12-29",
+      "pageUrl": "/evenements/apres-midi-jeux-et-galette-des-rois-moret-loing-et-orvanne-1cbd96da27/"
     },
     {
       "id": "EVT_c2b511a520",
@@ -2463,7 +2436,7 @@
       },
       "image": "https://img.openagenda.com/main/4ad31811a6094fa5a878abd07d522279.base.image.jpg",
       "source": "francebillet",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/concert-frederic-francois-dammarie-les-lys-8b254bb73b/"
     },
     {
@@ -2491,7 +2464,7 @@
       "urlCheckedAt": "2026-12-23",
       "image": "https://img.openagenda.com/main/1d243080988a4e5587e1f03e759ed44b.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/rando-resto-fontainebleau-larchant-91a27e9454/"
     },
     {
@@ -2543,7 +2516,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/stage-d-expression-scenique-club-mill-danses-milly-la-foret-882436e404/"
     },
     {
@@ -2572,6 +2545,33 @@
       "source": "site",
       "lastSeen": "2026-12-20",
       "pageUrl": "/evenements/ceremonie-des-voeux-a-la-population-bourron-marlotte-5672108034/"
+    },
+    {
+      "id": "EVT_24d7390b35",
+      "title": "Prenez de l'élan",
+      "category": "Culture & Ateliers",
+      "ageMin": 0,
+      "ageMax": 99,
+      "city": "Saint-Mammès",
+      "locationName": "2 Rue Grande",
+      "lat": 48.38866,
+      "lng": 2.80824,
+      "geoSource": "ban",
+      "geoApprox": false,
+      "dateType": "event",
+      "startDate": "2027-01-19",
+      "endDate": "2027-01-19",
+      "schedule": "10h à 12h",
+      "price": "",
+      "organizer": "",
+      "description": "Événement de rencontre ou d'échange local.",
+      "descriptionEn": "Local meet-up or networking event.",
+      "url": "https://www.ccmsl.fr/actu-et-agendas/agenda.html#2027-01-19-prenezdelelan",
+      "urlStatus": "ok",
+      "urlCheckedAt": "2026-12-29",
+      "source": "site",
+      "lastSeen": "2026-12-29",
+      "pageUrl": "/evenements/prenez-de-l-elan-saint-mammes-24d7390b35/"
     },
     {
       "id": "EVT_30423f4689",
@@ -2607,7 +2607,7 @@
       },
       "image": "https://img.openagenda.com/main/6ba128ec6a8d48059a1ef5ee19a2cf0a.base.image.jpg",
       "source": "francebillet",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/the-dark-side-of-the-moon-en-concert-melun-30423f4689/"
     },
     {
@@ -2644,8 +2644,35 @@
       },
       "image": "https://img.openagenda.com/main/31fdd926d2e948fc98179091291f5082.base.image.jpg",
       "source": "francebillet",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/the-wall-en-concert-melun-f04cdbf72d/"
+    },
+    {
+      "id": "EVT_03543259e4",
+      "title": "En attendant l'ortho, je fais quoi ?",
+      "category": "Culture & Ateliers",
+      "ageMin": 0,
+      "ageMax": 99,
+      "city": "Moret-Loing-et-Orvanne",
+      "locationName": "Médiathèque Sarah Bernhardt, 5 rue Claude Bernard",
+      "lat": 48.35661,
+      "lng": 2.82107,
+      "geoSource": "city",
+      "geoApprox": true,
+      "dateType": "event",
+      "startDate": "2027-01-20",
+      "endDate": "2027-01-20",
+      "schedule": "17h à 19h",
+      "price": "",
+      "organizer": "",
+      "description": "Ateliers d'accompagnement pour les familles en attente de prise en charge orthophonique.",
+      "descriptionEn": "Support workshops for families waiting for speech therapy care.",
+      "url": "https://www.ccmsl.fr/actu-et-agendas/agenda.html#2027-01-20-enattendantlorthojefaisquoi",
+      "urlStatus": "ok",
+      "urlCheckedAt": "2026-12-29",
+      "source": "site",
+      "lastSeen": "2026-12-29",
+      "pageUrl": "/evenements/en-attendant-l-ortho-je-fais-quoi-moret-loing-et-orvanne-03543259e4/"
     },
     {
       "id": "EVT_6678c3a89c",
@@ -2734,7 +2761,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/nuits-de-la-lecture-le-chatelet-en-brie-605c5b2281/"
     },
     {
@@ -2761,7 +2788,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/conference-de-l-insead-la-finance-et-son-impact-sur-le-clima-fontainebleau-fb2c39233f/"
     },
     {
@@ -2789,7 +2816,7 @@
       "urlCheckedAt": "2026-12-26",
       "image": "https://img.openagenda.com/main/f93364a3a93a45f9a62769955b59e410.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/rayss-bek-thomery-fa55d203f8/"
     },
     {
@@ -2851,7 +2878,7 @@
       },
       "image": "https://img.openagenda.com/main/6044ba84801448cf8bec8235e7352af0.base.image.jpg",
       "source": "francebillet",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/concert-with-u2-day-tribute-u2-dammarie-les-lys-ed82fbd359/"
     },
     {
@@ -2879,7 +2906,7 @@
       "urlCheckedAt": "2026-12-26",
       "image": "https://img.openagenda.com/main/3b918d87ff7b424084dccaa9af3aaef6.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/don-du-sang-salle-robillard-le-chatelet-en-brie-ffe3f9ee44/"
     },
     {
@@ -2906,7 +2933,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-23",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/la-nuit-de-la-lecture-a-avon-d1eeb3658b/"
     },
     {
@@ -2933,8 +2960,35 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-23",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/le-dindon-de-georges-feydeau-moret-loing-et-orvanne-8ae7324d62/"
+    },
+    {
+      "id": "EVT_aae44d96f4",
+      "title": "Café des Transitions : Atelier pompe à chaleur réversible chaud / froid",
+      "category": "Nature & Environnement",
+      "ageMin": 0,
+      "ageMax": 99,
+      "city": "Fontainebleau",
+      "locationName": "",
+      "lat": 48.40781,
+      "lng": 2.70278,
+      "geoSource": "city",
+      "geoApprox": true,
+      "dateType": "event",
+      "startDate": "2027-01-23",
+      "endDate": "2027-01-23",
+      "schedule": "10h",
+      "price": "",
+      "organizer": "Les Shifters Sud 77",
+      "description": "Atelier pratique pour comprendre le fonctionnement, les avantages et les coûts des pompes à chaleur réversibles.",
+      "descriptionEn": "Practical workshop to understand how reversible heat pumps work, their benefits and their costs.",
+      "url": "https://www.fontainebleau.fr/index.php?id=133&no_cache=1&L=0&tx_news_pi1%5Bnews%5D=6094&cHash=41b4af1b45d61546cdc31e7c7fe17a40",
+      "urlStatus": "unverified",
+      "urlCheckedAt": "2026-12-29",
+      "source": "site",
+      "lastSeen": "2026-12-29",
+      "pageUrl": "/evenements/cafe-des-transitions-atelier-pompe-a-chaleur-reversible-chau-fontainebleau-aae44d96f4/"
     },
     {
       "id": "EVT_b12bb08232",
@@ -3037,9 +3091,9 @@
       "descriptionEn": "Evening events centered around books and childhood.",
       "url": "https://www.flc-fontainebleau.fr/agenda-des-expositions/440/les-monstres-s-exposent-pour-la-nuit-de-la-lecture/",
       "urlStatus": "ok",
-      "urlCheckedAt": "2026-12-20",
+      "urlCheckedAt": "2026-12-29",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/nuit-de-la-lecture-fontainebleau-8cccbf91a6/"
     },
     {
@@ -3127,8 +3181,35 @@
         "samePage": true
       },
       "source": "francebillet",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/secret-s-medical-une-comedie-avec-michel-cymes-dammarie-les-lys-ce37e283e8/"
+    },
+    {
+      "id": "EVT_e932957cb2",
+      "title": "Soirée coucous",
+      "category": "Scène & Spectacles",
+      "ageMin": 0,
+      "ageMax": 99,
+      "city": "Moret-Loing-et-Orvanne",
+      "locationName": "Maison des Associations, 25 Ter rue du Port",
+      "lat": 48.35661,
+      "lng": 2.82107,
+      "geoSource": "city",
+      "geoApprox": true,
+      "dateType": "event",
+      "startDate": "2027-01-23",
+      "endDate": "2027-01-23",
+      "schedule": "19h30",
+      "price": "",
+      "organizer": "",
+      "description": "Soirée festive animée par le DJ Dany autour d'un couscous.",
+      "descriptionEn": "Festive evening featuring DJ Dany and a couscous dinner.",
+      "url": "https://www.ccmsl.fr/actu-et-agendas/agenda.html#2027-01-23-soireecoucous",
+      "urlStatus": "ok",
+      "urlCheckedAt": "2026-12-29",
+      "source": "site",
+      "lastSeen": "2026-12-29",
+      "pageUrl": "/evenements/soiree-coucous-moret-loing-et-orvanne-e932957cb2/"
     },
     {
       "id": "EVT_8b46a32606",
@@ -3154,7 +3235,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/spectacle-vivant-et-acrobatique-a-simple-space-avon-8b46a32606/"
     },
     {
@@ -3208,7 +3289,7 @@
       "urlStatus": "unverified",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/apero-contes-sur-le-theme-cheveux-et-poils-a-l-hotel-victori-fontainebleau-49b5889be9/"
     },
     {
@@ -3296,7 +3377,7 @@
         "samePage": true
       },
       "source": "francebillet",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/et-pendant-ce-temps-sigmund-freudonne-dammarie-les-lys-e8f82126e2/"
     },
     {
@@ -3322,7 +3403,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/stage-choregraphies-mythiques-claude-francois-club-mill-dans-milly-la-foret-7114e12c9d/"
     },
     {
@@ -3348,7 +3429,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/stage-de-piloxing-et-de-zumboxing-club-mill-danses-milly-la-foret-adbbae9ec9/"
     },
     {
@@ -3376,7 +3457,7 @@
       "urlCheckedAt": "2026-12-26",
       "image": "https://img.openagenda.com/main/45e1865ecc124b78a3afc22552321635.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/don-du-sang-salle-marcel-paul-bois-le-roi-2211400d58/"
     },
     {
@@ -3401,9 +3482,9 @@
       "descriptionEn": "Screenings followed by debates organized at the cinema L'Ermitage in Fontainebleau.",
       "url": "https://www.fontainebleau-tourisme.com/fr/fiche/7557871/seances-debats-a-lermitage/",
       "urlStatus": "ok",
-      "urlCheckedAt": "2026-12-20",
+      "urlCheckedAt": "2026-12-29",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/seances-debats-a-l-ermitage-fontainebleau-6eeb027dda/"
     },
     {
@@ -3431,7 +3512,7 @@
       "urlCheckedAt": "2026-12-26",
       "image": "https://img.openagenda.com/main/0c944e511c234187b6a89cb1f517ea9e.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/don-du-sang-salle-roland-dagnaud-moret-loing-et-orvanne-f9ef869b0c/"
     },
     {
@@ -3456,7 +3537,7 @@
       "descriptionEn": "La Maison Tellier returns to the stage to present their new album Timidité des Arbres, pulling out all the stops at Elysée Montmartre for an unmissable concert.",
       "url": "https://www.fnacspectacles.com/artist/la-maison-tellier/la-maison-tellier-a-20-ans-4022966/",
       "urlStatus": "unverified",
-      "urlCheckedAt": "2026-12-26",
+      "urlCheckedAt": "2026-12-29",
       "ticketUrl": "https://www.awin1.com/pclick.php?p=45255676387&a=3117734&m=12494",
       "booking": {
         "url": "https://www.awin1.com/pclick.php?p=45255676387&a=3117734&m=12494&clickref=EVT_6c6998c8d3",
@@ -3467,7 +3548,7 @@
         "samePage": true
       },
       "source": "francebillet",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/la-maison-tellier-a-20-ans-vaux-le-penil-6c6998c8d3/"
     },
     {
@@ -3492,10 +3573,37 @@
       "descriptionEn": "Screenings followed by debates organized at the cinema L'Ermitage in Fontainebleau.",
       "url": "https://www.fontainebleau-tourisme.com/fr/fiche/7557871/seances-debats-a-lermitage/",
       "urlStatus": "ok",
-      "urlCheckedAt": "2026-12-20",
+      "urlCheckedAt": "2026-12-29",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/seances-debats-a-l-ermitage-fontainebleau-34ebc0948e/"
+    },
+    {
+      "id": "EVT_9033a8c199",
+      "title": "Braderie d'hiver des commerçants",
+      "category": "Culture & Ateliers",
+      "ageMin": 0,
+      "ageMax": 99,
+      "city": "Fontainebleau",
+      "locationName": "Fontainebleau",
+      "lat": 48.40168,
+      "lng": 2.70086,
+      "geoSource": "ban",
+      "geoApprox": false,
+      "dateType": "event",
+      "startDate": "2027-01-29",
+      "endDate": "2027-01-30",
+      "schedule": "10h à 19h",
+      "price": "",
+      "organizer": "",
+      "description": "Braderie d'hiver organisée par plus de 30 commerçants locaux proposant des promotions et des animations.",
+      "descriptionEn": "Winter clearance sale organized by over 30 local merchants featuring special offers and entertainment.",
+      "url": "https://www.fontainebleau.fr/index.php?id=133&no_cache=1&L=0&tx_news_pi1%5Bnews%5D=6067&cHash=64302e99cd988a504572025bc130d340",
+      "urlStatus": "unverified",
+      "urlCheckedAt": "2026-12-29",
+      "source": "site",
+      "lastSeen": "2026-12-29",
+      "pageUrl": "/evenements/braderie-d-hiver-des-commercants-fontainebleau-9033a8c199/"
     },
     {
       "id": "EVT_61dc186754",
@@ -3521,7 +3629,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/concert-des-familles-du-conservatoire-au-theatre-municipal-d-fontainebleau-61dc186754/"
     },
     {
@@ -3549,7 +3657,7 @@
       "urlCheckedAt": "2026-12-26",
       "image": "https://img.openagenda.com/main/772791300a514d3d944591c7701d88ca.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/don-du-sang-espace-saint-jean-melun-912beb88b3/"
     },
     {
@@ -3576,7 +3684,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/36e-salon-de-peinture-et-de-sculpture-moret-loing-et-orvanne-ebde459881/"
     },
     {
@@ -3604,7 +3712,7 @@
       "urlCheckedAt": "2026-12-26",
       "image": "https://img.openagenda.com/main/6df6e71a07ad4e148a2544713c90ef25.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/bel-ami-tournee-montereau-b199c0da53/"
     },
     {
@@ -3626,7 +3734,7 @@
       "price": "",
       "organizer": "Grand Parquet Endurance",
       "description": "Deux jours de sports canins : canicross, cani-VTT, canipédicycle et canimarche, avec des courses pour les enfants le dimanche. Samedi au foyer rural, dimanche au stade municipal.",
-      "descriptionEn": "Two days of dog sports: canicross, bikejoring, dog scootering and dog walking, with children’s races on Sunday. Saturday at the village hall, Sunday at the municipal stadium.",
+      "descriptionEn": "Two days of dog sports: canicross, cani-mountain biking, cani-scooter and cani-hiking, with children's races on Sunday. Saturday at the foyer rural, Sunday at the stade municipal.",
       "url": "https://www.chronoteam.org/cani-trophy-villiers-2027/",
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-28",
@@ -3657,7 +3765,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/cine-debat-le-vivant-qui-se-defend-et-exposition-photos-d-ar-acheres-la-foret-f94adfc30b/"
     },
     {
@@ -3682,7 +3790,7 @@
       "descriptionEn": "Presented by LDC (V-R-2021-008069/71), AS, and SARAH PROD. DIRTY DANCING LE TRIBUTE CONCERT: Set in the summer of 1963, Baby Houseman (Jennifer Grey) and her family spend their holiday at Kellerman's, a resort in the Catskills. Intrigued by the dance instructor Johnny Castle (Patrick Swayze), she discovers a very different lifestyle...",
       "url": "https://www.fnacspectacles.com/artist/dirty-dancing-le-tribute/",
       "urlStatus": "unverified",
-      "urlCheckedAt": "2026-12-26",
+      "urlCheckedAt": "2026-12-29",
       "ticketUrl": "https://www.awin1.com/pclick.php?p=44633725142&a=3117734&m=12494",
       "booking": {
         "url": "https://www.awin1.com/pclick.php?p=44633725142&a=3117734&m=12494&clickref=EVT_26c11ea4a7",
@@ -3693,7 +3801,7 @@
         "samePage": true
       },
       "source": "francebillet",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/dirty-dancing-le-tribute-melun-26c11ea4a7/"
     },
     {
@@ -3721,7 +3829,7 @@
       "urlCheckedAt": "2026-12-26",
       "image": "https://img.openagenda.com/main/74fbda7c7f7a466bbf2dd6e1f3a09b87.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/don-du-sang-salle-leon-bera-avon-a014893f28/"
     },
     {
@@ -3748,7 +3856,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-23",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/le-latin-retrouve-mediatheque-milly-la-foret-240c082ac1/"
     },
     {
@@ -3775,7 +3883,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/loto-hericy-3f0b4eab3a/"
     },
     {
@@ -3824,7 +3932,7 @@
       "price": "16 km : 17 € ; 10 km : 12 € ; jeunes : 5 € (700 m gratuit)",
       "organizer": "Grand Parquet Endurance",
       "description": "Trail nature de 16 km (360 m de dénivelé) et 10 km (215 m), avec quatre courses pour les jeunes. 300 coureurs au plus sur les courses adultes, inscription en ligne avant le 22 janvier. La course remplace le Trail des Carriers, qui partait du Grand Parquet à Fontainebleau.",
-      "descriptionEn": "Nature trail runs of 16 km (360 m of climb) and 10 km (215 m), with four races for children. Limited to 300 adult runners, online registration by 22 January. It replaces the Trail des Carriers, which used to start from the Grand Parquet in Fontainebleau.",
+      "descriptionEn": "16 km (360 m elevation gain) and 10 km (215 m) nature trail, with four races for youngsters. Maximum 300 runners for adult races, online registration before January 22. This race replaces the Trail des Carriers, which used to start from Le Grand Parquet in Fontainebleau.",
       "url": "https://www.chronoteam.org/trail-du-rocher-saint-etienne-2027/",
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-28",
@@ -3855,7 +3963,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/visite-guidee-de-l-ecole-militaire-d-equitation-fontainebleau-df0ba9c872/"
     },
     {
@@ -3882,7 +3990,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-23",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/sous-la-neige-au-theatre-municipal-de-fontainebleau-69fdb9ce0a/"
     },
     {
@@ -3909,7 +4017,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/concert-mirages-de-l-enfance-avon-dc75592d45/"
     },
     {
@@ -3962,7 +4070,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/stage-d-initiation-au-heels-club-mill-danses-milly-la-foret-a27f640c0f/"
     },
     {
@@ -4072,6 +4180,33 @@
       "pageUrl": "/evenements/pause-aidant-aide-le-chatelet-en-brie-512a2e8ad3/"
     },
     {
+      "id": "EVT_5c3d8665dc",
+      "title": "Cercle des parents à la Maison de l'Enfance",
+      "category": "Culture & Ateliers",
+      "ageMin": 0,
+      "ageMax": 99,
+      "city": "Fontainebleau",
+      "locationName": "Maison de l'Enfance, 6 rue Anne-Marie Javouhey",
+      "lat": 48.41262,
+      "lng": 2.7004,
+      "geoSource": "ban",
+      "geoApprox": false,
+      "dateType": "event",
+      "startDate": "2027-02-05",
+      "endDate": "2027-02-05",
+      "schedule": "10h à 11h30",
+      "price": "",
+      "organizer": "Maison de l'Enfance et association 1 000 Jours Ensemble",
+      "description": "Espace d'échange et de parole confidentiel pour les parents et futurs parents d'enfants de 0 à 3 ans.",
+      "descriptionEn": "Confidential space for discussion and support for parents and expectant parents of children aged 0 to 3.",
+      "url": "https://www.fontainebleau.fr/index.php?id=133&no_cache=1&L=0&tx_news_pi1%5Bnews%5D=6061&cHash=9a725b2d86990b83b3c8ae441ec01131",
+      "urlStatus": "unverified",
+      "urlCheckedAt": "2026-12-29",
+      "source": "site",
+      "lastSeen": "2026-12-29",
+      "pageUrl": "/evenements/cercle-des-parents-a-la-maison-de-l-enfance-fontainebleau-5c3d8665dc/"
+    },
+    {
       "id": "EVT_d630d23f4e",
       "title": "Don du sang — La Scene du Loing, Nemours",
       "category": "Culture & Ateliers",
@@ -4096,7 +4231,7 @@
       "urlCheckedAt": "2026-12-26",
       "image": "https://img.openagenda.com/main/8d7abf2853ff471cb2e746ee42ad8ac6.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/don-du-sang-la-scene-du-loing-nemours-d630d23f4e/"
     },
     {
@@ -4123,7 +4258,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-23",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/l-illusion-comique-au-theatre-municipal-de-fontainebleau-6af382183f/"
     },
     {
@@ -4148,7 +4283,7 @@
       "descriptionEn": "Sganarelle is a drunken, facetious woodcutter whom his wife Martine passes off as a crazy doctor who only accepts he is a doctor after being beaten. What follows is a frantic series of misunderstandings and irresistible situational comedy. Set in Russia with embroidered red tunics, chapkas, and balalaikas plucked with passion and languor, here you will find all...",
       "url": "https://www.fnacspectacles.com/artist/le-medecin-malgre-lui/le-medecin-malgre-lui-de-moliere-4197689/",
       "urlStatus": "unverified",
-      "urlCheckedAt": "2026-12-26",
+      "urlCheckedAt": "2026-12-29",
       "ticketUrl": "https://www.awin1.com/pclick.php?p=45278833182&a=3117734&m=12494",
       "booking": {
         "url": "https://www.awin1.com/pclick.php?p=45278833182&a=3117734&m=12494&clickref=EVT_470b1e5a72",
@@ -4159,7 +4294,7 @@
         "samePage": true
       },
       "source": "francebillet",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/le-medecin-malgre-lui-de-moliere-le-mee-sur-seine-470b1e5a72/"
     },
     {
@@ -4272,8 +4407,35 @@
         "offer": "fnac-spectacles"
       },
       "source": "francebillet",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/mentalisme-et-humour-fabien-olicard-albert-dammarie-les-lys-eb4801e996/"
+    },
+    {
+      "id": "EVT_abfed257aa",
+      "title": "Soirée Zen",
+      "category": "Culture & Ateliers",
+      "ageMin": 0,
+      "ageMax": 99,
+      "city": "Moret-Loing-et-Orvanne",
+      "locationName": "Centre aquatique du grand Jardin, route de Saint-mammès à Moret sur Loing",
+      "lat": 48.35661,
+      "lng": 2.82107,
+      "geoSource": "city",
+      "geoApprox": true,
+      "dateType": "event",
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-06",
+      "schedule": "19h30 à 22h30",
+      "price": "",
+      "organizer": "",
+      "description": "Une soirée de détente avec accès aux saunas, hammam, grotte de sel, douches relaxantes et espace tisanerie.",
+      "descriptionEn": "A relaxing evening with access to saunas, hammam, salt cave, relaxing showers and herbal tea area.",
+      "url": "https://www.ccmsl.fr/actu-et-agendas/agenda.html#2027-02-06-soireezen",
+      "urlStatus": "ok",
+      "urlCheckedAt": "2026-12-29",
+      "source": "site",
+      "lastSeen": "2026-12-29",
+      "pageUrl": "/evenements/soiree-zen-moret-loing-et-orvanne-abfed257aa/"
     },
     {
       "id": "EVT_c64f8a19b2",
@@ -4299,7 +4461,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-23",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/les-dix-commandements-l-envie-d-aimer-fontainebleau-c64f8a19b2/"
     },
     {
@@ -4326,7 +4488,7 @@
       "urlStatus": "unverified",
       "urlCheckedAt": "2026-12-23",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/comedie-musicale-les-10-commandements-au-theatre-municipal-d-fontainebleau-d557f2d3d8/"
     },
     {
@@ -4380,7 +4542,7 @@
       "urlCheckedAt": "2026-12-23",
       "image": "https://img.openagenda.com/main/21e9fa0c27954c99a9a6045d408f4c84.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/sur-le-fil-des-emotions-fontainebleau-77-7a7730f977/"
     },
     {
@@ -4408,7 +4570,7 @@
       "urlCheckedAt": "2026-12-26",
       "image": "https://img.openagenda.com/main/e57b48c472964289bd160bb5db4c9cf8.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/don-du-sang-hotel-de-ville-fontainebleau-1ceb4a4263/"
     },
     {
@@ -4461,7 +4623,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/spectacle-et-animation-blandy-fete-les-fous-carnaval-blandy-les-tours-a458dce5cc/"
     },
     {
@@ -4488,7 +4650,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/visite-guidee-de-l-ecole-militaire-d-equitation-fontainebleau-dd672ac538/"
     },
     {
@@ -4515,7 +4677,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/new-au-theatre-municipal-de-fontainebleau-fff83c3576/"
     },
     {
@@ -4569,7 +4731,7 @@
       "urlCheckedAt": "2026-12-26",
       "image": "https://img.openagenda.com/main/f7cff338c469445aa2b97a83e555a1d6.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/don-du-sang-foyer-des-heures-claires-saint-fargeau-ponthierr-saint-fargeau-ponthierry-661e94dd62/"
     },
     {
@@ -4594,9 +4756,9 @@
       "descriptionEn": "Les rendez-vous de la Solle offers a varied cultural programme to discover in Fontainebleau.",
       "url": "https://www.fontainebleau-tourisme.com/fr/fiche/6430352/les-rendez-vous-de-la-solle/",
       "urlStatus": "ok",
-      "urlCheckedAt": "2026-12-20",
+      "urlCheckedAt": "2026-12-29",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/les-rendez-vous-de-la-solle-fontainebleau-cbbfef58ac/"
     },
     {
@@ -4621,7 +4783,7 @@
       "descriptionEn": "When the ball hits the movies! In the style of Ettore Scola's film \"Le bal\", enjoy souvenir images of your town from the 30s to the 80s, live music, humorous sketches, and a refreshment stand.",
       "url": "https://www.fnacspectacles.com/artist/cine-bal/",
       "urlStatus": "unverified",
-      "urlCheckedAt": "2026-12-26",
+      "urlCheckedAt": "2026-12-29",
       "ticketUrl": "https://www.awin1.com/pclick.php?p=44557756478&a=3117734&m=12494",
       "booking": {
         "url": "https://www.awin1.com/pclick.php?p=44557756478&a=3117734&m=12494&clickref=EVT_739f3fbe60",
@@ -4632,7 +4794,7 @@
         "samePage": true
       },
       "source": "francebillet",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/cine-bal-melun-739f3fbe60/"
     },
     {
@@ -4659,7 +4821,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/initiation-a-l-escalade-de-bloc-en-foret-de-fontainebleau-2eb6336494/"
     },
     {
@@ -4686,7 +4848,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/nouveau-initiation-au-jeu-de-paume-fontainebleau-143a5d8345/"
     },
     {
@@ -4713,7 +4875,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-23",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/theatre-representations-de-fonact-fontainebleau-98cedea51e/"
     },
     {
@@ -4740,7 +4902,7 @@
       "urlStatus": "unverified",
       "urlCheckedAt": "2026-12-23",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/apero-contes-sur-le-theme-petit-et-grand-a-l-hotel-victoria-fontainebleau-451c35e4c8/"
     },
     {
@@ -4791,7 +4953,7 @@
       "descriptionEn": "When the ball hits the movies! In the style of Ettore Scola's film \"Le bal\", enjoy souvenir images of your town from the 30s to the 80s, live music, humorous sketches, and a refreshment stand.",
       "url": "https://www.fnacspectacles.com/artist/cine-bal/",
       "urlStatus": "unverified",
-      "urlCheckedAt": "2026-12-26",
+      "urlCheckedAt": "2026-12-29",
       "ticketUrl": "https://www.awin1.com/pclick.php?p=44557756479&a=3117734&m=12494",
       "booking": {
         "url": "https://www.awin1.com/pclick.php?p=44557756479&a=3117734&m=12494&clickref=EVT_91086014b2",
@@ -4802,7 +4964,7 @@
         "samePage": true
       },
       "source": "francebillet",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/cine-bal-melun-91086014b2/"
     },
     {
@@ -4829,7 +4991,7 @@
       "urlStatus": "unverified",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/cine-debat-autour-du-film-la-ragazza-di-bube-par-flc-et-cine-fontainebleau-33b8ece2c0/"
     },
     {
@@ -4856,7 +5018,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "datatourisme",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/chateau-rosa-bonheur-exposition-la-druidesse-de-la-foret-de-thomery-962cc63d25/"
     },
     {
@@ -4883,7 +5045,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-23",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/fontainebleau-l-ouverture-cso-amateur-et-pro-27ffec68c5/"
     },
     {
@@ -4908,7 +5070,7 @@
       "descriptionEn": "Choreographed by Séverine Bidaud. Halfway between dance and theatre, this show traces the epic story of hip-hop, from the bustling streets of 1970s New York to today's international stages. This exultant testimony from a pioneer of French hip-hop culture offers an immersive vision of a festive yet committed movement. An energetic performance…",
       "url": "https://www.fnacspectacles.com/artist/hip-hop-est-ce-bien-serieux/",
       "urlStatus": "unverified",
-      "urlCheckedAt": "2026-12-26",
+      "urlCheckedAt": "2026-12-29",
       "ticketUrl": "https://www.awin1.com/pclick.php?p=45255674188&a=3117734&m=12494",
       "booking": {
         "url": "https://www.awin1.com/pclick.php?p=45255674188&a=3117734&m=12494&clickref=EVT_4d03399cc2",
@@ -4919,7 +5081,7 @@
         "samePage": true
       },
       "source": "francebillet",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/hip-hop-est-ce-bien-serieux-vaux-le-penil-4d03399cc2/"
     },
     {
@@ -4944,9 +5106,9 @@
       "descriptionEn": "Festival dedicated to opera arts taking place in Fontainebleau.",
       "url": "https://www.fontainebleau.fr/index.php?id=133&no_cache=1&L=0&tx_news_pi1%5Bnews%5D=5721&cHash=e8e04970cb97ff7aaf9e4e15b64dcbbb",
       "urlStatus": "unverified",
-      "urlCheckedAt": "2026-12-26",
+      "urlCheckedAt": "2026-12-29",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/le-festival-des-arts-de-l-opera-a-fontainebleau-cadences-lib-e5052a9be3/"
     },
     {
@@ -5000,7 +5162,7 @@
       "urlCheckedAt": "2026-12-26",
       "image": "https://img.openagenda.com/main/3d96a25de15d4954876c27a5aa13079b.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/don-du-sang-salle-de-l-orangerie-hericy-c8022a3b71/"
     },
     {
@@ -5036,7 +5198,7 @@
         "samePage": true
       },
       "source": "francebillet",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/l-invitation-le-mee-sur-seine-c32596da4d/"
     },
     {
@@ -5071,7 +5233,7 @@
         "offer": "fnac-spectacles"
       },
       "source": "francebillet",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/les-fortune-tellers-melun-f16eed1e47/"
     },
     {
@@ -5099,7 +5261,7 @@
       "urlCheckedAt": "2026-12-26",
       "image": "https://img.openagenda.com/main/437aef3cb8744ea78637ff1ccf8c6d53.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/sam-sauvage-tournee-montereau-5bd9919ed3/"
     },
     {
@@ -5180,7 +5342,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-23",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/visite-guidee-de-l-ecole-militaire-d-equitation-fontainebleau-371e1a0206/"
     },
     {
@@ -5233,7 +5395,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/visites-guidees-thematiques-en-foret-chemin-des-fontaines-to-fontainebleau-70523848a9/"
     },
     {
@@ -5284,9 +5446,9 @@
       "descriptionEn": "Les rendez-vous de la Solle offers a varied cultural programme to discover in Fontainebleau.",
       "url": "https://www.fontainebleau-tourisme.com/fr/fiche/6430352/les-rendez-vous-de-la-solle/",
       "urlStatus": "ok",
-      "urlCheckedAt": "2026-12-20",
+      "urlCheckedAt": "2026-12-29",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/les-rendez-vous-de-la-solle-fontainebleau-cd46a7b08e/"
     },
     {
@@ -5339,7 +5501,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "datatourisme",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/chateau-rosa-bonheur-exposition-la-druidesse-de-la-foret-de-thomery-0c85df0ac1/"
     },
     {
@@ -5393,7 +5555,7 @@
       "urlCheckedAt": "2026-12-26",
       "image": "https://img.openagenda.com/main/f521a17d224a410e8aff3901a70813eb.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/don-du-sang-la-scene-du-loing-nemours-3462d38b13/"
     },
     {
@@ -5464,7 +5626,7 @@
       "geoApprox": false,
       "dateType": "event",
       "startDate": "2027-03-05",
-      "endDate": "2027-03-26",
+      "endDate": "2027-03-27",
       "schedule": "",
       "price": "",
       "organizer": "",
@@ -5475,7 +5637,7 @@
       "urlCheckedAt": "2026-12-23",
       "image": "https://img.openagenda.com/main/f83516c954b44af5b210a690ea90ab78.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/lumen-photographie-2027-entre-reel-et-generation-melun-c052f19193/"
     },
     {
@@ -5510,7 +5672,7 @@
         "offer": "fnac-spectacles"
       },
       "source": "francebillet",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/tutu-chicos-mambo-dammarie-les-lys-a4e01e4a31/"
     },
     {
@@ -5561,9 +5723,9 @@
       "descriptionEn": "A national event celebrating poetry with a rich and varied programme.",
       "url": "https://www.fontainebleau.fr/index.php?id=133&no_cache=1&L=0&tx_news_pi1%5Bnews%5D=5657&cHash=450a6405fdeb4f23991fa407d6868b53",
       "urlStatus": "unverified",
-      "urlCheckedAt": "2026-12-26",
+      "urlCheckedAt": "2026-12-29",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/le-printemps-des-poetes-a-fontainebleau-d57239dcfe/"
     },
     {
@@ -5590,7 +5752,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-23",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/salon-d-art-de-printemps-d-hericy-1377caba79/"
     },
     {
@@ -5615,9 +5777,9 @@
       "descriptionEn": "A play performing at the Théâtre Municipal.",
       "url": "https://www.fontainebleau.fr/index.php?id=133&no_cache=1&L=0&tx_news_pi1%5Bnews%5D=5722&cHash=b26f28089632be3efd74c45fdefc86e3",
       "urlStatus": "unverified",
-      "urlCheckedAt": "2026-12-26",
+      "urlCheckedAt": "2026-12-29",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/theatre-spectacle-la-tendresse-fontainebleau-efa35eff3f/"
     },
     {
@@ -5644,7 +5806,7 @@
       "urlStatus": "unverified",
       "urlCheckedAt": "2026-12-23",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/visite-de-quartier-damesme-fontainebleau-6270439e18/"
     },
     {
@@ -5671,7 +5833,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-23",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/visite-guidee-de-l-ecole-militaire-d-equitation-fontainebleau-3e3723c311/"
     },
     {
@@ -5707,7 +5869,7 @@
         "samePage": true
       },
       "source": "francebillet",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/la-folle-et-inconvenante-histoire-des-femmes-dammarie-les-lys-ae5ead2547/"
     },
     {
@@ -5732,9 +5894,9 @@
       "descriptionEn": "Les rendez-vous de la Solle offers a varied cultural programme to discover in Fontainebleau.",
       "url": "https://www.fontainebleau-tourisme.com/fr/fiche/6430352/les-rendez-vous-de-la-solle/",
       "urlStatus": "ok",
-      "urlCheckedAt": "2026-12-20",
+      "urlCheckedAt": "2026-12-29",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/les-rendez-vous-de-la-solle-fontainebleau-c798a5ff65/"
     },
     {
@@ -5759,9 +5921,9 @@
       "descriptionEn": "[vc_row][vc_column][vc_column_text] Organized by the École Militaire d’Équitation, the Concours Complet Militaire invites you to four days of competition bringing together riders and horses of all levels. On the program: Young Horses, Amateur, and Pro events. [/vc_column_text][/vc_column][/vc_row]",
       "url": "https://www.grandparquet.com/event/cce-militaire-2/",
       "urlStatus": "ok",
-      "urlCheckedAt": "2026-12-20",
+      "urlCheckedAt": "2026-12-29",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/concours-complet-militaire-cce-fontainebleau-01d5fd8115/"
     },
     {
@@ -5789,7 +5951,7 @@
       "urlCheckedAt": "2026-12-26",
       "image": "https://img.openagenda.com/main/498b189c91334b679837139fff526ca9.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/don-du-sang-hotel-de-ville-fontainebleau-1fcf4af598/"
     },
     {
@@ -5814,9 +5976,9 @@
       "descriptionEn": "Explore the backstage and historical architecture of the théâtre municipal de Fontainebleau during an exclusive guided tour.",
       "url": "https://www.fontainebleau-tourisme.com/fr/fiche/5889403/visite-guidee-exclusive-du-theatre-municipal-de-fontainebleau/",
       "urlStatus": "ok",
-      "urlCheckedAt": "2026-12-20",
+      "urlCheckedAt": "2026-12-29",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/visite-guidee-exclusive-du-theatre-municipal-de-fontaineblea-fontainebleau-8a733230c5/"
     },
     {
@@ -5844,7 +6006,7 @@
       "urlCheckedAt": "2026-12-26",
       "image": "https://img.openagenda.com/main/f59cffae27e148488a75015c001ece2c.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/bibliotek-ecris-ton-histoire-montereau-7a33365be4/"
     },
     {
@@ -5869,7 +6031,7 @@
       "descriptionEn": "La Grande nuit de l'humour finally comes to Melun for a laughter-packed first edition! Come discover new comedy talent featuring Lola Le Bret with her unfiltered and offbeat humor, Clément Lefebvre with his deceptively sweet angel face, Sarah-Anna whose dark humor hits the mark every time, and David Buniak with his hilarious, crazy characters.",
       "url": "https://www.fnacspectacles.com/artist/la-grande-nuit-de-l-humour/",
       "urlStatus": "unverified",
-      "urlCheckedAt": "2026-12-26",
+      "urlCheckedAt": "2026-12-29",
       "ticketUrl": "https://www.awin1.com/pclick.php?p=44261084016&a=3117734&m=12494",
       "booking": {
         "url": "https://www.awin1.com/pclick.php?p=44261084016&a=3117734&m=12494&clickref=EVT_a2467a3ecc",
@@ -5880,7 +6042,7 @@
         "samePage": true
       },
       "source": "francebillet",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/la-grande-nuit-de-l-humour-melun-a2467a3ecc/"
     },
     {
@@ -5905,9 +6067,9 @@
       "descriptionEn": "Baroque music concert performed by Le Caravansérail featuring Bertrand Cuiller and Rachel Redmond.",
       "url": "https://www.fontainebleau.fr/index.php?id=133&no_cache=1&L=0&tx_news_pi1%5Bnews%5D=5723&cHash=4358c475a3725390717e3edbdd8e0b6d",
       "urlStatus": "unverified",
-      "urlCheckedAt": "2026-12-26",
+      "urlCheckedAt": "2026-12-29",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/another-fancy-le-caravanserail-fontainebleau-a2b7fe5418/"
     },
     {
@@ -5930,9 +6092,9 @@
       "organizer": "",
       "description": "Donel Jack'sman revient sur scène avec un nouveau one-man-show aussi drôle que percutant.Dans Arrêtez ça !, il pose son regard lucide et hilarant sur notre époque. Entre évolution du monde, absurdités du quotidien, réseaux sociaux, relations humaines et bêtise universelle, Donel décortique avec finesse tout ce qui nous fait rire… ou désespérer.Avec son énergie communicative, son sens de l'improvi…",
       "descriptionEn": "Donel Jack'sman returns to the stage with a new one-man show that is as funny as it is hard-hitting. In Arrêtez ça !, he takes a lucid and hilarious look at modern times, dismantling everyday absurdities, social media, human relationships, and universal stupidity with communicative energy and sharp improvisation.",
-      "url": "https://www.fnacspectacles.com/artist/donel-jacksman/donel-jacksman-arretez-ca-3651154/",
+      "url": "https://www.fnacspectacles.com/artist/donel-jacksman/",
       "urlStatus": "unverified",
-      "urlCheckedAt": "2026-12-26",
+      "urlCheckedAt": "2026-12-29",
       "ticketUrl": "https://www.awin1.com/pclick.php?p=45278833200&a=3117734&m=12494",
       "booking": {
         "url": "https://www.awin1.com/pclick.php?p=45278833200&a=3117734&m=12494&clickref=EVT_d1618c0096",
@@ -5943,7 +6105,7 @@
         "samePage": true
       },
       "source": "francebillet",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/donel-jack-sman-arretez-ca-le-mee-sur-seine-d1618c0096/"
     },
     {
@@ -5970,7 +6132,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-23",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/initiation-a-l-escalade-de-bloc-en-foret-de-fontainebleau-5acaba35ee/"
     },
     {
@@ -6005,7 +6167,7 @@
         "offer": "fnac-spectacles"
       },
       "source": "francebillet",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/sergio-cortes-michael-jackson-celebration-dammarie-les-lys-6056a633af/"
     },
     {
@@ -6085,7 +6247,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-23",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/visites-guidees-thematiques-en-foret-mail-henri-iv-chemin-de-fontainebleau-5b1e2038a0/"
     },
     {
@@ -6162,9 +6324,9 @@
       "descriptionEn": "Les rendez-vous de la Solle offers a varied cultural programme to discover in Fontainebleau.",
       "url": "https://www.fontainebleau-tourisme.com/fr/fiche/6430352/les-rendez-vous-de-la-solle/",
       "urlStatus": "ok",
-      "urlCheckedAt": "2026-12-20",
+      "urlCheckedAt": "2026-12-29",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/les-rendez-vous-de-la-solle-fontainebleau-981771c47f/"
     },
     {
@@ -6244,8 +6406,35 @@
       "urlCheckedAt": "2026-12-26",
       "image": "https://img.openagenda.com/main/8de2d5651d764e669018c76a456289a1.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/don-du-sang-mairie-le-mee-sur-seine-72b4457149/"
+    },
+    {
+      "id": "EVT_7f006ebc10",
+      "title": "L'École interarmées des sports fête ses 60 ans !",
+      "category": "Sport & Outdoor",
+      "ageMin": 0,
+      "ageMax": 99,
+      "city": "Fontainebleau",
+      "locationName": "Camp Guynemer",
+      "lat": 48.40781,
+      "lng": 2.70278,
+      "geoSource": "city",
+      "geoApprox": true,
+      "dateType": "event",
+      "startDate": "2027-03-17",
+      "endDate": "2027-03-17",
+      "schedule": "9h à 17h",
+      "price": "",
+      "organizer": "École interarmées des sports",
+      "description": "Journée festive et sportive célébrant les 60 ans de l'école avec cross-country, initiations et animations.",
+      "descriptionEn": "Festive and sports day celebrating the school's 60th anniversary with cross-country, taster sessions and entertainment.",
+      "url": "https://www.fontainebleau.fr/index.php?id=133&no_cache=1&L=0&tx_news_pi1%5Bnews%5D=6066&cHash=e62949266b7846d2300a00e062721308",
+      "urlStatus": "unverified",
+      "urlCheckedAt": "2026-12-29",
+      "source": "site",
+      "lastSeen": "2026-12-29",
+      "pageUrl": "/evenements/l-ecole-interarmees-des-sports-fete-ses-60-ans-fontainebleau-7f006ebc10/"
     },
     {
       "id": "EVT_392f7a07ef",
@@ -6269,9 +6458,9 @@
       "descriptionEn": "Les rendez-vous de la Solle offers a varied cultural programme to discover in Fontainebleau.",
       "url": "https://www.fontainebleau-tourisme.com/fr/fiche/6430352/les-rendez-vous-de-la-solle/",
       "urlStatus": "ok",
-      "urlCheckedAt": "2026-12-20",
+      "urlCheckedAt": "2026-12-29",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/les-rendez-vous-de-la-solle-fontainebleau-392f7a07ef/"
     },
     {
@@ -6299,7 +6488,7 @@
       "urlCheckedAt": "2026-12-26",
       "image": "https://img.openagenda.com/main/35cda35a8b0e416db0feb470c162f031.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/don-du-sang-salle-des-fetes-milly-la-foret-dc3755edc4/"
     },
     {
@@ -6324,9 +6513,9 @@
       "descriptionEn": "Le Grand Parquet hosts Jump & Joy! Four days of intense competition, equestrian passion, and friendly atmosphere await you in the heart of Le Grand Parquet. Professional riders, amateurs, and young talents will gather on challenging courses to take on sporting challenges and share their love of show jumping.",
       "url": "https://www.fontainebleau-tourisme.com/fr/fiche/7656328/jump-joy-grand-national/",
       "urlStatus": "ok",
-      "urlCheckedAt": "2026-12-20",
+      "urlCheckedAt": "2026-12-29",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/jump-et-joy-grand-national-fontainebleau-f590867788/"
     },
     {
@@ -6351,7 +6540,7 @@
       "descriptionEn": "Presented by J.P.R Production. The city of Le Mée-sur-Seine in agreement with J.P.R Production presents featuring: DJ MIKE P, BENNY-B, Génération Boys Band (Frank Delay from 2Be3 & Chris Keller from G-Squad) and…",
       "url": "https://www.fnacspectacles.com/artist/ambiance-90/",
       "urlStatus": "unverified",
-      "urlCheckedAt": "2026-12-26",
+      "urlCheckedAt": "2026-12-29",
       "ticketUrl": "https://www.awin1.com/pclick.php?p=45278832863&a=3117734&m=12494",
       "booking": {
         "url": "https://www.awin1.com/pclick.php?p=45278832863&a=3117734&m=12494&clickref=EVT_324e1d16d5",
@@ -6363,8 +6552,35 @@
       },
       "image": "https://img.openagenda.com/main/b1615f8301a8404084a956ce11aee0af.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/ambiance-90-le-mee-sur-seine-324e1d16d5/"
+    },
+    {
+      "id": "EVT_23c2053b89",
+      "title": "Cercle des parents à la Maison de l'Enfance",
+      "category": "Culture & Ateliers",
+      "ageMin": 0,
+      "ageMax": 3,
+      "city": "Fontainebleau",
+      "locationName": "La Maison de l'Enfance, 6 rue Anne-Marie Javouhey",
+      "lat": 48.40781,
+      "lng": 2.70278,
+      "geoSource": "city",
+      "geoApprox": true,
+      "dateType": "event",
+      "startDate": "2027-03-19",
+      "endDate": "2027-03-19",
+      "schedule": "10h à 11h30",
+      "price": "",
+      "organizer": "La Maison de l'Enfance en partenariat avec l'association 1 000 Jours Ensemble",
+      "description": "Un atelier d'échange pour les futurs parents et ceux ayant un enfant jusqu'à 3 ans, animé par des professionnels pour partager conseils et soutien.",
+      "descriptionEn": "A discussion workshop for expectant parents and those with a child up to 3 years old, led by professionals to share advice and support.",
+      "url": "https://www.fontainebleau.fr/index.php?id=133&no_cache=1&L=0&tx_news_pi1%5Bnews%5D=6062&cHash=f323711c08d429e0a85ae8cb1c87fc9f",
+      "urlStatus": "unverified",
+      "urlCheckedAt": "2026-12-29",
+      "source": "site",
+      "lastSeen": "2026-12-29",
+      "pageUrl": "/evenements/cercle-des-parents-a-la-maison-de-l-enfance-fontainebleau-23c2053b89/"
     },
     {
       "id": "EVT_6e67507457",
@@ -6390,7 +6606,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-23",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/concerts-de-thomas-hengelbrock-et-de-l-ensemble-et-choeur-ba-fontainebleau-6e67507457/"
     },
     {
@@ -6415,7 +6631,7 @@
       "descriptionEn": "Atelier Théâtre Actuel. Mysteries, witchcraft, plots… a fascinating journey back in time to the heart of an incredible criminal affair that shocked the reign of Louis XIV. Paris, June 1709.",
       "url": "https://www.fnacspectacles.com/artist/conspirations/conspirations-espace-nino-ferrer-dammarie-les-lys-4199883/",
       "urlStatus": "unverified",
-      "urlCheckedAt": "2026-12-26",
+      "urlCheckedAt": "2026-12-29",
       "ticketUrl": "https://www.awin1.com/pclick.php?p=45361274739&a=3117734&m=12494",
       "booking": {
         "url": "https://www.awin1.com/pclick.php?p=45361274739&a=3117734&m=12494&clickref=EVT_23caaa72af",
@@ -6427,7 +6643,7 @@
       },
       "image": "https://img.openagenda.com/main/02b0021482054609bf66f9d116d15fa7.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/conspirations-espace-nino-ferrer-dammarie-les-lys-23caaa72af/"
     },
     {
@@ -6455,7 +6671,7 @@
       "urlCheckedAt": "2026-12-26",
       "image": "https://img.openagenda.com/main/22e0380e4fdd47b7b485cf6f523212c2.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/don-du-sang-salle-marcel-pagnol-champagne-sur-seine-1d7504352a/"
     },
     {
@@ -6480,9 +6696,9 @@
       "descriptionEn": "Les rendez-vous de la Solle offers a varied cultural programme to discover in Fontainebleau.",
       "url": "https://www.fontainebleau-tourisme.com/fr/fiche/6430352/les-rendez-vous-de-la-solle/",
       "urlStatus": "ok",
-      "urlCheckedAt": "2026-12-20",
+      "urlCheckedAt": "2026-12-29",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/les-rendez-vous-de-la-solle-fontainebleau-77c30ec639/"
     },
     {
@@ -6507,10 +6723,10 @@
       "descriptionEn": "les arpenteurs de l'invisible - Florian Goetz and Jérémie Sonntag",
       "url": "https://openagenda.com/culture/events/poiesis-4402184",
       "urlStatus": "ok",
-      "urlCheckedAt": "2026-12-20",
+      "urlCheckedAt": "2026-12-29",
       "image": "https://img.openagenda.com/main/cf794452bd9143ca90c2574edcfd2e8d.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/poiesis-fontainebleau-ed4a1d5bcb/"
     },
     {
@@ -6535,7 +6751,7 @@
       "descriptionEn": "The Festival Django Reinhardt comes to L'Escale for an exceptional evening of jazz music!",
       "url": "https://www.fnacspectacles.com/artist/carte-blanche/",
       "urlStatus": "unverified",
-      "urlCheckedAt": "2026-12-26",
+      "urlCheckedAt": "2026-12-29",
       "ticketUrl": "https://www.awin1.com/pclick.php?p=45111232245&a=3117734&m=12494",
       "booking": {
         "url": "https://www.awin1.com/pclick.php?p=45111232245&a=3117734&m=12494&clickref=EVT_60c2bb3c8f",
@@ -6547,7 +6763,7 @@
       },
       "image": "https://img.openagenda.com/main/ef6388a1807e446289722fbcb6add81f.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/carte-blanche-au-festival-django-reinhardt-melun-60c2bb3c8f/"
     },
     {
@@ -6574,7 +6790,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-23",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/les-aventurieres-de-minuit-fontainebleau-81c589d5b1/"
     },
     {
@@ -6653,7 +6869,7 @@
       "urlStatus": "unverified",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/theatre-jeune-public-les-aventuriers-de-minuit-fontainebleau-0c0e83fde4/"
     },
     {
@@ -6681,7 +6897,7 @@
       "urlCheckedAt": "2026-12-23",
       "image": "https://img.openagenda.com/main/7f4d3970dd7b46ba8fc24ccb64325ddf.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/la-jalousie-tournee-montereau-81279d87c1/"
     },
     {
@@ -6708,7 +6924,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-23",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/les-rendez-vous-de-la-solle-fontainebleau-73aa92ea3d/"
     },
     {
@@ -6761,7 +6977,7 @@
       "urlStatus": "ok",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/concert-de-luiza-fontainebleau-c4c9688300/"
     },
     {
@@ -6788,7 +7004,7 @@
       "urlStatus": "unverified",
       "urlCheckedAt": "2026-12-26",
       "source": "site",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/luiza-au-theatre-municipal-de-fontainebleau-f6383c3a68/"
     },
     {
@@ -6813,7 +7029,7 @@
       "descriptionEn": "\"N.Ormes\" is a circus show in which the duo Agathe & Adrien push the limits and expectations of their own bodies, as well as gender norms.",
       "url": "https://www.fnacspectacles.com/artist/n-ormes/n-ormes-agathe-et-adrien-tournee-3914914/",
       "urlStatus": "unverified",
-      "urlCheckedAt": "2026-12-26",
+      "urlCheckedAt": "2026-12-29",
       "ticketUrl": "https://www.awin1.com/pclick.php?p=45255676394&a=3117734&m=12494",
       "booking": {
         "url": "https://www.awin1.com/pclick.php?p=45255676394&a=3117734&m=12494&clickref=EVT_12bff92c37",
@@ -6825,7 +7041,7 @@
       },
       "image": "https://img.openagenda.com/main/6958d43c144f4d91a770ac8e0c9aafab.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/n-ormes-agathe-et-adrien-tournee-vaux-le-penil-12bff92c37/"
     },
     {
@@ -6848,22 +7064,230 @@
       "organizer": "Inglorious Prod",
       "description": "Verino explore une nouvelle fois la complexité des tensions qui nous habitent. Ancré dans le sol mais les pieds dans le vide, il navigue avec agilité pour tenter de trouver un peu de stabilité au…",
       "descriptionEn": "Verino once again explores the complexity of our inner tensions. Grounded yet on the edge, he navigates with agility in an attempt to find a little stability.",
-      "url": "https://www.fnacspectacles.com/artist/verino/verino-rodeo-tournee-3773363/",
-      "urlStatus": "unverified",
-      "urlCheckedAt": "2026-12-26",
+      "url": "https://openagenda.com/seeticket/events/verino-2442316",
+      "urlStatus": "ok",
+      "urlCheckedAt": "2026-12-29",
       "ticketUrl": "https://www.awin1.com/pclick.php?p=45078938990&a=3117734&m=12494",
       "booking": {
         "url": "https://www.awin1.com/pclick.php?p=45078938990&a=3117734&m=12494&clickref=EVT_6a1c4f2966",
         "label": "Billets",
         "labelEn": "Tickets",
         "provider": "Fnac Spectacles",
-        "offer": "fnac-spectacles",
-        "samePage": true
+        "offer": "fnac-spectacles"
       },
       "image": "https://img.openagenda.com/main/78b3f55423fe46c6ba63173a0358720f.base.image.jpg",
       "source": "openagenda",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-29",
       "pageUrl": "/evenements/verino-rodeo-tournee-dammarie-les-lys-6a1c4f2966/"
+    },
+    {
+      "id": "EVT_ab686adf3f",
+      "title": "GUS ILLUSIONNISTE",
+      "category": "Scène & Spectacles",
+      "ageMin": 0,
+      "ageMax": 99,
+      "city": "Dammarie-les-Lys",
+      "locationName": "Espace Pierre Bachelet",
+      "lat": 48.51877,
+      "lng": 2.62261,
+      "geoSource": "feed",
+      "geoApprox": false,
+      "dateType": "event",
+      "startDate": "2027-03-27",
+      "endDate": "2027-03-27",
+      "schedule": "",
+      "price": "De 35 € à 46 €",
+      "organizer": "",
+      "description": "Avec ce nouveau spectacle, Gus voit les choses en grand ! Ses nouvelles illusions, encore plus spectaculaires vous feront voyager jusqu'en haute montagne. Gus garde le côté poétique et interactif…",
+      "descriptionEn": "With this new show, Gus is thinking big! His new, even more spectacular illusions will take you high into the mountains. Gus retains his poetic and interactive style...",
+      "url": "https://www.fnacspectacles.com/artist/gus/",
+      "urlStatus": "unverified",
+      "urlCheckedAt": "2026-12-29",
+      "ticketUrl": "https://www.awin1.com/pclick.php?p=44468867164&a=3117734&m=12494",
+      "booking": {
+        "url": "https://www.awin1.com/pclick.php?p=44468867164&a=3117734&m=12494&clickref=EVT_ab686adf3f",
+        "label": "Billets",
+        "labelEn": "Tickets",
+        "provider": "Fnac Spectacles",
+        "offer": "fnac-spectacles",
+        "samePage": true
+      },
+      "image": "https://img.openagenda.com/main/bbcd9fe4c8e74af79000fbc30157acce.base.image.jpg",
+      "source": "openagenda",
+      "lastSeen": "2026-12-29",
+      "pageUrl": "/evenements/gus-illusionniste-dammarie-les-lys-ab686adf3f/"
+    },
+    {
+      "id": "EVT_ac2b6d72ce",
+      "title": "Initiation à l'escalade de bloc en forêt",
+      "category": "Sport & Outdoor",
+      "ageMin": 0,
+      "ageMax": 99,
+      "city": "Fontainebleau",
+      "locationName": "",
+      "lat": 48.40781,
+      "lng": 2.70278,
+      "geoSource": "city",
+      "geoApprox": true,
+      "dateType": "event",
+      "startDate": "2027-03-27",
+      "endDate": "2027-03-27",
+      "schedule": "",
+      "price": "Adulte : 42 €, Enfant (7-9 ans) : 34 €. Sortie soumise à un nombre minimum de p…",
+      "organizer": "",
+      "description": "Atelier d'initiation à la pratique de l'escalade de bloc au cœur de la forêt.",
+      "descriptionEn": "Introductory bouldering workshop in the heart of the forest.",
+      "url": "https://www.fontainebleau-tourisme.com/fr/fiche/6666649/initiation-a-lescalade-de-bloc-en-foret/",
+      "urlStatus": "ok",
+      "urlCheckedAt": "2026-12-29",
+      "source": "site",
+      "lastSeen": "2026-12-29",
+      "pageUrl": "/evenements/initiation-a-l-escalade-de-bloc-en-foret-fontainebleau-ac2b6d72ce/"
+    },
+    {
+      "id": "EVT_a5490568fb",
+      "title": "Journées des plantes & Art du jardin - Fête du Printemps à Fontainebleau",
+      "category": "Sport & Outdoor",
+      "ageMin": 0,
+      "ageMax": 99,
+      "city": "Fontainebleau",
+      "locationName": "Le Grand Parquet, Stade Equestre du Grand Parquet Route d'Orléans, Fontainebleau, 77300, France",
+      "lat": 48.39283,
+      "lng": 2.67347,
+      "geoSource": "venue",
+      "geoApprox": false,
+      "dateType": "event",
+      "startDate": "2027-03-27",
+      "endDate": "2027-03-28",
+      "schedule": "",
+      "price": "Plein tarif : 8 €. Gratuit pour les moins de 12 ans. Pass week-end 2 jours : 14…",
+      "organizer": "Fontainebleau Tourisme",
+      "description": "[vc_row][vc_column][vc_column_text] Cette nouvelle édition se tiendra les 27 et 28 mars et rassemblera plus d’une centaine de professionnels : pépiniéristes spécialisés, horticulteurs, artisans d’art, paysagistes, experts en outillage et créateurs de décoration extérieure. L’exposition-vente proposera également une offre élargie autour de l’art de vivre au jardin. Au programme, de nombreuses démo…",
+      "descriptionEn": "[vc_row][vc_column][vc_column_text] This new edition will take place on March 27 and 28, bringing together over a hundred professionals: specialist nursery owners, horticulturists, craftspeople, landscapers, tool experts, and outdoor decor creators. The exhibition and sale will also feature an expanded selection around garden living. On the program: numerous demos...",
+      "url": "https://www.fontainebleau-tourisme.com/fr/fiche/6033760/journees-des-plantes-art-du-jardin-fete-du-printemps-a-fontainebleau/",
+      "urlStatus": "ok",
+      "urlCheckedAt": "2026-12-29",
+      "source": "site",
+      "lastSeen": "2026-12-29",
+      "pageUrl": "/evenements/journees-des-plantes-et-art-du-jardin-fete-du-printemps-a-fo-fontainebleau-a5490568fb/"
+    },
+    {
+      "id": "EVT_2ff881d3a8",
+      "title": "Les Grands Enfants - Tournée",
+      "category": "Scène & Spectacles",
+      "ageMin": 0,
+      "ageMax": 99,
+      "city": "Melun",
+      "locationName": "L'Escale",
+      "lat": 48.5296,
+      "lng": 2.66378,
+      "geoSource": "feed",
+      "geoApprox": false,
+      "dateType": "event",
+      "startDate": "2027-03-27",
+      "endDate": "2027-03-27",
+      "schedule": "",
+      "price": "De 29 € à 36,10 €",
+      "organizer": "",
+      "description": "GRANDS ENFANTS Une comédie sur les parents, les enfants, les amis. Sami et Thomas sont les meilleurs amis du monde depuis toujours, à tel point que leurs enfants respectifs, se sont mariés ensemble.",
+      "descriptionEn": "GRANDS ENFANTS A comedy about parents, children, and friends. Sami and Thomas have been best friends forever, so much so that their respective children married each other.",
+      "url": "https://www.fnacspectacles.com/artist/les-grands-enfants/",
+      "urlStatus": "unverified",
+      "urlCheckedAt": "2026-12-29",
+      "ticketUrl": "https://www.awin1.com/pclick.php?p=44372407963&a=3117734&m=12494",
+      "booking": {
+        "url": "https://www.awin1.com/pclick.php?p=44372407963&a=3117734&m=12494&clickref=EVT_2ff881d3a8",
+        "label": "Billets",
+        "labelEn": "Tickets",
+        "provider": "Fnac Spectacles",
+        "offer": "fnac-spectacles",
+        "samePage": true
+      },
+      "image": "https://img.openagenda.com/main/bfef3c6e9de04e7dbd43677902b50304.base.image.jpg",
+      "source": "openagenda",
+      "lastSeen": "2026-12-29",
+      "pageUrl": "/evenements/les-grands-enfants-tournee-melun-2ff881d3a8/"
+    },
+    {
+      "id": "EVT_c64a26ddad",
+      "title": "Nouveau ! Initiation au jeu de paume",
+      "category": "Sport & Outdoor",
+      "ageMin": 0,
+      "ageMax": 99,
+      "city": "Fontainebleau",
+      "locationName": "Fontainebleau",
+      "lat": 48.40168,
+      "lng": 2.70086,
+      "geoSource": "ban",
+      "geoApprox": false,
+      "dateType": "event",
+      "startDate": "2027-03-27",
+      "endDate": "2027-03-27",
+      "schedule": "",
+      "price": "Plein tarif : 25 € (A partir de 7 ans). Durée : 1h15 Séance garantie à partir d…",
+      "organizer": "",
+      "description": "Session d'initiation sportive pour découvrir les règles et la pratique du jeu de paume.",
+      "descriptionEn": "Introductory sports session to learn the rules and play jeu de paume.",
+      "url": "https://www.fontainebleau-tourisme.com/fr/fiche/7530889/nouveau-initiation-au-jeu-de-paume/",
+      "urlStatus": "ok",
+      "urlCheckedAt": "2026-12-29",
+      "source": "site",
+      "lastSeen": "2026-12-29",
+      "pageUrl": "/evenements/nouveau-initiation-au-jeu-de-paume-fontainebleau-c64a26ddad/"
+    },
+    {
+      "id": "EVT_8300c914ad",
+      "title": "Stage photographique magie de la forêt",
+      "category": "Culture & Ateliers",
+      "ageMin": 0,
+      "ageMax": 99,
+      "city": "Fontainebleau",
+      "locationName": "",
+      "lat": 48.40781,
+      "lng": 2.70278,
+      "geoSource": "city",
+      "geoApprox": true,
+      "dateType": "event",
+      "startDate": "2027-03-27",
+      "endDate": "2027-03-27",
+      "schedule": "",
+      "price": "Tarif unique : 49 €. Activité soumise à un nombre minimum de participants.",
+      "organizer": "",
+      "description": "Stage de perfectionnement photographique axé sur l'atmosphère magique de la forêt.",
+      "descriptionEn": "Advanced photography workshop focusing on the magical atmosphere of the forest.",
+      "url": "https://www.fontainebleau-tourisme.com/fr/fiche/6851770/stage-photographique-magie-de-la-foret/",
+      "urlStatus": "ok",
+      "urlCheckedAt": "2026-12-29",
+      "source": "site",
+      "lastSeen": "2026-12-29",
+      "pageUrl": "/evenements/stage-photographique-magie-de-la-foret-fontainebleau-8300c914ad/"
+    },
+    {
+      "id": "EVT_346891866a",
+      "title": "Visite guidée de l'Ecole Militaire d'Equitation",
+      "category": "Culture & Ateliers",
+      "ageMin": 0,
+      "ageMax": 99,
+      "city": "Fontainebleau",
+      "locationName": "",
+      "lat": 48.40781,
+      "lng": 2.70278,
+      "geoSource": "city",
+      "geoApprox": true,
+      "dateType": "event",
+      "startDate": "2027-03-27",
+      "endDate": "2027-03-27",
+      "schedule": "",
+      "price": "Tarif: - adulte: 16 € - enfants (6-12 ans): 10€.",
+      "organizer": "",
+      "description": "Visite guidée pour explorer l'École Militaire d'Équitation à Fontainebleau.",
+      "descriptionEn": "Guided tour to explore the École Militaire d'Équitation in Fontainebleau.",
+      "url": "https://www.fontainebleau-tourisme.com/fr/fiche/6050934/visite-guidee-de-lecole-militaire-dequitation/",
+      "urlStatus": "ok",
+      "urlCheckedAt": "2026-12-29",
+      "source": "site",
+      "lastSeen": "2026-12-29",
+      "pageUrl": "/evenements/visite-guidee-de-l-ecole-militaire-d-equitation-fontainebleau-346891866a/"
     }
   ]
 }

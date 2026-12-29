@@ -11,6 +11,24 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:EVT_7d3b1f5bd9@fontainebleaulive.fr
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Braderie solidaire
+LOCATION:CAC\, 2 rue du Clos Blanchet\, Moret-Loing-et-Orvanne
+DESCRIPTION:Horaires : 14h à 18h\n\nBraderie caritative ouverte au public.
+ \n\nOrganisateur : https://www.ccmsl.fr/actu-et-agendas/agenda.html#2026-1
+ 2-30-braderiesolidaire\n\nFiche : https://fontainebleaulive.fr/evenements/
+ braderie-solidaire-moret-loing-et-orvanne-7d3b1f5bd9/\n\nInformations coll
+ ectées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/braderie-solidaire-moret-loing-
+ et-orvanne-7d3b1f5bd9/
+CATEGORIES:Culture & Ateliers
+GEO:48.37221;2.81435
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_9010a6c514@fontainebleaulive.fr
 DTSTAMP:20261103T000000Z
 DTSTART;VALUE=DATE:20261231
@@ -26,6 +44,25 @@ DESCRIPTION:Horaires : Trois séances : 17h30\, 20h et 22h30\n\nTarif : Com
 URL:https://fontainebleaulive.fr/evenements/paisible-retraite-spectacle-de-
  la-saint-sylvestre-moret-loing-et-orvanne-9010a6c514/
 CATEGORIES:Scène & Spectacles
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_5524f4e8ce@fontainebleaulive.fr
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Conférence " Rencontrer "
+LOCATION:Maison des Associations\, 25 Ter rue du Port\, Moret-Loing-et-Orva
+ nne
+DESCRIPTION:Horaires : 16h\n\nConférence thématique intitulée Rencontrer
+ .\n\nOrganisateur : https://www.ccmsl.fr/actu-et-agendas/agenda.html#2027-
+ 01-10-conferencerencontrer\n\nFiche : https://fontainebleaulive.fr/eveneme
+ nts/conference-rencontrer-moret-loing-et-orvanne-5524f4e8ce/\n\nInformatio
+ ns collectées automatiquement : vérifiez-les auprès de l’organisateur
+ .
+URL:https://fontainebleaulive.fr/evenements/conference-rencontrer-moret-loi
+ ng-et-orvanne-5524f4e8ce/
+CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -47,8 +84,64 @@ CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_da7a0a4ea0@fontainebleaulive.fr
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Concerts à la ferme
+LOCATION:Fontaine de Dy\, Moret-Loing-et-Orvanne
+DESCRIPTION:Horaires : 18h\n\nReprésentation musicale et repas à la ferme
+ .\n\nOrganisateur : https://www.ccmsl.fr/actu-et-agendas/agenda.html#2027-
+ 01-16-concertsalaferme\n\nFiche : https://fontainebleaulive.fr/evenements/
+ concerts-a-la-ferme-moret-loing-et-orvanne-da7a0a4ea0/\n\nInformations col
+ lectées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/concerts-a-la-ferme-moret-loing
+ -et-orvanne-da7a0a4ea0/
+CATEGORIES:Scène & Spectacles
+GEO:48.37895;2.78603
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_1cbd96da27@fontainebleaulive.fr
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Après-midi Jeux & Galette des Rois
+LOCATION:Foyer polyvalent\, 16 rue des Joncs\, Moret-Loing-et-Orvanne
+DESCRIPTION:Horaires : 14h\n\nAprès-midi ludique autour des jeux suivie d'
+ une dégustation de la galette des rois.\n\nOrganisateur : https://www.ccm
+ sl.fr/actu-et-agendas/agenda.html#2027-01-17-apresmidijeuxgalettedesrois\n
+ \nFiche : https://fontainebleaulive.fr/evenements/apres-midi-jeux-et-galet
+ te-des-rois-moret-loing-et-orvanne-1cbd96da27/\n\nInformations collectées
+  automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/apres-midi-jeux-et-galette-des-
+ rois-moret-loing-et-orvanne-1cbd96da27/
+CATEGORIES:Culture & Ateliers
+GEO:48.349;2.85177
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_03543259e4@fontainebleaulive.fr
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:En attendant l'ortho\, je fais quoi ?
+LOCATION:Médiathèque Sarah Bernhardt\, 5 rue Claude Bernard\, Moret-Loing
+ -et-Orvanne
+DESCRIPTION:Horaires : 17h à 19h\n\nAteliers d'accompagnement pour les fam
+ illes en attente de prise en charge orthophonique.\n\nOrganisateur : https
+ ://www.ccmsl.fr/actu-et-agendas/agenda.html#2027-01-20-enattendantlorthoje
+ faisquoi\n\nFiche : https://fontainebleaulive.fr/evenements/en-attendant-l
+ -ortho-je-fais-quoi-moret-loing-et-orvanne-03543259e4/\n\nInformations col
+ lectées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/en-attendant-l-ortho-je-fais-qu
+ oi-moret-loing-et-orvanne-03543259e4/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_8ae7324d62@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270125
 SUMMARY:Le Dindon de Georges Feydeau
@@ -68,8 +161,27 @@ CATEGORIES:Scène & Spectacles
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_e932957cb2@fontainebleaulive.fr
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Soirée coucous
+LOCATION:Maison des Associations\, 25 Ter rue du Port\, Moret-Loing-et-Orva
+ nne
+DESCRIPTION:Horaires : 19h30\n\nSoirée festive animée par le DJ Dany auto
+ ur d'un couscous.\n\nOrganisateur : https://www.ccmsl.fr/actu-et-agendas/a
+ genda.html#2027-01-23-soireecoucous\n\nFiche : https://fontainebleaulive.f
+ r/evenements/soiree-coucous-moret-loing-et-orvanne-e932957cb2/\n\nInformat
+ ions collectées automatiquement : vérifiez-les auprès de l’organisate
+ ur.
+URL:https://fontainebleaulive.fr/evenements/soiree-coucous-moret-loing-et-o
+ rvanne-e932957cb2/
+CATEGORIES:Scène & Spectacles
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_f9ef869b0c@fontainebleaulive.fr
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Don du sang — Salle Roland Dagnaud\, Moret-Loing-Et-Orvanne
@@ -85,6 +197,25 @@ URL:https://fontainebleaulive.fr/evenements/don-du-sang-salle-roland-dagnau
  d-moret-loing-et-orvanne-f9ef869b0c/
 CATEGORIES:Culture & Ateliers
 GEO:48.37378;2.82061
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_abfed257aa@fontainebleaulive.fr
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Soirée Zen
+LOCATION:Centre aquatique du grand Jardin\, route de Saint-mammès à Moret
+  sur Loing\, Moret-Loing-et-Orvanne
+DESCRIPTION:Horaires : 19h30 à 22h30\n\nUne soirée de détente avec accè
+ s aux saunas\, hammam\, grotte de sel\, douches relaxantes et espace tisan
+ erie.\n\nOrganisateur : https://www.ccmsl.fr/actu-et-agendas/agenda.html#2
+ 027-02-06-soireezen\n\nFiche : https://fontainebleaulive.fr/evenements/soi
+ ree-zen-moret-loing-et-orvanne-abfed257aa/\n\nInformations collectées aut
+ omatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/soiree-zen-moret-loing-et-orvan
+ ne-abfed257aa/
+CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
