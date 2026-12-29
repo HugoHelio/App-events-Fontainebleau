@@ -146,13 +146,20 @@ function ageLabel(e) {
  * schema.org Offer, only when the price text is unambiguous. "Gratuit pour les adhérents" or
  * "10 € (plein), 8 € (réduit), gratuit -12 ans" would become a false price in a search result;
  * the page still shows the full text.
+ *
+ * 29/12 (Search Console, "Events" report): a range gives its lowest price, as Google asks
+ * ("De 20 € à 50 €", "À partir de 39 €"). `availability` only when we know it: sold out, or free
+ * with no booking. A paid or booked outing never claims seats we have not checked; `validFrom`
+ * (opening of sales) is not in any of our sources, so it stays out, and so does `performer`.
  */
 function offers(e, url) {
-  const p = String(e.price || '').trim();
-  if (/^(gratuit|entr[ée]e libre|acc[èe]s libre)( sur (r[ée]servation|inscription))?$/i.test(p)) {
-    return { '@type': 'Offer', price: 0, priceCurrency: 'EUR', url };
+  const p = String(e.price || '').trim().replace(/\s*\.$/, '');
+  if (/^complet$/i.test(p)) return { '@type': 'Offer', availability: 'https://schema.org/SoldOut', url };
+  const free = /^(?:gratuit|entr[ée]e libre|acc[èe]s libre|gratuit \/ entr[ée]e libre)([. ]+sur (?:r[ée]servation|inscription))?$/i.exec(p);
+  if (free) {
+    return { '@type': 'Offer', price: 0, priceCurrency: 'EUR', availability: free[1] ? undefined : 'https://schema.org/InStock', url };
   }
-  const m = /^(\d+(?:[.,]\d{1,2})?)\s*€$/.exec(p);
+  const m = /^(?:[àa] partir de |de (?=.* à ))?(\d+(?:[.,]\d{1,2})?)\s*€(?: à \d+(?:[.,]\d{1,2})?\s*€)?$/i.exec(p);
   return m ? { '@type': 'Offer', price: Number(m[1].replace(',', '.')), priceCurrency: 'EUR', url } : undefined;
 }
 
@@ -334,6 +341,39 @@ ${toTop ? `${TOP_LINK}\n` : ''}${titleEn || toTop ? `<script>\n${titleEn ? `${LA
 const eventItem = (e) =>
   `<li><a href="${esc(e.pagePath)}">${esc(e.title)}</a><small>${esc(dateLabel(e))} · ${esc(e.locationName || e.city)}</small></li>`;
 
+// The organisers' own websites, by name as our sources write it. Hand-written: an event's link often
+// goes to the tourist office or a ticket shop, which is not the organiser's site. Unknown: no url.
+const ORGANIZER_SITES = [
+  [/^ch[âa]teau de fontainebleau$/i, 'https://www.chateaudefontainebleau.fr/'],
+  [/^ch[âa]teau de vaux-le-vicomte$/i, 'https://vaux-le-vicomte.com/'],
+  [/^ch[âa]teau de blandy/i, 'https://www.chateau-blandy.fr/'],
+  [/^mus[ée]e de pr[ée]histoire d.[îi]le-de-france$/i, 'https://www.musee-prehistoire-idf.fr/'],
+  [/^mus[ée]e d[ée]partemental des peintres de barbizon$/i, 'https://www.musee-peintres-barbizon.fr/'],
+  [/^(ville de fontainebleau|th[ée][âa]tre municipal de fontainebleau|m[ée]diath[èe]que de la charit[ée] royale)$/i, 'https://www.fontainebleau.fr/'],
+  [/^fontainebleau tourisme$/i, 'https://www.fontainebleau-tourisme.com/'],
+  [/^(ccmsl|communaut[ée] de communes moret seine & loing)$/i, 'https://www.ccmsl.fr/'],
+  [/^(mairie de|ville de)? ?barbizon$/i, 'https://www.barbizon.fr/'],
+  [/^(mairie de|ville de)? ?bourron-marlotte$/i, 'https://bourronmarlotte.fr/'],
+  [/^(mairie de|ville de)? ?samois-sur-seine$/i, 'https://samois-sur-seine.fr/'],
+  [/^(ville|mairie) d.h[ée]ricy$/i, 'https://www.hericy.fr/'],
+  [/^(le ch[âa]telet-en-brie|ccas de la ville)$/i, 'https://www.chatelet-en-brie.fr/', /chatelet-en-brie\.fr/],
+  [/^m[ée]diath[èe]que de milly-la-for[êe]t$/i, 'https://www.milly-la-foret.fr/'],
+  [/^maison des artisans d.art$/i, 'https://maisonartisansdartfontainebleau.com/'],
+  [/^p[ôo]le missionnaire (catholique )?de fontainebleau$/i, 'https://polefontainebleau.fr/'],
+  [/^(flc fontainebleau|maison des associations flc)$/i, 'https://www.flc-fontainebleau.fr/'],
+  [/^les amis de la for[êe]t de fontainebleau$/i, 'https://www.aaff.fr/'],
+  [/^grand parquet endurance$/i, 'https://grandparquetendurance.com/'],
+  [/^avon athl[ée]tisme club$/i, 'https://www.avonathletismeclub.fr/'],
+  [/^thalie th[ée][âa]tre$/i, 'https://www.thalietheatre.com/'],
+  [/^econature$/i, 'https://www.eco-nature.org/'],
+  [/^insead$/i, 'https://www.insead.edu/'],
+];
+function organizerSite(e) {
+  const name = String(e.organizer || '').trim();
+  const hit = ORGANIZER_SITES.find(([re, , link]) => re.test(name) && (!link || link.test(e.url || '')));
+  return hit ? hit[1] : undefined;
+}
+
 function eventLd(e, canonical) {
   const link = safeUrl(e.url);
   const place = {
@@ -353,13 +393,13 @@ function eventLd(e, canonical) {
     name: e.title,
     startDate: e.startDate,
     endDate: e.endDate || e.startDate,
-    description: truncate(e.description, 500) || undefined,
+    description: truncate(e.description, 500) || eventDescription(e),
     eventStatus: 'https://schema.org/EventScheduled',
     eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
     location: place,
     image: [safeUrl(e.image) || OG_IMAGE],
     url: canonical,
-    organizer: e.organizer ? { '@type': 'Organization', name: e.organizer } : undefined,
+    organizer: e.organizer ? { '@type': 'Organization', name: e.organizer, url: organizerSite(e) } : undefined,
     offers: offers(e, link || undefined),
     typicalAgeRange: (min > 0 || max < 99) ? `${min}-${max < 99 ? max : ''}` : undefined,
   };

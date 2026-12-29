@@ -37,6 +37,9 @@ const isTicketUrl = (u) => typeof u === 'string' && TICKET_URL.test(u);
 
 // Products that are not outings: gift cards, packages, theme parks far away anyway.
 const EXCLUDED_CATEGORIES = /carte cadeau|tourisme et s[ée]jours|parc d.attraction/i;
+// A monument's plain entrance ticket is not an outing: the château's was listed as an event of
+// 1 January, a day it is closed (29/12).
+const EXCLUDED_TITLES = /billet d.entr[ée]e/i;
 // Everything the feed sells here is a show, except exhibitions and visits.
 const CULTURE_CATEGORIES = /expo|mus[ée]e|visite|aquarium/i;
 
@@ -239,7 +242,7 @@ async function load({ today, windowEnd, file } = {}) {
       meta.inZone++;
       const date = isoDate(row.event_date);
       if (!date || date < today || date > windowEnd) return;
-      if (EXCLUDED_CATEGORIES.test(row.merchant_category) || !String(row.venue_name || '').replace('.', '').trim()) { meta.excluded++; return; }
+      if (EXCLUDED_CATEGORIES.test(row.merchant_category) || EXCLUDED_TITLES.test(row.event_name || row.product_name || '') || !String(row.venue_name || '').replace('.', '').trim()) { meta.excluded++; return; }
       rows.push(row);
     });
   } finally {
