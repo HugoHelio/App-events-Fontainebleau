@@ -22,7 +22,7 @@
  *     pagePath() below, so the two can never disagree.
  *   - The URL ends with a token of the event id, which is stable for the life of a record (the id
  *     is kept even when an override changes the title). If the readable part changes, the old
- *     folder becomes a noindex redirect to the new one instead of a 404.
+ *     folder becomes a redirect to the new one instead of a 404.
  *   - Pages of events that are over, or gone from data.json, are deleted. 404.html (hand-written)
  *     catches a visitor who arrives from an old search result. Except (item 106, 19/11) an event
  *     folded into another one that is still live: its page redirects there (absorbedBy()).
@@ -681,6 +681,8 @@ function seasonOf(html) {
   if (target.startsWith(THEME_TARGET)) return THEMES.find((t) => t.slug === target.slice(THEME_TARGET.length)) || null;
   let title = '';
   try { title = (JSON.parse(metaContent(html, FACTS_META) || 'null') || {}).t || ''; } catch { /* the h1 will do */ }
+  // A redirect to an event that is now over: its <title> names that event (31/12, these were lost).
+  if (!title && target) title = unescapeAttr((/<title>([^<]*)<\/title>/.exec(html) || [])[1] || '').replace(/ \| Fontainebleau Live$/, '');
   if (!title) title = unescapeAttr((/<h1[^>]*>([^<]*)<\/h1>/.exec(html) || [])[1] || '');
   const hits = title ? THEMES.filter((t) => !t.evergreen && inTheme(t, { title })) : [];
   return hits.find((t) => t.slug !== 'noel') || hits[0] || null;
@@ -702,17 +704,10 @@ ${target ? `<meta name="${TARGET_META}" content="${esc(target)}">\n` : ''}<meta 
 `;
 }
 
+// 31/12: no more noindex here. Search Console filed these under "Excluded by noindex", so the old
+// address was dropped instead of handing over to the new one.
 function redirectPage(e) {
-  const target = SITE_URL + e.pagePath;
-  return layout({
-    title: `${e.title} | Fontainebleau Live`,
-    description: 'Cette page a changé d’adresse.',
-    canonical: target,
-    noindex: true,
-    refresh: e.pagePath,
-    head: `<meta name="${TARGET_META}" content="${esc(idToken(e))}">`,
-    body: `<h1>Cette page a changé d’adresse</h1>\n<p><a href="${esc(e.pagePath)}">${esc(e.title)}</a></p>`,
-  });
+  return moveTo(e.pagePath, e.title, idToken(e));
 }
 
 /**
