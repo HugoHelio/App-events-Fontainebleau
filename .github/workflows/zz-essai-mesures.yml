@@ -1,0 +1,32 @@
+name: Essai lecture des statistiques Meta
+# Temporaire, seulement sur cette branche. N'affiche aucun chiffre : seulement ce qui est lisible.
+on:
+  push:
+    branches: ['claude/project-thread-m1hf0f']
+permissions: {}
+jobs:
+  essai:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Ce que le jeton sait lire
+        env:
+          T: ${{ secrets.META_PAGE_TOKEN }}
+        run: |
+          cat > e.mjs <<'J'
+          const G='https://graph.facebook.com/v23.0/', T=process.env.T, P='1469563916238548', I='17841433360437220';
+          const lire=async(nom,chemin,p={})=>{const r=await fetch(G+chemin+'?'+new URLSearchParams({...p,access_token:T}));const j=await r.json().catch(()=>({}));
+            console.log(j.error?`NON ${nom} : code ${j.error.code} ${String(j.error.message).replace(/\d{5,}/g,'…')}`:`OUI ${nom} : ${Object.keys(j.data?.[0]??j).join(',')} (${j.data?.length??1})`);return j};
+          const d=await lire('droits','debug_token',{input_token:T}); console.log('droits :',(d.data?.scopes||[]).join(','));
+          await lire('abonnes page',P,{fields:'followers_count,fan_count'});
+          const s={period:'day'};
+          for(const m of ['page_impressions_unique','page_views_total','page_post_engagements','page_media_view','page_follows','page_daily_follows_unique']) await lire('fb '+m,P+'/insights',{metric:m,...s});
+          const po=await lire('posts',P+'/posts',{fields:'message,created_time,permalink_url,shares,reactions.summary(total_count).limit(0),comments.summary(total_count).limit(0)',limit:3});
+          if(po.error) await lire('posts simples',P+'/published_posts',{fields:'message,created_time,permalink_url,shares',limit:3});
+          const id=po.data?.[0]?.id; if(id) for(const m of ['post_impressions_unique','post_clicks','post_media_view','post_reactions_by_type_total']) await lire('post '+m,id+'/insights',{metric:m});
+          await lire('compte ig',I,{fields:'followers_count,media_count'});
+          const me=await lire('medias ig',I+'/media',{fields:'caption,timestamp,permalink,like_count,comments_count,media_type',limit:3});
+          for(const m of ['reach']) await lire('ig '+m,I+'/insights',{metric:m,...s});
+          const mid=me.data?.[0]?.id; if(mid) await lire('media ig portee',mid+'/insights',{metric:'reach,likes,saved,shares'});
+          J
+          node e.mjs
