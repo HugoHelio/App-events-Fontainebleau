@@ -67,7 +67,8 @@ jobs:
             if [ "$(jq -r .state <<<"$issue")" = "CLOSED" ]; then echo "::notice::Post du $D déjà publié ou annulé."; exit 0; fi
             N=$(jq -r .number <<<"$issue"); done_labels=$(jq -r '[.labels[].name] | join(",")' <<<"$issue")
           fi
-          for net in instagram facebook; do
+          nets=$(jq -r '(.networks // ["instagram","facebook"])[] | select(. == "instagram" or . == "facebook")' "posts/$D/post.json")
+          for net in $nets; do
             case ",$done_labels," in *",publie-$net,"*) continue ;; esac
             rm -f "$RESULT_FILE"
             node scripts/publish-social.js "posts/$D" "--only=$net" || true
@@ -80,7 +81,7 @@ jobs:
               gh issue comment "$N" --body "❌ $net : échec, voir $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
             fi
           done
-          case "$done_labels" in
-            *publie-instagram*publie-facebook*|*publie-facebook*publie-instagram*) gh issue close "$N" --reason completed ;;
-            *) exit 1 ;;
-          esac
+          for net in $nets; do
+            case ",$done_labels," in *",publie-$net,"*) ;; *) exit 1 ;; esac
+          done
+          gh issue close "$N" --reason completed

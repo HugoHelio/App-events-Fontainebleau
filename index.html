@@ -794,6 +794,11 @@
     .gm-go { flex: none; background: #afe14f; color: #1d3b29; font-weight: 800; border-radius: 999px; padding: 0.6rem 1.2rem; font-size: 0.95rem; }
     @media (max-width: 420px) { .gm-go { flex: 1 1 100%; text-align: center; } }
     /* 23/11: the game's chip is gold like the other two of our own (guides, children's game), text only. */
+    /* Safety notice (01/01): hidden by script once data-end is past, then to be removed. */
+    .site-alert { max-width: 1200px; margin: 0.9rem auto 0; padding: 0 1rem; }
+    .site-alert[hidden] { display: none; }
+    .site-alert p { margin: 0; padding: 0.8rem 1rem; border-radius: 12px; background: #fbe9e5; border-left: 6px solid #c0392b; color: #5c1a10; font-weight: 600; line-height: 1.45; }
+    .site-alert a { color: #5c1a10; }
     .game-wrap { max-width: 1200px; margin: 0.9rem auto 0; padding: 0 1rem; }
     .game-wrap .game-promo { margin: 0; }
 
@@ -1353,6 +1358,9 @@
     </svg>
   </header>
 
+  <!-- Safety notice: same text as ALERT in scripts/generate-pages.js. -->
+  <div id="siteAlert" class="site-alert" role="note" data-end="2027-01-04"><p>⚠️ <span data-i18n="alertText">Tempête Éric : accès interdit à toutes les forêts de Seine-et-Marne jusqu’au lundi 4 janvier, de jour comme de nuit (risque de chute d’arbres).</span> <a href="https://www.seine-et-marne.gouv.fr/actualites/alerte-meteo/tempete-eric-vigilance-orange-et-interdiction-dacces-aux-massifs-forestiers" target="_blank" rel="noopener noreferrer" data-i18n="alertLink">Annonce de la préfecture</a></p></div>
+
   <!-- Seasonal tiles (20/11): plain links, present without JavaScript. The list between the
        markers is rewritten by scripts/generate-pages.js on every run: never edit it by hand. -->
   <nav id="homeSeasons" class="home-seasons" aria-label="En ce moment">
@@ -1499,10 +1507,10 @@
         <ul class="home-picks-list">
           <li data-start="2026-12-31" data-end="2027-01-01"><span class="pk-dot" data-cat="scene" aria-hidden="true"></span><time datetime="2026-12-31">31 déc.–1 janv.</time> <a href="/evenements/reveillon-de-la-st-sylvestre-ury-55d5b44a0c/">Réveillon de la St Sylvestre</a> <span class="pk-city">Ury</span></li>
           <li data-start="2027-01-03" data-end="2027-01-03"><span class="pk-dot" data-cat="culture" aria-hidden="true"></span><time datetime="2027-01-03">dim. 3 janv.</time> <a href="/evenements/le-grand-noel-au-chateau-de-vaux-le-vicomte-maincy-ef24292a68/">Le Grand Noël au Château de Vaux-le-Vicomte</a> <span class="pk-city">Maincy</span></li>
-          <li data-start="2027-01-09" data-end="2027-01-09"><span class="pk-dot" data-cat="scene" aria-hidden="true"></span><time datetime="2027-01-09">sam. 9 janv.</time> <a href="/evenements/pablo-mira-cherche-encore-le-titre-de-son-spectacle-au-theat-fontainebleau-c46e43d182/">&quot;PABLO MIRA CHERCHE ENCORE LE TITRE DE SON SPECTACLE&quot; AU THÉÂTRE MUNICIPAL DE FONTAINEBLEAU</a> <span class="pk-city">Fontainebleau</span></li>
           <li data-start="2027-01-09" data-end="2027-01-09"><span class="pk-dot" data-cat="scene" aria-hidden="true"></span><time datetime="2027-01-09">sam. 9 janv.</time> <a href="/evenements/premiere-reunion-du-collectif-jeunes-festival-jeunesse-msl-saint-mammes-ddd49dc97d/">Première réunion du Collectif Jeunes - Festival Jeunesse MSL</a> <span class="pk-city">Saint-Mammès</span></li>
           <li data-start="2027-01-10" data-end="2027-01-10"><span class="pk-dot" data-cat="scene" aria-hidden="true"></span><time datetime="2027-01-10">dim. 10 janv.</time> <a href="/evenements/concert-de-noel-par-la-chorale-des-enfants-et-le-choeur-litu-fontainebleau-cada7be2c2/">Concert de Noël par la Chorale des enfants et le Chœur Liturgique</a> <span class="pk-city">Fontainebleau</span></li>
           <li data-start="2027-01-10" data-end="2027-01-10"><span class="pk-dot" data-cat="scene" aria-hidden="true"></span><time datetime="2027-01-10">dim. 10 janv.</time> <a href="/evenements/concert-exceptionnel-de-noel-fontainebleau-d5ebbdb06b/">Concert exceptionnel de Noël !</a> <span class="pk-city">Fontainebleau</span></li>
+          <li data-start="2027-01-14" data-end="2027-01-14"><span class="pk-dot" data-cat="nature" aria-hidden="true"></span><time datetime="2027-01-14">jeu. 14 janv.</time> <a href="/evenements/don-du-sang-salle-des-fetes-milly-la-foret-c38c38fdae/">Don du sang — Salle des Fetes, Milly la Foret</a> <span class="pk-city">Milly-la-Forêt</span></li>
         </ul>
         <!-- home-picks:end -->
       </section>
@@ -1609,6 +1617,8 @@
         sectorMelun: 'Melun et Vaux-le-Vicomte',
         sectorOther: 'Autres communes',
         sectorWhole: (s) => `${s} (tout le secteur)`,
+        alertText: 'Tempête Éric : accès interdit à toutes les forêts de Seine-et-Marne jusqu’au lundi 4 janvier, de jour comme de nuit (risque de chute d’arbres).',
+        alertLink: 'Annonce de la préfecture',
         priceFree: 'Gratuit',
         subscribeBtn: 'Ajouter à mon agenda',
         homePicksTitle: 'Suggestions pour les prochains jours',
@@ -1745,6 +1755,8 @@
         sectorMelun: 'Melun and Vaux-le-Vicomte',
         sectorOther: 'Other towns',
         sectorWhole: (s) => `${s} (whole area)`,
+        alertText: 'Storm Éric: all forests in Seine-et-Marne are closed to the public until Monday 4 January, day and night (risk of falling trees).',
+        alertLink: 'Official notice (in French)',
         priceFree: 'Free ',
         subscribeBtn: 'Add to my calendar',
         homePicksTitle: 'Suggestions for the days ahead',
@@ -2320,6 +2332,8 @@
     // once its last date is past, the strip when none is left; both names are in the generated
     // HTML (data-fr / data-en), written as text.
     function renderHomeSeasons() {
+      const alertBox = document.getElementById('siteAlert');
+      if (alertBox) alertBox.hidden = alertBox.dataset.end < todayStr();
       const nav = document.getElementById('homeSeasons');
       if (!nav) return;
       const today = todayStr();

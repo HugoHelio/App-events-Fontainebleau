@@ -297,6 +297,20 @@ const analyticsTags = () => (ANALYTICS_CODE
   ? `<script data-goatcounter="https://${ANALYTICS_CODE}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>\n<script>\n${TRACK_SCRIPT}\n</script>\n`
   : '');
 
+// Safety notice on the pages that send people outdoors, and by hand in index.html (#siteAlert, same
+// text). Gone by itself after `until`, at the next nightly rebuild. null = none.
+const ALERT = {
+  until: '2027-01-04',
+  fr: 'Tempête Éric : accès interdit à toutes les forêts de Seine-et-Marne jusqu’au lundi 4 janvier, de jour comme de nuit (risque de chute d’arbres).',
+  en: 'Storm Éric: all forests in Seine-et-Marne are closed to the public until Monday 4 January, day and night (risk of falling trees).',
+  url: 'https://www.seine-et-marne.gouv.fr/actualites/alerte-meteo/tempete-eric-vigilance-orange-et-interdiction-dacces-aux-massifs-forestiers',
+};
+const ALERT_PAGES = /^https?:\/\/[^/]+\/(ce-week-end|aujourdhui|balades|foret)\//;
+function alertHtml(canonical) {
+  if (!ALERT || parisToday() > ALERT.until || !ALERT_PAGES.test(canonical || '')) return '';
+  return `<p role="note" style="margin:0 0 20px;padding:12px 16px;border-left:6px solid #c0392b;border-radius:12px;background:#fbe9e5;color:#5c1a10;font-weight:600">⚠️ <span${en(ALERT.en)}>${esc(ALERT.fr)}</span> <a href="${ALERT.url}" target="_blank" rel="noopener noreferrer" style="color:#5c1a10"${en('Official notice (in French)')}>Annonce de la préfecture</a></p>\n`;
+}
+
 function layout({ title, description, canonical, body, ld, noindex, refresh, head = '', titleEn, toTop = Boolean(titleEn), count = !noindex }) {
   return `<!doctype html>
 <html lang="fr"${titleEn ? ` data-title-en="${esc(titleEn)}"` : ''}>
@@ -328,7 +342,7 @@ ${SEASON_STYLE}${titleEn ? `\n${LANG_STYLE}` : ''}${toTop ? `\n${TOP_STYLE}` : '
 <body>
 <header${toTop ? ' id="top"' : ''}><a href="/"><img src="${ICON}" alt="" width="32" height="32">Fontainebleau Live${SEASON_DECO}</a>${titleEn ? LANG_SWITCH : ''}</header>
 <main>
-${body}
+${alertHtml(canonical)}${body}
 </main>
 <footer><span${en('Agenda collected automatically. Check the details with the organiser before you go.')}>Agenda collecté automatiquement. Vérifiez les informations auprès de l’organisateur avant de vous déplacer.</span> · <a href="/${CITIES_DIR}/"${en('All towns (in French)')}>Toutes les communes</a> · <a href="/${SOURCES_DIR}/"${en('Our sources (in French)')}>Nos sources</a> · <a href="/${PRO_DIR}/"${en('For businesses (in French)')}>Professionnels</a> · <a href="https://helioso.com" rel="noopener"${en('A Helioso project')}>Un projet Helioso</a> · © 2026 Fontainebleau Live · <a href="/mentions-legales/"${en('Legal notice and privacy (in French)')}>Mentions légales</a>
 ${SOCIAL_LINKS}
