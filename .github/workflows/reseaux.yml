@@ -1,0 +1,31 @@
+name: Chiffres des réseaux
+
+# Lit les abonnés et les derniers posts de Facebook et d'Instagram, et les dépose dans le tableau de
+# bord privé du chef de projet. Lecture seule chez Meta, rien n'est écrit dans le dépôt, aucun chiffre
+# n'est affiché (le journal est public). Deux créneaux : les crons de GitHub sautent parfois.
+on:
+  schedule:
+    - cron: '23 5,17 * * *'
+  workflow_dispatch:
+
+permissions:
+  id-token: write
+
+jobs:
+  lire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Lecture et dépôt
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          META_PAGE_ID: '1469563916238548'
+          META_IG_USER_ID: '17841433360437220'
+        run: node scripts/social-stats.js
