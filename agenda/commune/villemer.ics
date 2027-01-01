@@ -3,11 +3,31 @@ VERSION:2.0
 PRODID:-//Fontainebleau Live//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:villemer · Fontainebleau Live
+X-WR-CALNAME:Villemer · Fontainebleau Live
 X-WR-CALDESC:Sport\, culture et nature autour de Fontainebleau. Mis à jour
   automatiquement : vérifiez auprès de l’organisateur avant de vous dé
  placer.
 X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:EVT_43c01c6bb2@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Initiation ou perfectionnement de la Pétanque
+LOCATION:Terrain parking à la salle Albert Dormier\, rue des Marronniers\,
+  Villemer
+DESCRIPTION:Horaires : 14h à 18h\n\nSéance d'initiation ou de perfectionn
+ ement à la pratique de la pétanque ouverte à tous.\n\nOrganisateur : ht
+ tps://www.ccmsl.fr/actu-et-agendas/agenda.html#2027-01-07-initiationouperf
+ ectionnementdelapetanque\n\nFiche : https://fontainebleaulive.fr/evenement
+ s/initiation-ou-perfectionnement-de-la-petanque-villemer-43c01c6bb2/\n\nIn
+ formations collectées automatiquement : vérifiez-les auprès de l’orga
+ nisateur.
+URL:https://fontainebleaulive.fr/evenements/initiation-ou-perfectionnement-
+ de-la-petanque-villemer-43c01c6bb2/
+CATEGORIES:Sport & Outdoor
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

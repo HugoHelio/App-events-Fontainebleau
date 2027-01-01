@@ -536,10 +536,34 @@
       "at": "2026-11-03",
       "v": 2
     },
+    "ACT_022|EVT_aedcda8c89": {
+      "same": true,
+      "reason": "Même spectacle immersif de Noël au Château de Blandy-les-Tours sur la même période.",
+      "at": "2027-01-01",
+      "v": 2
+    },
     "ACT_022|EVT_c37c4b3bc2": {
       "same": true,
       "reason": "Même spectacle immersif de Noël au Château de Blandy-les-Tours, la fiche B étant issue de la recherche web.",
       "at": "2026-12-06",
+      "v": 2
+    },
+    "EVT_00868b1954|EVT_0c0e83fde4": {
+      "same": true,
+      "reason": "Même spectacle théâtral au même endroit, à la même date et heure.",
+      "at": "2027-01-01",
+      "v": 2
+    },
+    "EVT_00868b1954|EVT_0e400f4ba2": {
+      "same": true,
+      "reason": "Même pièce de théâtre au Théâtre Municipal de Fontainebleau la même journée.",
+      "at": "2027-01-01",
+      "v": 2
+    },
+    "EVT_00868b1954|EVT_81c589d5b1": {
+      "same": true,
+      "reason": "Même spectacle à la même date à Fontainebleau (l'une des fiches provenant de la recherche web).",
+      "at": "2027-01-01",
       "v": 2
     },
     "EVT_01502bfb93|EVT_3764bc5d64": {
@@ -673,6 +697,12 @@
       "reason": "Même balade guidée organisée par les Amis de la Forêt de Fontainebleau le 17 octobre 2026.",
       "at": "2026-10-03"
     },
+    "EVT_04503825ee|EVT_35618f7950": {
+      "same": true,
+      "reason": "Même événement de Noël au Château de Vaux-le-Vicomte sur la même période hivernale.",
+      "at": "2027-01-01",
+      "v": 2
+    },
     "EVT_0471fbf1b2|EVT_cb91836cce": {
       "same": false,
       "reason": "Il s'agit de deux stages de vannerie distincts (découverte et artistique) proposés aux mêmes dates.",
@@ -745,6 +775,12 @@
       "same": true,
       "reason": "Même sortie mycologique organisée par l'ANVL en forêt de Fontainebleau le même jour.",
       "at": "2026-10-28"
+    },
+    "EVT_0566e75901|EVT_91ddc4e9e5": {
+      "same": true,
+      "reason": "Même pièce de théâtre jouée aux mêmes dates et horaires à l'Âne Vert Théâtre.",
+      "at": "2027-01-01",
+      "v": 2
     },
     "EVT_05827888e2|EVT_8068526141": {
       "same": true,
@@ -1744,6 +1780,11 @@
       "at": "2026-12-06",
       "v": 2
     },
+    "EVT_1cbd96da27|EVT_1f1f16f38f": {
+      "same": true,
+      "reason": "Même événement de jeux et galette des rois le 17 janvier 2027 au foyer polyvalent de Montarlot.",
+      "at": "2027-01-01"
+    },
     "EVT_1cd450b6b9|EVT_5cb728f120": {
       "same": false,
       "reason": "Il s'agit d'une visite guidée d'un côté et d'un événement musical de l'autre.",
@@ -2075,6 +2116,11 @@
       "same": true,
       "reason": "Il s'agit du même marché de Noël organisé à Samois-sur-Seine le 5 décembre 2026.",
       "at": "2026-10-12"
+    },
+    "EVT_2675bae660|EVT_8cccbf91a6": {
+      "same": false,
+      "reason": "Deux communes et deux médiathèques différentes pour la Nuit de la lecture.",
+      "at": "2027-01-01"
     },
     "EVT_26bbe14e1d|EVT_a88ff9e678": {
       "same": false,
@@ -2489,6 +2535,12 @@
       "same": true,
       "reason": "Les deux fiches décrivent le même programme de festivités de Noël au Château de Fontainebleau.",
       "at": "2026-10-21"
+    },
+    "EVT_35618f7950|EVT_ef24292a68": {
+      "same": true,
+      "reason": "Une fiche couvre la saison complète du Grand Noël et l'autre une journée spécifique de cet événement.",
+      "at": "2027-01-01",
+      "v": 2
     },
     "EVT_3629202698|EVT_9b45d6181f": {
       "same": true,
@@ -3144,6 +3196,11 @@
       "reason": "Même exposition de Pascal Genevois à la Maison des Associations FLC aux mêmes dates (fiches avec provenance web).",
       "at": "2026-12-06"
     },
+    "EVT_479850846f|EVT_bc37156ac9": {
+      "same": true,
+      "reason": "Même exposition de Pascal Genevois à la Maison des Associations / FLC aux mêmes dates.",
+      "at": "2027-01-01"
+    },
     "EVT_47d645660b|EVT_66bddc0508": {
       "same": false,
       "reason": "Les lieux d'observation indiqués sont différents (massif forestier de Fontainebleau vs Réserve Naturelle des Seiglats à Moret).",
@@ -3218,6 +3275,17 @@
       "same": false,
       "reason": "L'une est la période globale d'exposition et l'autre une séance/date spécifique.",
       "at": "2026-10-31"
+    },
+    "EVT_49b39907ad|EVT_5b1e2038a0": {
+      "same": true,
+      "reason": "Même balade/visite guidée thématique en forêt sur le thème du Mail Henri IV le 13 mars 2027.",
+      "at": "2027-01-01",
+      "v": 2
+    },
+    "EVT_49b39907ad|EVT_e866abecb4": {
+      "same": true,
+      "reason": "Même visite guidée thématique sur le Mail Henri IV le 13 mars à 14h.",
+      "at": "2027-01-01"
     },
     "EVT_4abad3ec74|EVT_5cb728f120": {
       "same": false,
@@ -3366,6 +3434,11 @@
       "same": true,
       "reason": "Il s'agit de la même offre de balade équestre proposée par les Espaces Équestres Henson aux mêmes dates.",
       "at": "2026-09-30"
+    },
+    "EVT_4e2d9ad4da|EVT_b9fbdc1e49": {
+      "same": true,
+      "reason": "Même balade nature organisée par les AAFF aux mêmes dates et horaires à la butte Saint-Louis.",
+      "at": "2027-01-01"
     },
     "EVT_4e629ea208|EVT_a120a3495c": {
       "same": false,
@@ -3731,6 +3804,12 @@
       "reason": "Il s'agit du même concours équestre militaire au Grand Parquet du 8 au 11 octobre 2026.",
       "at": "2026-09-30"
     },
+    "EVT_5aeeabd145|EVT_f82a7f0593": {
+      "same": true,
+      "reason": "Même concert de la nouvelle année par la Chorale Khélis Renaissance à l'Âne Vert Théâtre.",
+      "at": "2027-01-01",
+      "v": 2
+    },
     "EVT_5b1e2038a0|EVT_e866abecb4": {
       "same": false,
       "reason": "L'une est une visite spécifique thématique (Le Mail Henri IV) et l'autre est une fiche générique regroupant plusieurs visites.",
@@ -4025,6 +4104,11 @@
       "reason": "Un atelier spécifique de street art par rapport à l'événement général du Téléthon au gymnase.",
       "at": "2026-11-21"
     },
+    "EVT_605c5b2281|EVT_b0c8408a06": {
+      "same": false,
+      "reason": "Communes, lieux et dates distincts pour deux événements des Nuits de la lecture.",
+      "at": "2027-01-01"
+    },
     "EVT_6067d5f3c0|EVT_dc203b48f6": {
       "same": true,
       "reason": "Même spectacle (« La Dictée »), même date et lieu, avec fiches de recherche web.",
@@ -4040,6 +4124,12 @@
       "same": true,
       "reason": "Même représentation de l'opéra La Flûte enchantée le 6 décembre 2026 au Théâtre municipal.",
       "at": "2026-09-24"
+    },
+    "EVT_610cfbf6fd|EVT_7a7730f977": {
+      "same": true,
+      "reason": "Même spectacle jeune public au Théâtre de l'Âne Vert du 9 au 13 février 2027 à 16h.",
+      "at": "2027-01-01",
+      "v": 2
     },
     "EVT_6129d65ad6|EVT_6ee5a46729": {
       "same": false,
@@ -4132,11 +4222,22 @@
       "reason": "Même concert du Conservatoire au Théâtre de Fontainebleau la même date.",
       "at": "2026-11-18"
     },
+    "EVT_61dc186754|EVT_d88c7be3b3": {
+      "same": true,
+      "reason": "Même concert du Conservatoire au Théâtre Municipal de Fontainebleau le 29 janvier 2027.",
+      "at": "2027-01-01",
+      "v": 2
+    },
     "EVT_62043149f9|EVT_a73f557c91": {
       "same": true,
       "reason": "Même programmation/spectacle de Noël au Château de Fontainebleau aux mêmes dates (fiche recherche web).",
       "at": "2026-10-31",
       "v": 2
+    },
+    "EVT_629517e324|EVT_641b67f543": {
+      "same": true,
+      "reason": "Même promenade guidée au Rocher de Milly à la même date et horaires.",
+      "at": "2027-01-01"
     },
     "EVT_631edf116e|EVT_f082eacb33": {
       "same": false,
@@ -4157,6 +4258,12 @@
       "same": false,
       "reason": "Ce sont deux spectacles différents joués dans des lieux différents la soirée du réveillon.",
       "at": "2026-10-08"
+    },
+    "EVT_63fc775cc1|EVT_a2b7fe5418": {
+      "same": true,
+      "reason": "Même concert de l'ensemble Le Caravansérail au Théâtre municipal le 13 mars à 20h30.",
+      "at": "2027-01-01",
+      "v": 2
     },
     "EVT_6460dd293c|EVT_abac6f2f82": {
       "same": true,
@@ -4316,6 +4423,12 @@
       "at": "2026-11-03",
       "v": 2
     },
+    "EVT_6af382183f|EVT_a749fc7b9d": {
+      "same": true,
+      "reason": "Même pièce de théâtre jouée au Théâtre Municipal de Fontainebleau le 5 février 2027 à 20h30.",
+      "at": "2027-01-01",
+      "v": 2
+    },
     "EVT_6b854652b4|EVT_869d6f12ac": {
       "same": true,
       "reason": "Même brocante mensuelle du 21 février 2027 Place de l'Aigle Noir à Fontainebleau.",
@@ -4401,6 +4514,12 @@
       "reason": "Les deux fiches décrivent le même événement musical au château de Fontainebleau dirigé par Thomas Hengelbrock aux mêmes dates et horaires.",
       "at": "2026-12-20"
     },
+    "EVT_6ee597d24e|EVT_98cedea51e": {
+      "same": true,
+      "reason": "Même événement théâtral de la troupe FONACT au Théâtre Municipal sur les mêmes dates.",
+      "at": "2027-01-01",
+      "v": 2
+    },
     "EVT_6ee5a46729|EVT_8193908330": {
       "same": false,
       "reason": "L'un est un événement musical, l'autre est l'exposition générale.",
@@ -4430,6 +4549,11 @@
       "same": true,
       "reason": "Il s'agit du même événement/festival consacré aux prédateurs au Théâtre de Fontainebleau aux mêmes dates.",
       "at": "2026-09-30"
+    },
+    "EVT_6fdc8fc4d6|EVT_d042b64d77": {
+      "same": true,
+      "reason": "Même course de trail organisée le même jour par le même organisateur à Villiers-sous-Grez.",
+      "at": "2027-01-01"
     },
     "EVT_702964b0a4|EVT_78cfc8340d": {
       "same": true,
@@ -4559,6 +4683,12 @@
       "reason": "L'une est le cycle de visites guidées sur plusieurs mois et l'autre une date spécifique.",
       "at": "2026-10-31"
     },
+    "EVT_724e644cb2|EVT_e5052a9be3": {
+      "same": true,
+      "reason": "Même festival de l'opéra « Cadences Libres » sur le même week-end au Théâtre municipal.",
+      "at": "2027-01-01",
+      "v": 2
+    },
     "EVT_72c2d4de6f|EVT_8f3af5ae31": {
       "same": false,
       "reason": "Les événements ont lieu dans deux communes différentes (Le Châtelet-en-Brie vs Nemours) avec des lieux différents.",
@@ -4639,6 +4769,12 @@
       "same": true,
       "reason": "Même randonnée guidée à Larchant le 9 octobre 2026.",
       "at": "2026-10-05"
+    },
+    "EVT_754868da79|EVT_d28735bdc0": {
+      "same": false,
+      "reason": "Deux expositions totalement différentes dans des lieux distincts.",
+      "at": "2027-01-01",
+      "v": 2
     },
     "EVT_755fe6e98c|EVT_8c0ecaa4c5": {
       "same": false,
@@ -4982,6 +5118,18 @@
       "reason": "Même concert d'automne d'orgue à Fontainebleau à la même date.",
       "at": "2026-10-31"
     },
+    "EVT_81ed149125|EVT_b8b8b105de": {
+      "same": true,
+      "reason": "Même événement théâtral au Théâtre Municipal de Fontainebleau le 6 mars 2027 à 20h30.",
+      "at": "2027-01-01",
+      "v": 2
+    },
+    "EVT_81ed149125|EVT_cd89525fa5": {
+      "same": true,
+      "reason": "Même pièce de théâtre La Tendresse au Théâtre Municipal de Fontainebleau.",
+      "at": "2027-01-01",
+      "v": 2
+    },
     "EVT_81ed149125|EVT_eefa5a7435": {
       "same": true,
       "reason": "Même pièce de théâtre jouée à la même date et heure au théâtre municipal.",
@@ -5054,6 +5202,17 @@
       "same": true,
       "reason": "Même balade de l'AAFF à la Mare aux Fées le même jour à la même heure, malgré la différence de commune référencée.",
       "at": "2026-11-28"
+    },
+    "EVT_8536b57b3d|EVT_a5490568fb": {
+      "same": true,
+      "reason": "Même salon des Journées des Plantes les 27 et 28 mars au Grand Parquet de Fontainebleau.",
+      "at": "2027-01-01",
+      "v": 2
+    },
+    "EVT_8536b57b3d|EVT_d1ae228463": {
+      "same": true,
+      "reason": "Même événement botanique au Stade Équestre du Grand Parquet aux mêmes dates.",
+      "at": "2027-01-01"
     },
     "EVT_858446f595|EVT_9be8c9c639": {
       "same": true,
@@ -5180,10 +5339,21 @@
       "reason": "Deux marchés de Noël distincts dans des communes/lieux différents (Bourron-Marlotte vs Swing Bar à Fontainebleau).",
       "at": "2026-12-09"
     },
+    "EVT_8c9089ec46|EVT_90c0bd2804": {
+      "same": true,
+      "reason": "L'une des fiches présente l'initiation au jeu de paume seule et l'autre l'englobe dans les animations des vacances.",
+      "at": "2027-01-01"
+    },
     "EVT_8cba6bfb88|EVT_ac4f2ac287": {
       "same": true,
       "reason": "Même visite guidée sur la biodiversité et le sentier des peintres de Barbizon le 17 octobre 2026.",
       "at": "2026-10-12"
+    },
+    "EVT_8cccbf91a6|EVT_b0c8408a06": {
+      "same": false,
+      "reason": "L'un est un événement nocturne ponctuel les 23-24 janvier, l'autre une exposition temporaire sur un mois.",
+      "at": "2027-01-01",
+      "v": 2
     },
     "EVT_8cd503182f|EVT_a057ace108": {
       "same": false,
@@ -5249,6 +5419,12 @@
       "same": true,
       "reason": "Les deux fiches décrivent le même cycle de projections cinéma sur Marie-Antoinette au cinéma Ermitage aux mêmes dates.",
       "at": "2026-10-15"
+    },
+    "EVT_8d0c3294c0|EVT_a458dce5cc": {
+      "same": true,
+      "reason": "Même événement de Carnaval au Château de Blandy les 13 et 14 février 2027.",
+      "at": "2027-01-01",
+      "v": 2
     },
     "EVT_8d0d2a14e1|EVT_c46e43d182": {
       "same": true,
@@ -5410,6 +5586,12 @@
       "same": true,
       "reason": "Même chantier d'entretien participatif de l'ENS Carreau Franc organisé par l'ANVL le 3 octobre 2026.",
       "at": "2026-09-24"
+    },
+    "EVT_97f8a50a8f|EVT_fff83c3576": {
+      "same": true,
+      "reason": "Même spectacle d'improvisation NEW au Théâtre Municipal le 14 février 2027.",
+      "at": "2027-01-01",
+      "v": 2
     },
     "EVT_9846b92739|EVT_af3c06b76b": {
       "same": false,
@@ -5612,6 +5794,12 @@
       "reason": "Deux événements distincts : une visite théâtralisée au château et un cycle de cinéma à l'Ermitage.",
       "at": "2026-10-12"
     },
+    "EVT_a5490568fb|EVT_d1ae228463": {
+      "same": true,
+      "reason": "Même événement botanique au Stade Équestre du Grand Parquet les 27-28 mars 2027.",
+      "at": "2027-01-01",
+      "v": 2
+    },
     "EVT_a593951ce6|EVT_dba14b7e32": {
       "same": false,
       "reason": "Ce sont deux stages distincts proposés par le même club le même jour à des horaires différents.",
@@ -5789,6 +5977,12 @@
       "at": "2026-10-31",
       "v": 2
     },
+    "EVT_afbc8e7c26|EVT_fa5c46c5da": {
+      "same": false,
+      "reason": "Deux expositions/installations distinctes au Château de Fontainebleau sur des thématiques et périodes différentes.",
+      "at": "2027-01-01",
+      "v": 2
+    },
     "EVT_afe605852e|EVT_bbc6f7ef5e": {
       "same": false,
       "reason": "Club de lecture en médiathèque totalement indépendant des expositions du Château.",
@@ -5804,6 +5998,11 @@
       "same": true,
       "reason": "Il s'agit du même chantier bénévole d'entretien le 7 novembre 2026 à la Platière de Meun.",
       "at": "2026-10-18"
+    },
+    "EVT_b0c8408a06|EVT_d1eeb3658b": {
+      "same": false,
+      "reason": "Deux lieux différents (Avon vs Fontainebleau) et dates distinctes.",
+      "at": "2027-01-01"
     },
     "EVT_b0c8e50750|EVT_bce387bd1d": {
       "same": false,
@@ -5874,6 +6073,11 @@
       "reason": "Même promenade guidée par l'AAFF à Clair Bois et au Désert d'Apremont le 22 novembre 2026.",
       "at": "2026-10-12"
     },
+    "EVT_b6e11c9714|EVT_c1729ef8fc": {
+      "same": false,
+      "reason": "Deux visites guidées distinctes proposées par le château (Les Petits Appartements vs L'appartement des Chasses).",
+      "at": "2027-01-01"
+    },
     "EVT_b75f92b9d9|EVT_f2c6e4f684": {
       "same": true,
       "reason": "Même exposition 37e Hiver au Jardin des Arts (l'une des fiches provient de la recherche web seule).",
@@ -5883,6 +6087,17 @@
       "same": false,
       "reason": "Deux événements distincts se déroulant dans deux communes différentes.",
       "at": "2026-10-28"
+    },
+    "EVT_b8b8b105de|EVT_cd89525fa5": {
+      "same": true,
+      "reason": "Même pièce de théâtre La Tendresse programmée au même endroit au même moment.",
+      "at": "2027-01-01"
+    },
+    "EVT_b8b8b105de|EVT_efa35eff3f": {
+      "same": true,
+      "reason": "Même représentation de la pièce La Tendresse au même lieu et même heure.",
+      "at": "2027-01-01",
+      "v": 2
     },
     "EVT_b8f959b063|EVT_c46e43d182": {
       "same": true,
@@ -5991,6 +6206,11 @@
       "reason": "C'est la même promenade guidée organisée par les Amis de la Forêt de Fontainebleau le 17 octobre 2026.",
       "at": "2026-10-05"
     },
+    "EVT_be58c3ac92|EVT_c217f411ca": {
+      "same": true,
+      "reason": "Même événement de cani-trophy sur les mêmes dates à Villiers-sous-Grez.",
+      "at": "2027-01-01"
+    },
     "EVT_be946c379f|EVT_bf4d4eb7c8": {
       "same": false,
       "reason": "L'une des fiches englobe l'ensemble de la programmation sur plusieurs week-ends tandis que l'autre se concentre uniquement sur la session de concerts du premier",
@@ -6064,6 +6284,12 @@
       "reason": "L'une des fiches présente l'événement global du Meeting d'Automne et l'autre une compétition spécifique de concours complet.",
       "at": "2026-10-24"
     },
+    "EVT_c8c81ad9b9|EVT_d88c7be3b3": {
+      "same": true,
+      "reason": "Même concert des familles du conservatoire à la même date à Fontainebleau.",
+      "at": "2027-01-01",
+      "v": 2
+    },
     "EVT_c974b05978|EVT_d2b1b1c557": {
       "same": true,
       "reason": "Même visite guidée sur les traces des animaux le 17 octobre 2026 avec les mêmes tarifs.",
@@ -6109,6 +6335,12 @@
       "same": false,
       "reason": "Les dates de début d'exposition sont nettement différentes (septembre vs juin).",
       "at": "2026-10-05"
+    },
+    "EVT_cd89525fa5|EVT_efa35eff3f": {
+      "same": true,
+      "reason": "Même pièce de théâtre La Tendresse au Théâtre Municipal le 6 mars 2027.",
+      "at": "2027-01-01",
+      "v": 2
     },
     "EVT_cdf020a3aa|EVT_e03420dd52": {
       "same": true,
@@ -6192,6 +6424,11 @@
       "same": false,
       "reason": "Il s'agit d'une visite théâtralisée d'un côté et de concerts de l'autre.",
       "at": "2026-09-24"
+    },
+    "EVT_d2ab7ee5c4|EVT_d70e572be2": {
+      "same": false,
+      "reason": "Deux événements différents dans deux communes et à des dates différentes.",
+      "at": "2027-01-01"
     },
     "EVT_d3064b59bf|EVT_d391e6e25c": {
       "same": false,
@@ -6315,6 +6552,12 @@
       "same": true,
       "reason": "Il s'agit du même concert de la Garde républicaine célébrant les 20 ans de l'association aux mêmes date et heure.",
       "at": "2026-09-24"
+    },
+    "EVT_e1b18aa50d|EVT_e911ebf7f9": {
+      "same": true,
+      "reason": "Même concert baroque à l'Âne Vert Théâtre le 6 février 2027 à 19h30.",
+      "at": "2027-01-01",
+      "v": 2
     },
     "EVT_e2e085d567|EVT_fc5436405a": {
       "same": false,

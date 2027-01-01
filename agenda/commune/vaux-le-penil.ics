@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_cc7e90d963@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Don du sang — Maison des Associations\, Vaux le Penil
@@ -31,7 +31,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_6c6998c8d3@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:La Maison Tellier a 20 ans
@@ -55,7 +55,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_4d03399cc2@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Hip-Hop Est-ce Bien Sérieux ?
@@ -79,7 +79,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_12bff92c37@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:N.Ormes - Agathe et Adrien - Tournée
@@ -96,6 +96,24 @@ URL:https://fontainebleaulive.fr/evenements/n-ormes-agathe-et-adrien-tourne
  e-vaux-le-penil-12bff92c37/
 CATEGORIES:Scène & Spectacles
 GEO:48.52794;2.68965
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_ac91dabf54@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Spectacle de Cirque & Danse : N.Ormes
+LOCATION:La Ferme des Jeux / Salle des fêtes\, Vaux-le-Pénil
+DESCRIPTION:Horaires : 20h00\n\nTarif : Selon grille tarifaire\n\nPerforman
+ ce alliant cirque et danse par le duo Agathe & Adrien.\n\nOrganisateur : h
+ ttps://www.alentoor.fr/\n\nFiche : https://fontainebleaulive.fr/evenements
+ /spectacle-de-cirque-et-danse-n-ormes-vaux-le-penil-ac91dabf54/\n\nInforma
+ tions collectées automatiquement : vérifiez-les auprès de l’organisat
+ eur.
+URL:https://fontainebleaulive.fr/evenements/spectacle-de-cirque-et-danse-n-
+ ormes-vaux-le-penil-ac91dabf54/
+CATEGORIES:Scène & Spectacles
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

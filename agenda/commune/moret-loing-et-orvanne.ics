@@ -11,8 +11,28 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:EVT_d536518c82@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Réunion de préparation du Festival jeunesse
+LOCATION:Site Prugnat\, 18 allée Gustave Prugnat\, Moret-Loing-et-Orvanne
+DESCRIPTION:Horaires : 14h\n\nRéunion ouverte au public pour organiser la 
+ prochaine édition du festival jeunesse local.\n\nOrganisateur : https://w
+ ww.ccmsl.fr/actu-et-agendas/agenda.html#2027-01-09-reuniondepreparationduf
+ estivaljeunesse\n\nFiche : https://fontainebleaulive.fr/evenements/reunion
+ -de-preparation-du-festival-jeunesse-moret-loing-et-orvanne-d536518c82/\n\
+ nInformations collectées automatiquement : vérifiez-les auprès de l’o
+ rganisateur.
+URL:https://fontainebleaulive.fr/evenements/reunion-de-preparation-du-festi
+ val-jeunesse-moret-loing-et-orvanne-d536518c82/
+CATEGORIES:Scène & Spectacles
+GEO:48.37492;2.82227
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_5524f4e8ce@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Conférence " Rencontrer "
@@ -27,6 +47,27 @@ DESCRIPTION:Horaires : 16h\n\nConférence thématique intitulée Rencontrer
 URL:https://fontainebleaulive.fr/evenements/conference-rencontrer-moret-loi
  ng-et-orvanne-5524f4e8ce/
 CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_d70e572be2@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Atelier duo parents-enfants " médiation artistique "
+LOCATION:Pôle famille\, 5 Bis rue de la République\, Moret-Loing-et-Orvan
+ ne
+DESCRIPTION:Horaires : 10h à 12h\n\nUn atelier artistique pour favoriser l
+ e lien et l'expression entre parents et enfants.\n\nOrganisateur : https:/
+ /www.ccmsl.fr/actu-et-agendas/agenda.html#2027-01-13-atelierduoparentsenfa
+ ntsmediationartisti\n\nFiche : https://fontainebleaulive.fr/evenements/ate
+ lier-duo-parents-enfants-mediation-artistique-moret-loing-et-orvanne-d70e5
+ 72be2/\n\nInformations collectées automatiquement : vérifiez-les auprès
+  de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/atelier-duo-parents-enfants-med
+ iation-artistique-moret-loing-et-orvanne-d70e572be2/
+CATEGORIES:Culture & Ateliers
+GEO:48.37552;2.79867
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -49,7 +90,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_da7a0a4ea0@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Concerts à la ferme
@@ -67,17 +108,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_1cbd96da27@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Après-midi Jeux & Galette des Rois
 LOCATION:Foyer polyvalent\, 16 rue des Joncs\, Moret-Loing-et-Orvanne
-DESCRIPTION:Horaires : 14h\n\nAprès-midi ludique autour des jeux suivie d'
- une dégustation de la galette des rois.\n\nOrganisateur : https://www.ccm
- sl.fr/actu-et-agendas/agenda.html#2027-01-17-apresmidijeuxgalettedesrois\n
- \nFiche : https://fontainebleaulive.fr/evenements/apres-midi-jeux-et-galet
- te-des-rois-moret-loing-et-orvanne-1cbd96da27/\n\nInformations collectées
-  automatiquement : vérifiez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : 14h\n\nTarif : 1\,50 € la part\, 8 € la galette\
+ , 5 € la bouteille de cidre\n\nAprès-midi ludique autour des jeux suivi
+ e d'une dégustation de la galette des rois.\n\nOrganisateur : https://www
+ .ccmsl.fr/actu-et-agendas/agenda.html#2027-01-17-apresmidijeuxgalettedesro
+ is\n\nFiche : https://fontainebleaulive.fr/evenements/apres-midi-jeux-et-g
+ alette-des-rois-moret-loing-et-orvanne-1cbd96da27/\n\nInformations collect
+ ées automatiquement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/apres-midi-jeux-et-galette-des-
  rois-moret-loing-et-orvanne-1cbd96da27/
 CATEGORIES:Culture & Ateliers
@@ -85,19 +127,62 @@ GEO:48.349;2.85177
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_ed17352e44@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Cercle de maman " Un moment pour soi\, ensemble ! "
+LOCATION:Pôle famille\, 5 Bis rue de la République\, Moret-Loing-et-Orvan
+ ne
+DESCRIPTION:Horaires : 14h à 16h\n\nUn espace d'échange et de partage dé
+ dié aux mamans pour un temps de convivialité.\n\nOrganisateur : https://
+ www.ccmsl.fr/actu-et-agendas/agenda.html#2027-01-19-cercledemamanunmomentp
+ oursoiensemble\n\nFiche : https://fontainebleaulive.fr/evenements/cercle-d
+ e-maman-un-moment-pour-soi-ensemble-moret-loing-et-orvanne-ed17352e44/\n\n
+ Informations collectées automatiquement : vérifiez-les auprès de l’or
+ ganisateur.
+URL:https://fontainebleaulive.fr/evenements/cercle-de-maman-un-moment-pour-
+ soi-ensemble-moret-loing-et-orvanne-ed17352e44/
+CATEGORIES:Culture & Ateliers
+GEO:48.37552;2.79867
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_c5dab2b96b@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Atelier parents - enfants " Explorer nos émotions "
+LOCATION:Pôle famille\, 5 Bis rue de la République\, Moret-Loing-et-Orvan
+ ne
+DESCRIPTION:Horaires : 9h30 à 11h30\n\nAtelier ludique destiné aux parent
+ s et enfants pour apprendre à identifier et gérer les émotions.\n\nOrga
+ nisateur : https://www.ccmsl.fr/actu-et-agendas/agenda.html#2027-01-20-ate
+ lierparentsenfantsexplorernosemotions\n\nFiche : https://fontainebleaulive
+ .fr/evenements/atelier-parents-enfants-explorer-nos-emotions-moret-loing-e
+ t-orvanne-c5dab2b96b/\n\nInformations collectées automatiquement : vérif
+ iez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/atelier-parents-enfants-explore
+ r-nos-emotions-moret-loing-et-orvanne-c5dab2b96b/
+CATEGORIES:Culture & Ateliers
+GEO:48.37552;2.79867
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_03543259e4@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:En attendant l'ortho\, je fais quoi ?
 LOCATION:Médiathèque Sarah Bernhardt\, 5 rue Claude Bernard\, Moret-Loing
  -et-Orvanne
-DESCRIPTION:Horaires : 17h à 19h\n\nAteliers d'accompagnement pour les fam
- illes en attente de prise en charge orthophonique.\n\nOrganisateur : https
- ://www.ccmsl.fr/actu-et-agendas/agenda.html#2027-01-20-enattendantlorthoje
- faisquoi\n\nFiche : https://fontainebleaulive.fr/evenements/en-attendant-l
- -ortho-je-fais-quoi-moret-loing-et-orvanne-03543259e4/\n\nInformations col
- lectées automatiquement : vérifiez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : 17h à 19h\n\nTarif : Gratuit\, sur inscription\n\nA
+ teliers d'accompagnement pour les familles en attente de prise en charge o
+ rthophonique.\n\nOrganisateur : https://www.ccmsl.fr/actu-et-agendas/agend
+ a.html#2027-01-20-enattendantlorthojefaisquoi\n\nFiche : https://fontaineb
+ leaulive.fr/evenements/en-attendant-l-ortho-je-fais-quoi-moret-loing-et-or
+ vanne-03543259e4/\n\nInformations collectées automatiquement : vérifiez-
+ les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/en-attendant-l-ortho-je-fais-qu
  oi-moret-loing-et-orvanne-03543259e4/
 CATEGORIES:Culture & Ateliers
@@ -105,7 +190,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_8ae7324d62@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270125
 SUMMARY:Le Dindon de Georges Feydeau
@@ -125,8 +210,27 @@ CATEGORIES:Scène & Spectacles
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_2675bae660@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Nuits de la lecture 2027 : une soirée autour de l’enfance
+LOCATION:médiathèque Marina Tsvetaeva\, Moret-Loing-et-Orvanne
+DESCRIPTION:Horaires : 18h30\n\nTarif : Sur inscription\n\nLecture du roman
+  « Les Demeurées » de Jeanne Benameur par Isa Mercure à l'occasion des
+  Nuits de la lecture.\n\nOrganisateur : https://moretloingetorvanne.fr/eve
+ nts/nuits-de-la-lecture-2027-moret-loing-et-orvanne/\n\nFiche : https://fo
+ ntainebleaulive.fr/evenements/nuits-de-la-lecture-2027-une-soiree-autour-d
+ e-l-enfance-moret-loing-et-orvanne-2675bae660/\n\nInformations collectées
+  automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/nuits-de-la-lecture-2027-une-so
+ iree-autour-de-l-enfance-moret-loing-et-orvanne-2675bae660/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_e932957cb2@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Soirée coucous
@@ -144,8 +248,30 @@ CATEGORIES:Scène & Spectacles
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_8cae3fbee8@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Atelier parents " initiation aux gestes de premiers secours chez le
+  nourrisson et l'enfant"
+LOCATION:Pôle famille\, 5 Bis rue de la République\, Moret-Loing-et-Orvan
+ ne
+DESCRIPTION:Horaires : 14h à 17h\n\nFormation pratique pour les parents su
+ r les gestes de premiers secours adaptés aux nourrissons et enfants.\n\nO
+ rganisateur : https://www.ccmsl.fr/actu-et-agendas/agenda.html#2027-01-25-
+ atelierparentsinitiationauxgestesdepremi\n\nFiche : https://fontainebleaul
+ ive.fr/evenements/atelier-parents-initiation-aux-gestes-de-premiers-secour
+ s-ch-moret-loing-et-orvanne-8cae3fbee8/\n\nInformations collectées automa
+ tiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/atelier-parents-initiation-aux-
+ gestes-de-premiers-secours-ch-moret-loing-et-orvanne-8cae3fbee8/
+CATEGORIES:Culture & Ateliers
+GEO:48.37552;2.79867
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_f9ef869b0c@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Don du sang — Salle Roland Dagnaud\, Moret-Loing-Et-Orvanne
@@ -164,8 +290,86 @@ GEO:48.37378;2.82061
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_a8d0bc2939@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Atelier parents - enfants " Baby yoga "
+LOCATION:Pôle famille\, 5 Bis rue de la République\, Veneux-Les Sablons\,
+  Moret-Loing-et-Orvanne
+DESCRIPTION:Horaires : 10h à 12h\n\nVenez partager un moment de détente a
+ vec votre bébé à travers des exercices de yoga adaptés\, conçus pour 
+ renforcer les liens parent-enfant.\n\nOrganisateur : https://www.ccmsl.fr/
+ actu-et-agendas/agenda.html#2027-01-28-atelierparentsenfantsbabyyoga\n\nFi
+ che : https://fontainebleaulive.fr/evenements/atelier-parents-enfants-baby
+ -yoga-moret-loing-et-orvanne-a8d0bc2939/\n\nInformations collectées autom
+ atiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/atelier-parents-enfants-baby-yo
+ ga-moret-loing-et-orvanne-a8d0bc2939/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_d22dc7d192@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Droit au cœur ! Un récit de vie de Robert Badinter
+LOCATION:médiathèque Sarah Bernhardt\, Moret-Loing-et-Orvanne
+DESCRIPTION:Horaires : 19h30\n\nTarif : Sur inscription\n\nSpectacle écrit
+  et interprété par Laetitia Bloud retraçant le parcours de Robert Badin
+ ter et son engagement pour la justice.\n\nOrganisateur : https://moretloin
+ getorvanne.fr/events/droit-au-coeur-un-recit-de-vie-de-robert-badinter/\n\
+ nFiche : https://fontainebleaulive.fr/evenements/droit-au-coeur-un-recit-d
+ e-vie-de-robert-badinter-moret-loing-et-orvanne-d22dc7d192/\n\nInformation
+ s collectées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/droit-au-coeur-un-recit-de-vie-
+ de-robert-badinter-moret-loing-et-orvanne-d22dc7d192/
+CATEGORIES:Scène & Spectacles
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_070f0dd5a2@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Regards sur Gaza : d’hier à aujourd’hui
+LOCATION:médiathèque Marina Tsvetaeva\, Moret-Loing-et-Orvanne
+DESCRIPTION:Horaires : 18h\n\nTarif : Gratuit\, inscription conseillée\n\n
+ Conférence présentée par Georges A. Bertrand invitant à découvrir Gaz
+ a dans une perspective historique et culturelle.\n\nOrganisateur : https:/
+ /moretloingetorvanne.fr/events/regards-sur-gaza-dhier-a-aujourdhui/\n\nFic
+ he : https://fontainebleaulive.fr/evenements/regards-sur-gaza-d-hier-a-auj
+ ourd-hui-moret-loing-et-orvanne-070f0dd5a2/\n\nInformations collectées au
+ tomatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/regards-sur-gaza-d-hier-a-aujou
+ rd-hui-moret-loing-et-orvanne-070f0dd5a2/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_a0f0a279cf@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Repit parental " médiation artistique ( futurs) parents
+LOCATION:Pôle famille\, 5 Bis rue de la République\, Veneux-Les Sablons\,
+  Moret-Loing-et-Orvanne
+DESCRIPTION:Horaires : 14h à 16h\n\nUn temps de répit destiné aux futurs
+  parents pour s'exprimer et se relaxer à travers des activités de média
+ tion artistique.\n\nOrganisateur : https://www.ccmsl.fr/actu-et-agendas/ag
+ enda.html#2027-02-02-repitparentalmediationartistiquefuturspa\n\nFiche : h
+ ttps://fontainebleaulive.fr/evenements/repit-parental-mediation-artistique
+ -futurs-parents-moret-loing-et-orvanne-a0f0a279cf/\n\nInformations collect
+ ées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/repit-parental-mediation-artist
+ ique-futurs-parents-moret-loing-et-orvanne-a0f0a279cf/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_abfed257aa@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Soirée Zen
@@ -179,6 +383,91 @@ DESCRIPTION:Horaires : 19h30 à 22h30\n\nUne soirée de détente avec accè
  omatiquement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/soiree-zen-moret-loing-et-orvan
  ne-abfed257aa/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_1a9ba012d8@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Atelier parent enfant " Yoga kids "
+LOCATION:Pôle famille\, 5 Bis rue de la République\, Veneux-Les Sablons\,
+  Moret-Loing-et-Orvanne
+DESCRIPTION:Horaires : 10h à 12h\n\nSéance de yoga ludique à pratiquer a
+ vec votre enfant\, accessible aux tout-petits dès qu'ils savent marcher.\
+ n\nOrganisateur : https://www.ccmsl.fr/actu-et-agendas/agenda.html#2027-02
+ -18-atelierparentenfantyogakids\n\nFiche : https://fontainebleaulive.fr/ev
+ enements/atelier-parent-enfant-yoga-kids-moret-loing-et-orvanne-1a9ba012d8
+ /\n\nInformations collectées automatiquement : vérifiez-les auprès de l
+ ’organisateur.
+URL:https://fontainebleaulive.fr/evenements/atelier-parent-enfant-yoga-kids
+ -moret-loing-et-orvanne-1a9ba012d8/
+CATEGORIES:Sport & Outdoor
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_3632febe0b@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Atelier parents - enfants " Redécouvrir les trésors de la nature 
+ et la création de jeux maison "
+LOCATION:Pôle famille\, 5 Bis rue de la République\, Veneux-Les Sablons\,
+  Moret-Loing-et-Orvanne
+DESCRIPTION:Horaires : 9h30 à 11h30\n\nApprenez à fabriquer des jeux en f
+ amille en utilisant des trésors récoltés dans la nature lors de cet ate
+ lier créatif.\n\nOrganisateur : https://www.ccmsl.fr/actu-et-agendas/agen
+ da.html#2027-02-27-atelierparentsenfantsredecouvrirlestreso\n\nFiche : htt
+ ps://fontainebleaulive.fr/evenements/atelier-parents-enfants-redecouvrir-l
+ es-tresors-de-la-nature-moret-loing-et-orvanne-3632febe0b/\n\nInformations
+  collectées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/atelier-parents-enfants-redecou
+ vrir-les-tresors-de-la-nature-moret-loing-et-orvanne-3632febe0b/
+CATEGORIES:Nature & Environnement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_76d30f7f04@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Atelier parental " Déclic en famille de la réaction à la relatio
+ n "
+LOCATION:Pôle famille\, 5 Bis rue de la République\, Veneux-Les Sablons\,
+  Moret-Loing-et-Orvanne
+DESCRIPTION:Horaires : 14h à 17h\n\nUn cycle de six séances pour amélior
+ er la communication au sein de la famille et passer d'une réaction réfle
+ xe à une relation apaisée.\n\nOrganisateur : https://www.ccmsl.fr/actu-e
+ t-agendas/agenda.html#2027-03-06-atelierparentaldeclicenfamilledelareacti\
+ n\nFiche : https://fontainebleaulive.fr/evenements/atelier-parental-declic
+ -en-famille-de-la-reaction-a-la-relat-moret-loing-et-orvanne-76d30f7f04/\n
+ \nInformations collectées automatiquement : vérifiez-les auprès de l’
+ organisateur.
+URL:https://fontainebleaulive.fr/evenements/atelier-parental-declic-en-fami
+ lle-de-la-reaction-a-la-relat-moret-loing-et-orvanne-76d30f7f04/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_fa4e95019b@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Atelier parents " Initiation aux gestes de premiers secours chez le
+  nourrisson et l'enfant "
+LOCATION:Pôle famille\, 5 Bis rue de la République\, Veneux-Les Sablons\,
+  Moret-Loing-et-Orvanne
+DESCRIPTION:Horaires : 9h à 12h\n\nApprenez les gestes essentiels pour ré
+ agir efficacement en cas d'accident chez le nourrisson ou l'enfant lors de
+  cet atelier de secourisme.\n\nOrganisateur : https://www.ccmsl.fr/actu-et
+ -agendas/agenda.html#2027-03-06-atelierparentsinitiationauxgestesdepremi\n
+ \nFiche : https://fontainebleaulive.fr/evenements/atelier-parents-initiati
+ on-aux-gestes-de-premiers-secours-ch-moret-loing-et-orvanne-fa4e95019b/\n\
+ nInformations collectées automatiquement : vérifiez-les auprès de l’o
+ rganisateur.
+URL:https://fontainebleaulive.fr/evenements/atelier-parents-initiation-aux-
+ gestes-de-premiers-secours-ch-moret-loing-et-orvanne-fa4e95019b/
 CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT

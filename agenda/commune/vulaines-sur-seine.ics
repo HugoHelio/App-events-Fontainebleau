@@ -3,11 +3,29 @@ VERSION:2.0
 PRODID:-//Fontainebleau Live//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:vulaines-sur-seine · Fontainebleau Live
+X-WR-CALNAME:Vulaines-sur-Seine · Fontainebleau Live
 X-WR-CALDESC:Sport\, culture et nature autour de Fontainebleau. Mis à jour
   automatiquement : vérifiez auprès de l’organisateur avant de vous dé
  placer.
 X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:EVT_6c3fa5d9ed@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Concert de Jazz : "My favorite things"
+LOCATION:Fontainebleau\, Vulaines-sur-Seine
+DESCRIPTION:Tarif : Tarif unique : 15 €. Réservation obligatoire.\n\nCon
+ cert de jazz intitulé My favorite things.\n\nOrganisateur : https://www.f
+ ontainebleau-tourisme.com/fr/fiche/8107491/concert-de-jazz-my-favorite-thi
+ ngs/\n\nFiche : https://fontainebleaulive.fr/evenements/concert-de-jazz-my
+ -favorite-things-vulaines-sur-seine-6c3fa5d9ed/\n\nInformations collectée
+ s automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/concert-de-jazz-my-favorite-thi
+ ngs-vulaines-sur-seine-6c3fa5d9ed/
+CATEGORIES:Scène & Spectacles
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

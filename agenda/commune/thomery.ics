@@ -11,8 +11,25 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:EVT_da9371dadb@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Stage cabaret
+LOCATION:Salle de la Plage\, 1 chemin des Prés\, Thomery
+DESCRIPTION:Horaires : 10h à 12h\n\nAtelier pratique pour découvrir les b
+ ases et l'univers du cabaret.\n\nOrganisateur : https://www.ccmsl.fr/actu-
+ et-agendas/agenda.html#2027-01-10-stagecabaret\n\nFiche : https://fontaine
+ bleaulive.fr/evenements/stage-cabaret-thomery-da9371dadb/\n\nInformations 
+ collectées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/stage-cabaret-thomery-da9371dad
+ b/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_fa55d203f8@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Rayss Bek
@@ -31,7 +48,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_962cc63d25@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270301
 SUMMARY:Château Rosa Bonheur : Exposition : La druidesse de la forêt de F

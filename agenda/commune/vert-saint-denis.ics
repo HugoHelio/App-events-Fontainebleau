@@ -3,11 +3,30 @@ VERSION:2.0
 PRODID:-//Fontainebleau Live//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:vert-saint-denis · Fontainebleau Live
+X-WR-CALNAME:Vert-Saint-Denis · Fontainebleau Live
 X-WR-CALDESC:Sport\, culture et nature autour de Fontainebleau. Mis à jour
   automatiquement : vérifiez auprès de l’organisateur avant de vous dé
  placer.
 X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:EVT_cf7278b135@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Don du sang — La Ferme des Arts\, Vert Saint Denis
+LOCATION:La Ferme des Arts\, Vert-Saint-Denis
+DESCRIPTION:Public : 18–70 ans\n\nCollecte de don du sang de l'Établisse
+ ment français du sang (EFS).\n\nOrganisateur : https://openagenda.com/col
+ lectes-de-don-du-sang/events/don-du-sang-la-ferme-des-arts-vert-saint-deni
+ s\n\nFiche : https://fontainebleaulive.fr/evenements/don-du-sang-la-ferme-
+ des-arts-vert-saint-denis-cf7278b135/\n\nInformations collectées automati
+ quement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/don-du-sang-la-ferme-des-arts-v
+ ert-saint-denis-cf7278b135/
+CATEGORIES:Culture & Ateliers
+GEO:48.56562;2.61586
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -48,7 +48,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_66c606f1b4@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Rando-resto — Fontainebleau
@@ -68,7 +68,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_dcce56b10d@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Rando-resto — Melun
@@ -88,7 +88,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_c38c38fdae@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Don du sang — Salle des Fetes\, Milly la Foret
@@ -106,8 +106,27 @@ GEO:48.40461;2.46755
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_4ac6896d2d@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Conférence amphibiens et zones humides
+LOCATION:Station d'Écologie Forestière\, Route de la Tour Denecourt\, Fon
+ tainebleau
+DESCRIPTION:Horaires : 19h00 – 21h00\n\nTarif : Gratuit (sur inscription)
+ \n\nConférence dédiée aux amphibiens et aux zones humides à la Station
+  d'Écologie Forestière.\n\nOrganisateur : https://anvl.fr/calendrier/\n\
+ nFiche : https://fontainebleaulive.fr/evenements/conference-amphibiens-et-
+ zones-humides-fontainebleau-4ac6896d2d/\n\nInformations collectées automa
+ tiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/conference-amphibiens-et-zones-
+ humides-fontainebleau-4ac6896d2d/
+CATEGORIES:Nature & Environnement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_f033a5b405@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Don du sang — Salle de la Foret\, Cesson
@@ -126,7 +145,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_91a27e9454@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Rando-resto — Fontainebleau
@@ -151,20 +170,39 @@ DTEND;VALUE=DATE:20270118
 SUMMARY:Sortie guidée « Forêt au nord de la butte Saint-Louis »
 LOCATION:Forêt de Fontainebleau (Secteur Butte Saint-Louis)\, Fontaineblea
  u
-DESCRIPTION:Horaires : 13h30 à 17h30\n\nTarif : Gratuit\n\nBalade nature e
- t découverte du patrimoine forestier au nord de la butte Saint-Louis.\n\n
- Organisateur : https://www.aaff.fr/\n\nFiche : https://fontainebleaulive.f
- r/evenements/sortie-guidee-foret-au-nord-de-la-butte-saint-louis-fontaineb
- leau-4e2d9ad4da/\n\nInformations collectées automatiquement : vérifiez-l
- es auprès de l’organisateur.
+DESCRIPTION:Horaires : 13h30 – 17h30\n\nTarif : Gratuit / Accès libre\n\
+ nBalade nature et découverte du patrimoine forestier au nord de la butte 
+ Saint-Louis.\n\nOrganisateur : https://www.aaff.fr/agenda/\n\nFiche : http
+ s://fontainebleaulive.fr/evenements/sortie-guidee-foret-au-nord-de-la-butt
+ e-saint-louis-fontainebleau-4e2d9ad4da/\n\nInformations collectées automa
+ tiquement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/sortie-guidee-foret-au-nord-de-
  la-butte-saint-louis-fontainebleau-4e2d9ad4da/
 CATEGORIES:Nature & Environnement
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_dd91d67781@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270123
+SUMMARY:Formation & Prospection participative : À la recherche des arbres 
+ à cavités
+LOCATION:Forêt domaniale de Fontainebleau\, Fontainebleau
+DESCRIPTION:Horaires : Journée\n\nTarif : Gratuit (sur inscription)\n\nInv
+ entaire des arbres à cavités pour l'étude des coléoptères et de la bi
+ odiversité forestière.\n\nOrganisateur : https://www.lopia.fr/\n\nFiche 
+ : https://fontainebleaulive.fr/evenements/formation-et-prospection-partici
+ pative-a-la-recherche-des-ar-fontainebleau-dd91d67781/\n\nInformations col
+ lectées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/formation-et-prospection-partic
+ ipative-a-la-recherche-des-ar-fontainebleau-dd91d67781/
+CATEGORIES:Nature & Environnement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_aae44d96f4@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Café des Transitions : Atelier pompe à chaleur réversible chaud 
@@ -183,6 +221,24 @@ CATEGORIES:Nature & Environnement
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_b563f423cf@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Chantier d'entretien de l'îlot de Champ Courceaux
+LOCATION:Îlot de Champ Courceaux\, Fontainebleau
+DESCRIPTION:Horaires : 09h00 – 16h00\n\nTarif : Gratuit (sur inscription)
+ \n\nChantier participatif d'entretien et de gestion de la biodiversité d'
+ un milieu naturel.\n\nOrganisateur : https://anvl.fr/calendrier/\n\nFiche 
+ : https://fontainebleaulive.fr/evenements/chantier-d-entretien-de-l-ilot-d
+ e-champ-courceaux-fontainebleau-b563f423cf/\n\nInformations collectées au
+ tomatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/chantier-d-entretien-de-l-ilot-
+ de-champ-courceaux-fontainebleau-b563f423cf/
+CATEGORIES:Nature & Environnement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_1e3bc5d7d9@fontainebleaulive.fr
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270123
@@ -190,15 +246,14 @@ DTEND;VALUE=DATE:20270124
 SUMMARY:Visite guidée faune : Sur la trace des animaux en forêt de Fontai
  nebleau
 LOCATION:Forêt de Fontainebleau\, Fontainebleau\, Fontainebleau
-DESCRIPTION:Horaires : À partir de 14h00 (durée environ 2h)\n\nTarif : Ad
- ulte : 16 €\, Enfant (8-12 ans) : 9 €. Visite soumise à un nombre min
- imum de p…\n\nApprenez à repérer et interpréter les empreintes et ind
- ices laissés par la faune sauvage en forêt de Fontainebleau.\n\nOrganisa
- teur : https://www.fontainebleau-tourisme.com/fr/fiche/5643672/visite-sur-
- la-trace-des-animaux-en-foret-de-fontainebleau/\n\nFiche : https://fontain
- ebleaulive.fr/evenements/visite-guidee-faune-sur-la-trace-des-animaux-en-f
- oret-de-fon-fontainebleau-1e3bc5d7d9/\n\nInformations collectées automati
- quement : vérifiez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : 14h00\n\nTarif : Adulte : 16 € | Enfant (8-12 ans)
+  : 9 €\n\nApprenez à repérer et interpréter les empreintes et indices
+  laissés par la faune sauvage en forêt de Fontainebleau.\n\nOrganisateur
+  : https://www.fontainebleau-tourisme.com/fr/fiche/5643672/visite-sur-la-t
+ race-des-animaux-en-foret-de-fontainebleau/\n\nFiche : https://fontaineble
+ aulive.fr/evenements/visite-guidee-faune-sur-la-trace-des-animaux-en-foret
+ -de-fon-fontainebleau-1e3bc5d7d9/\n\nInformations collectées automatiquem
+ ent : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/visite-guidee-faune-sur-la-trac
  e-des-animaux-en-foret-de-fon-fontainebleau-1e3bc5d7d9/
 CATEGORIES:Nature & Environnement
@@ -232,12 +287,12 @@ DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Balade guidée « Rocher de Milly »
 LOCATION:Massif forestier – Rocher de Milly\, Milly-la-Forêt
-DESCRIPTION:Horaires : 13h30 à 17h30\n\nTarif : Gratuit\n\nBalade guidée 
- axée sur la géologie et la biodiversité autour du Rocher de Milly.\n\nO
- rganisateur : https://www.aaff.fr/\n\nFiche : https://fontainebleaulive.fr
- /evenements/balade-guidee-rocher-de-milly-milly-la-foret-629517e324/\n\nIn
- formations collectées automatiquement : vérifiez-les auprès de l’orga
- nisateur.
+DESCRIPTION:Horaires : 13h30 – 17h30\n\nTarif : Gratuit\n\nBalade guidée
+  axée sur la géologie et la biodiversité autour du Rocher de Milly.\n\n
+ Organisateur : https://www.aaff.fr/agenda/\n\nFiche : https://fontaineblea
+ ulive.fr/evenements/balade-guidee-rocher-de-milly-milly-la-foret-629517e32
+ 4/\n\nInformations collectées automatiquement : vérifiez-les auprès de 
+ l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/balade-guidee-rocher-de-milly-m
  illy-la-foret-629517e324/
 CATEGORIES:Nature & Environnement
@@ -245,7 +300,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_f94adfc30b@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Ciné-Débat « Le vivant qui se défend » et exposition photos d'
@@ -261,6 +316,61 @@ DESCRIPTION:Horaires : 17h30\n\nTarif : Gratuit\n\nExposition photos de fau
  ent : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/cine-debat-le-vivant-qui-se-def
  end-et-exposition-photos-d-ar-acheres-la-foret-f94adfc30b/
+CATEGORIES:Nature & Environnement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_30a55f8a88@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Ciné-débat autour du film "Le vivant qui se défend"
+LOCATION:Station d'Écologie Forestière\, Route de la Tour Denecourt\, Fon
+ tainebleau
+DESCRIPTION:Horaires : 17h30 – 19h30\n\nTarif : Gratuit\n\nProjection et 
+ débat thématique autour du monde vivant et de sa préservation.\n\nOrgan
+ isateur : https://anvl.fr/calendrier/\n\nFiche : https://fontainebleaulive
+ .fr/evenements/cine-debat-autour-du-film-le-vivant-qui-se-defend-fontaineb
+ leau-30a55f8a88/\n\nInformations collectées automatiquement : vérifiez-l
+ es auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/cine-debat-autour-du-film-le-vi
+ vant-qui-se-defend-fontainebleau-30a55f8a88/
+CATEGORIES:Nature & Environnement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_b3cfff0955@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Promenade guidée : Découvrons une partie du sentier Bleu n°2
+LOCATION:Sentier Bleu n°2 (Forêt de Fontainebleau)\, Fontainebleau
+DESCRIPTION:Horaires : 13h30 – 17h30\n\nTarif : Gratuit\n\nAnimation guid
+ ée sur les sentiers bleus historiques de la forêt de Fontainebleau.\n\nO
+ rganisateur : https://www.aaff.fr/agenda/\n\nFiche : https://fontainebleau
+ live.fr/evenements/promenade-guidee-decouvrons-une-partie-du-sentier-bleu-
+ n-2-fontainebleau-b3cfff0955/\n\nInformations collectées automatiquement 
+ : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/promenade-guidee-decouvrons-une
+ -partie-du-sentier-bleu-n-2-fontainebleau-b3cfff0955/
+CATEGORIES:Nature & Environnement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_f430841f54@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Chantier d'entretien de l'îlot de Champ Courceaux
+LOCATION:Îlot de Champ Courceaux\, Fontainebleau
+DESCRIPTION:Horaires : 10h00 – 17h00\n\nTarif : Gratuit (sur inscription)
+ \n\nChantier nature pour l'entretien d'une zone humide et la protection de
+  sa biodiversité.\n\nOrganisateur : https://anvl.fr/calendrier/\n\nFiche 
+ : https://fontainebleaulive.fr/evenements/chantier-d-entretien-de-l-ilot-d
+ e-champ-courceaux-fontainebleau-f430841f54/\n\nInformations collectées au
+ tomatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/chantier-d-entretien-de-l-ilot-
+ de-champ-courceaux-fontainebleau-f430841f54/
 CATEGORIES:Nature & Environnement
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -285,20 +395,40 @@ CATEGORIES:Nature & Environnement
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_3632febe0b@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Atelier parents - enfants " Redécouvrir les trésors de la nature 
+ et la création de jeux maison "
+LOCATION:Pôle famille\, 5 Bis rue de la République\, Veneux-Les Sablons\,
+  Moret-Loing-et-Orvanne
+DESCRIPTION:Horaires : 9h30 à 11h30\n\nApprenez à fabriquer des jeux en f
+ amille en utilisant des trésors récoltés dans la nature lors de cet ate
+ lier créatif.\n\nOrganisateur : https://www.ccmsl.fr/actu-et-agendas/agen
+ da.html#2027-02-27-atelierparentsenfantsredecouvrirlestreso\n\nFiche : htt
+ ps://fontainebleaulive.fr/evenements/atelier-parents-enfants-redecouvrir-l
+ es-tresors-de-la-nature-moret-loing-et-orvanne-3632febe0b/\n\nInformations
+  collectées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/atelier-parents-enfants-redecou
+ vrir-les-tresors-de-la-nature-moret-loing-et-orvanne-3632febe0b/
+CATEGORIES:Nature & Environnement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_37607bbdca@fontainebleaulive.fr
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Stage photographique et balade nature « Magie de la forêt »
 LOCATION:Stade Équestre du Grand Parquet\, Fontainebleau
-DESCRIPTION:Horaires : 14h00 à 18h00\n\nTarif : Tarif unique : 49 €. Act
- ivité soumise à un nombre minimum de participants.\n\nStage photo terrai
- n combinant observation paysagère\, écologie et apprentissage de la pris
- e de vue.\n\nOrganisateur : https://www.fontainebleau-tourisme.com/fr/fich
- e/6851770/stage-photographique-magie-de-la-foret/\n\nFiche : https://fonta
- inebleaulive.fr/evenements/stage-photographique-et-balade-nature-magie-de-
- la-foret-fontainebleau-37607bbdca/\n\nInformations collectées automatique
- ment : vérifiez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : 14h00\n\nTarif : 49 €\n\nStage photo terrain combi
+ nant observation paysagère\, écologie et apprentissage de la prise de vu
+ e.\n\nOrganisateur : https://www.fontainebleau-tourisme.com/fr/fiche/68517
+ 70/stage-photographique-magie-de-la-foret/\n\nFiche : https://fontaineblea
+ ulive.fr/evenements/stage-photographique-et-balade-nature-magie-de-la-fore
+ t-fontainebleau-37607bbdca/\n\nInformations collectées automatiquement : 
+ vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/stage-photographique-et-balade-
  nature-magie-de-la-foret-fontainebleau-37607bbdca/
 CATEGORIES:Nature & Environnement
@@ -314,15 +444,14 @@ SUMMARY:Visite guidée : Sur la trace des animaux en forêt de Fontaineblea
  u
 LOCATION:Forêt de Fontainebleau (Rendez-vous à la Faisanderie)\, Fontaine
  bleau
-DESCRIPTION:Horaires : À partir de 14h00\n\nTarif : Adulte : 16 €\, Enfa
- nt (8-12 ans) : 9 €. Visite soumise à un nombre minimum de p…\n\nPubl
- ic : Dès 8 ans\n\nBalade guidée par un photographe animalier pour reconn
- aître les empreintes et habitats de la faune.\n\nOrganisateur : https://w
- ww.fontainebleau-tourisme.com/fr/fiche/5643672/visite-sur-la-trace-des-ani
- maux-en-foret-de-fontainebleau/\n\nFiche : https://fontainebleaulive.fr/ev
- enements/visite-guidee-sur-la-trace-des-animaux-en-foret-de-fontaineb-font
- ainebleau-c46037153a/\n\nInformations collectées automatiquement : vérif
- iez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : 14h00\n\nTarif : Adulte : 16 € | Enfant (8-12 ans)
+  : 9 €\n\nPublic : Dès 8 ans\n\nBalade guidée par un photographe anima
+ lier pour reconnaître les empreintes et habitats de la faune.\n\nOrganisa
+ teur : https://www.fontainebleau-tourisme.com/fr/fiche/5643672/visite-sur-
+ la-trace-des-animaux-en-foret-de-fontainebleau/\n\nFiche : https://fontain
+ ebleaulive.fr/evenements/visite-guidee-sur-la-trace-des-animaux-en-foret-d
+ e-fontaineb-fontainebleau-c46037153a/\n\nInformations collectées automati
+ quement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/visite-guidee-sur-la-trace-des-
  animaux-en-foret-de-fontaineb-fontainebleau-c46037153a/
 CATEGORIES:Nature & Environnement
@@ -330,22 +459,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_70523848a9@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
-SUMMARY:Visites guidées thématiques en forêt (Chemin des fontaines\, Tou
- r Denecourt\, Bouquet de la Reine Amélie)
+SUMMARY:Visite guidée thématique en forêt – Biodiversité : Chemin des
+  fontaines\, Tour Denecourt\, Bouquet de la Reine Amélie
 LOCATION:Secteur Tour Denecourt / Chemin des fontaines\, Fontainebleau
-DESCRIPTION:Horaires : À partir de 14h00\n\nTarif : Adultes : 16 € \; En
- fants (6 à 12 ans) : 9 € \; Gratuit pour les moins de 6 ans\n\nBalade t
- hématique guidée axée sur la flore locale\, les points de vue géologiq
- ues et la biodiversité.\n\nOrganisateur : https://www.fontainebleau-touri
- sme.com/fr/fiche/4971254/visites-guidees-thematiques-en-foret/\n\nFiche : 
- https://fontainebleaulive.fr/evenements/visites-guidees-thematiques-en-for
- et-chemin-des-fontaines-to-fontainebleau-70523848a9/\n\nInformations colle
- ctées automatiquement : vérifiez-les auprès de l’organisateur.
-URL:https://fontainebleaulive.fr/evenements/visites-guidees-thematiques-en-
- foret-chemin-des-fontaines-to-fontainebleau-70523848a9/
+DESCRIPTION:Horaires : 14h00\n\nTarif : Adulte : 16 € | Enfant (6-12 ans)
+  : 9 € | Gratuit < 6 ans\n\nBalade thématique guidée axée sur la flor
+ e locale\, les points de vue géologiques et la biodiversité.\n\nOrganisa
+ teur : https://www.fontainebleau-tourisme.com/fr/fiche/4971254/visites-gui
+ dees-thematiques-en-foret/\n\nFiche : https://fontainebleaulive.fr/eveneme
+ nts/visite-guidee-thematique-en-foret-biodiversite-chemin-des-fo-fontaineb
+ leau-70523848a9/\n\nInformations collectées automatiquement : vérifiez-l
+ es auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/visite-guidee-thematique-en-for
+ et-biodiversite-chemin-des-fo-fontainebleau-70523848a9/
 CATEGORIES:Nature & Environnement
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -369,21 +498,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_87b78d4b6d@fontainebleaulive.fr
-DTSTAMP:20261214T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Visite guidée : Sur la trace des animaux en forêt de Fontaineblea
  u
 LOCATION:Forêt de Fontainebleau\, Fontainebleau\, Fontainebleau
-DESCRIPTION:Horaires : À partir de 14h00\n\nTarif : Adulte : 16 €\, Enfa
- nt (8-12 ans) : 9 €. Visite soumise à un nombre minimum de p…\n\nAppr
- enez à repérer et interpréter les empreintes et indices laissés par la
-  faune sauvage en forêt de Fontainebleau.\n\nOrganisateur : https://www.f
- ontainebleau-tourisme.com/fr/fiche/5643672/visite-sur-la-trace-des-animaux
- -en-foret-de-fontainebleau/\n\nFiche : https://fontainebleaulive.fr/evenem
- ents/visite-guidee-sur-la-trace-des-animaux-en-foret-de-fontaineb-fontaine
- bleau-87b78d4b6d/\n\nInformations collectées automatiquement : vérifiez-
- les auprès de l’organisateur.
+DESCRIPTION:Horaires : 14h00\n\nTarif : Adulte : 16 €\, Enfant (8-12 ans)
+  : 9 €. Visite soumise à un nombre minimum de p…\n\nApprenez à repé
+ rer et interpréter les empreintes et indices laissés par la faune sauvag
+ e en forêt de Fontainebleau.\n\nOrganisateur : https://www.fontainebleau-
+ tourisme.com/fr/fiche/5643672/visite-sur-la-trace-des-animaux-en-foret-de-
+ fontainebleau/\n\nFiche : https://fontainebleaulive.fr/evenements/visite-g
+ uidee-sur-la-trace-des-animaux-en-foret-de-fontaineb-fontainebleau-87b78d4
+ b6d/\n\nInformations collectées automatiquement : vérifiez-les auprès d
+ e l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/visite-guidee-sur-la-trace-des-
  animaux-en-foret-de-fontaineb-fontainebleau-87b78d4b6d/
 CATEGORIES:Nature & Environnement
@@ -412,21 +541,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_5b1e2038a0@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Visites guidées thématiques en forêt – Mail Henri IV\, chemin 
  de chasse des Rois
 LOCATION:Forêt de Fontainebleau\, Fontainebleau\, Fontainebleau
-DESCRIPTION:Horaires : À partir de 14h00\n\nTarif : Adultes : 16 € \; En
- fants (6 à 12 ans) : 9 € \; Gratuit pour les moins de 6 ans\n\nPartez 
- à la découverte de la faune et de la flore locales au cours d'une visite
-  guidée thématique en forêt de Fontainebleau.\n\nOrganisateur : https:/
- /www.fontainebleau-tourisme.com/fr/fiche/4971254/visites-guidees-thematiqu
- es-en-foret/\n\nFiche : https://fontainebleaulive.fr/evenements/visites-gu
- idees-thematiques-en-foret-mail-henri-iv-chemin-de-fontainebleau-5b1e2038a
- 0/\n\nInformations collectées automatiquement : vérifiez-les auprès de 
- l’organisateur.
+DESCRIPTION:Horaires : 14h00\n\nTarif : Tarif communiqué lors de la réser
+ vation\n\nPartez à la découverte de la faune et de la flore locales au c
+ ours d'une visite guidée thématique en forêt de Fontainebleau.\n\nOrgan
+ isateur : https://www.fontainebleau-tourisme.com/fr/fiche/4971254/visites-
+ guidees-thematiques-en-foret/\n\nFiche : https://fontainebleaulive.fr/even
+ ements/visites-guidees-thematiques-en-foret-mail-henri-iv-chemin-de-fontai
+ nebleau-5b1e2038a0/\n\nInformations collectées automatiquement : vérifie
+ z-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/visites-guidees-thematiques-en-
  foret-mail-henri-iv-chemin-de-fontainebleau-5b1e2038a0/
 CATEGORIES:Nature & Environnement
@@ -434,7 +562,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_dc3755edc4@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:Don du sang — Salle des Fetes\, Milly la Foret

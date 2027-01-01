@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:EVT_f1a9b77e3d@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Art Urbain & workshops tous les 1er et 3eme samedis du mois
@@ -53,7 +53,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_f3a419cfb9@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Avant-première du film "Les Jours d'Après" au Cinéma Ermitage
@@ -73,7 +73,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_aa862f87c7@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Séances débats à l'Ermitage
@@ -92,7 +92,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_129f36cd9f@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:CÉRÉMONIE DES VOEUX DU MAIRE AUX BELLIFONTAINS
@@ -151,19 +151,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_c46e43d182@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:"PABLO MIRA CHERCHE ENCORE LE TITRE DE SON SPECTACLE" AU THÉÂTRE 
  MUNICIPAL DE FONTAINEBLEAU
 LOCATION:Théâtre Municipal de Fontainebleau\, Fontainebleau
-DESCRIPTION:Horaires : 20h30\n\nTarif : Tarifs du Théâtre municipal\n\nSp
- ectacle d'humour présenté par Pablo Mira.\n\nOrganisateur : https://www.
- fontainebleau-tourisme.com/fr/fiche/7962174/pablo-mira-cherche-encore-le-t
- itre-de-son-spectacle/\n\nFiche : https://fontainebleaulive.fr/evenements/
- pablo-mira-cherche-encore-le-titre-de-son-spectacle-au-theat-fontainebleau
- -c46e43d182/\n\nInformations collectées automatiquement : vérifiez-les a
- uprès de l’organisateur.
+DESCRIPTION:Horaires : 20h30 (ouverture du bar à 19h30)\n\nTarif : Selon g
+ rille tarifaire du Théâtre Municipal\n\nSpectacle d'humour présenté pa
+ r Pablo Mira.\n\nOrganisateur : https://www.fontainebleau-tourisme.com/fr/
+ fiche/7962174/pablo-mira-cherche-encore-le-titre-de-son-spectacle/\n\nFich
+ e : https://fontainebleaulive.fr/evenements/pablo-mira-cherche-encore-le-t
+ itre-de-son-spectacle-au-theat-fontainebleau-c46e43d182/\n\nInformations c
+ ollectées automatiquement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/pablo-mira-cherche-encore-le-ti
  tre-de-son-spectacle-au-theat-fontainebleau-c46e43d182/
 CATEGORIES:Scène & Spectacles
@@ -171,8 +171,29 @@ GEO:48.40335;2.69762
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_f82a7f0593@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270111
+SUMMARY:Concert de la nouvelle année par la Chorale Khélis Renaissance à
+  l'Âne Vert théâtre
+LOCATION:Âne Vert théâtre\, 6 rue des Sablons\, Fontainebleau
+DESCRIPTION:Horaires : 2027-01-09 : 19h30\n\nTarif : Dès 14 €\n\nLa chor
+ ale Khélis Renaissance propose un programme de polyphonies vocales a capp
+ ella pour célébrer la nouvelle année.\n\nOrganisateur : https://77.agen
+ daculturel.fr/\n\nFiche : https://fontainebleaulive.fr/evenements/concert-
+ de-la-nouvelle-annee-par-la-chorale-khelis-renaissan-fontainebleau-f82a7f0
+ 593/\n\nInformations collectées automatiquement : vérifiez-les auprès d
+ e l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/concert-de-la-nouvelle-annee-pa
+ r-la-chorale-khelis-renaissan-fontainebleau-f82a7f0593/
+CATEGORIES:Scène & Spectacles
+GEO:48.4049;2.69855
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_f970d6e89c@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:VISITE DE QUARTIER PROVENCEAUX
@@ -211,16 +232,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_d5ebbdb06b@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Concert exceptionnel de Noël !
 LOCATION:Église Saint-Louis\, Fontainebleau
-DESCRIPTION:Horaires : 17h\n\nOrganisateur : https://polefontainebleau.fr/a
- ctualites/concert-exceptionnel-de-noel/\n\nFiche : https://fontainebleauli
- ve.fr/evenements/concert-exceptionnel-de-noel-fontainebleau-d5ebbdb06b/\n\
- nInformations collectées automatiquement : vérifiez-les auprès de l’o
- rganisateur.
+DESCRIPTION:Horaires : 17h\n\nLe Chœur liturgique du Pôle Missionnaire et
+  la chorale des enfants proposent un concert exceptionnel avec les plus be
+ aux chants de Noël.\n\nOrganisateur : https://polefontainebleau.fr/actual
+ ites/concert-exceptionnel-de-noel/\n\nFiche : https://fontainebleaulive.fr
+ /evenements/concert-exceptionnel-de-noel-fontainebleau-d5ebbdb06b/\n\nInfo
+ rmations collectées automatiquement : vérifiez-les auprès de l’organi
+ sateur.
 URL:https://fontainebleaulive.fr/evenements/concert-exceptionnel-de-noel-fo
  ntainebleau-d5ebbdb06b/
 CATEGORIES:Scène & Spectacles
@@ -229,27 +252,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_a1344a4c74@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-SUMMARY:CONVERSATIONS AVEC L'HISTOIRE : APÉRO-CAUSERIE
+SUMMARY:Conférence / Apéro-Causerie : Conversations avec l'Histoire
 LOCATION:Hôtel Victoria\, Fontainebleau
-DESCRIPTION:Horaires : 19h\n\nTarif : Tarif : 10€ donnant accès à la ca
- userie et au buffet apéritif. Places limitées\,…\n\nUne rencontre conv
- iviale autour de l'histoire pour débattre sur la question de la guerre.\n
- \nOrganisateur : https://www.flc-fontainebleau.fr/agenda-des-evenements/43
- 9/conversations-avec-l-histoire--apero-causerie/\n\nFiche : https://fontai
- nebleaulive.fr/evenements/conversations-avec-l-histoire-apero-causerie-fon
- tainebleau-a1344a4c74/\n\nInformations collectées automatiquement : véri
- fiez-les auprès de l’organisateur.
-URL:https://fontainebleaulive.fr/evenements/conversations-avec-l-histoire-a
- pero-causerie-fontainebleau-a1344a4c74/
+DESCRIPTION:Horaires : En fin d'après-midi\n\nTarif : Tarif : 10€ donnan
+ t accès à la causerie et au buffet apéritif. Places limitées\,…\n\nU
+ ne rencontre conviviale autour de l'histoire pour débattre sur la questio
+ n de la guerre.\n\nOrganisateur : https://www.flc-fontainebleau.fr/agenda-
+ des-evenements/439/conversations-avec-l-histoire--apero-causerie/\n\nFiche
+  : https://fontainebleaulive.fr/evenements/conference-apero-causerie-conve
+ rsations-avec-l-histoire-fontainebleau-a1344a4c74/\n\nInformations collect
+ ées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/conference-apero-causerie-conve
+ rsations-avec-l-histoire-fontainebleau-a1344a4c74/
 CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_dcce56b10d@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Rando-resto — Melun
@@ -269,25 +292,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_10f7afc95c@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-SUMMARY:Séances débats au Cinéparadis
-LOCATION:Fontainebleau
-DESCRIPTION:Le cinéma Cinéparadis de Fontainebleau propose des projection
- s suivies de débats.\n\nOrganisateur : https://www.fontainebleau-tourisme
- .com/fr/fiche/7135678/seances-debats-au-cineparadis/\n\nFiche : https://fo
- ntainebleaulive.fr/evenements/seances-debats-au-cineparadis-fontainebleau-
- 10f7afc95c/\n\nInformations collectées automatiquement : vérifiez-les au
- près de l’organisateur.
-URL:https://fontainebleaulive.fr/evenements/seances-debats-au-cineparadis-f
- ontainebleau-10f7afc95c/
+SUMMARY:Séance débat autour du film "Les chaillees de l'enfer" au Cinépa
+ radis
+LOCATION:Cinéparadis\, Halles de Villars\, Fontainebleau
+DESCRIPTION:Horaires : 20h\n\nLe cinéma Cinéparadis de Fontainebleau prop
+ ose des projections suivies de débats.\n\nOrganisateur : https://www.font
+ ainebleau-tourisme.com/fr/fiche/7135678/seances-debats-au-cineparadis/\n\n
+ Fiche : https://fontainebleaulive.fr/evenements/seance-debat-autour-du-fil
+ m-les-chaillees-de-l-enfer-au-cine-fontainebleau-10f7afc95c/\n\nInformatio
+ ns collectées automatiquement : vérifiez-les auprès de l’organisateur
+ .
+URL:https://fontainebleaulive.fr/evenements/seance-debat-autour-du-film-les
+ -chaillees-de-l-enfer-au-cine-fontainebleau-10f7afc95c/
 CATEGORIES:Scène & Spectacles
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_74f2821824@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Don du sang — Hotel de Ville\, Fontainebleau
@@ -307,7 +332,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_900ec809be@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Cercle des parents à la Maison de l'Enfance
@@ -326,17 +351,35 @@ GEO:48.41262;2.7004
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_4ac6896d2d@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Conférence amphibiens et zones humides
+LOCATION:Station d'Écologie Forestière\, Route de la Tour Denecourt\, Fon
+ tainebleau
+DESCRIPTION:Horaires : 19h00 – 21h00\n\nTarif : Gratuit (sur inscription)
+ \n\nConférence dédiée aux amphibiens et aux zones humides à la Station
+  d'Écologie Forestière.\n\nOrganisateur : https://anvl.fr/calendrier/\n\
+ nFiche : https://fontainebleaulive.fr/evenements/conference-amphibiens-et-
+ zones-humides-fontainebleau-4ac6896d2d/\n\nInformations collectées automa
+ tiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/conference-amphibiens-et-zones-
+ humides-fontainebleau-4ac6896d2d/
+CATEGORIES:Nature & Environnement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_da809f81eb@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:"LE DERNIER CÈDRE DU LIBAN" AU THÉÂTRE MUNICIPAL DE FONTAINEBLEA
  U
 LOCATION:Théâtre Municipal de Fontainebleau\, Fontainebleau
-DESCRIPTION:Horaires : 20h30\n\nTarif : Tarifs du Théâtre municipal\n\nPi
+DESCRIPTION:Horaires : 20h30\n\nTarif : Selon grille tarifaire du TMF\n\nPi
  èce de théâtre programmée au Théâtre Municipal de Fontainebleau.\n\n
- Organisateur : https://www.fontainebleau.fr/index.php?id=133&no_cache=1&L=
- 0&tx_news_pi1%5Bnews%5D=5712&cHash=c021132011cf7656ea93661beb29d003\n\nFic
+ Organisateur : https://billetterie-theatrefontainebleau.mapado.com/\n\nFic
  he : https://fontainebleaulive.fr/evenements/le-dernier-cedre-du-liban-au-
  theatre-municipal-de-fontainebl-fontainebleau-da809f81eb/\n\nInformations 
  collectées automatiquement : vérifiez-les auprès de l’organisateur.
@@ -347,8 +390,29 @@ GEO:48.40335;2.69762
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_9228ecf9db@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+SUMMARY:Spectacle musical "Chopin\, Sand\, Delacroix" à l'Âne Vert théâ
+ tre
+LOCATION:Âne Vert théâtre\, 6 rue des Sablons\, Fontainebleau
+DESCRIPTION:Horaires : 19h30\, 17h\n\nSpectacle musical mêlant musique\, p
+ einture et littérature autour de Chopin\, Sand et Delacroix.\n\nOrganisat
+ eur : https://www.fontainebleau.fr/index.php?id=133&no_cache=1&L=0&tx_news
+ _pi1%5Bnews%5D=6101&cHash=97333f1dc098dfdbcce6d90b1df400ce\n\nFiche : http
+ s://fontainebleaulive.fr/evenements/spectacle-musical-chopin-sand-delacroi
+ x-a-l-ane-vert-theatre-fontainebleau-9228ecf9db/\n\nInformations collecté
+ es automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/spectacle-musical-chopin-sand-d
+ elacroix-a-l-ane-vert-theatre-fontainebleau-9228ecf9db/
+CATEGORIES:Scène & Spectacles
+GEO:48.4049;2.69855
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_6d309d70b5@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Visite guidée de l'Ecole Militaire d'Equitation
@@ -367,17 +431,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_c2b511a520@fontainebleaulive.fr
-DTSTAMP:20261206T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Brocante et antiquités de Fontainebleau
 LOCATION:Place de l’Aigle Noir\, Fontainebleau
-DESCRIPTION:Horaires : 9h–17h\n\nTarif : Gratuit\n\nRendez-vous mensuel d
- es chineurs et amateurs d'antiquités à Fontainebleau.\n\nOrganisateur : 
- https://vide-greniers.org/evenement/578512/20270117\n\nFiche : https://fon
- tainebleaulive.fr/evenements/brocante-et-antiquites-de-fontainebleau-c2b51
- 1a520/\n\nInformations collectées automatiquement : vérifiez-les auprès
-  de l’organisateur.
+DESCRIPTION:Horaires : 9h–17h\n\nTarif : Entrée libre\n\nRendez-vous men
+ suel des chineurs et amateurs d'antiquités à Fontainebleau.\n\nOrganisat
+ eur : https://vide-greniers.org/evenement/578512/20270117\n\nFiche : https
+ ://fontainebleaulive.fr/evenements/brocante-et-antiquites-de-fontainebleau
+ -c2b511a520/\n\nInformations collectées automatiquement : vérifiez-les a
+ uprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/brocante-et-antiquites-de-fonta
  inebleau-c2b511a520/
 CATEGORIES:Culture & Ateliers
@@ -391,20 +455,39 @@ DTEND;VALUE=DATE:20270118
 SUMMARY:Sortie guidée « Forêt au nord de la butte Saint-Louis »
 LOCATION:Forêt de Fontainebleau (Secteur Butte Saint-Louis)\, Fontaineblea
  u
-DESCRIPTION:Horaires : 13h30 à 17h30\n\nTarif : Gratuit\n\nBalade nature e
- t découverte du patrimoine forestier au nord de la butte Saint-Louis.\n\n
- Organisateur : https://www.aaff.fr/\n\nFiche : https://fontainebleaulive.f
- r/evenements/sortie-guidee-foret-au-nord-de-la-butte-saint-louis-fontaineb
- leau-4e2d9ad4da/\n\nInformations collectées automatiquement : vérifiez-l
- es auprès de l’organisateur.
+DESCRIPTION:Horaires : 13h30 – 17h30\n\nTarif : Gratuit / Accès libre\n\
+ nBalade nature et découverte du patrimoine forestier au nord de la butte 
+ Saint-Louis.\n\nOrganisateur : https://www.aaff.fr/agenda/\n\nFiche : http
+ s://fontainebleaulive.fr/evenements/sortie-guidee-foret-au-nord-de-la-butt
+ e-saint-louis-fontainebleau-4e2d9ad4da/\n\nInformations collectées automa
+ tiquement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/sortie-guidee-foret-au-nord-de-
  la-butte-saint-louis-fontainebleau-4e2d9ad4da/
 CATEGORIES:Nature & Environnement
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_dd91d67781@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270123
+SUMMARY:Formation & Prospection participative : À la recherche des arbres 
+ à cavités
+LOCATION:Forêt domaniale de Fontainebleau\, Fontainebleau
+DESCRIPTION:Horaires : Journée\n\nTarif : Gratuit (sur inscription)\n\nInv
+ entaire des arbres à cavités pour l'étude des coléoptères et de la bi
+ odiversité forestière.\n\nOrganisateur : https://www.lopia.fr/\n\nFiche 
+ : https://fontainebleaulive.fr/evenements/formation-et-prospection-partici
+ pative-a-la-recherche-des-ar-fontainebleau-dd91d67781/\n\nInformations col
+ lectées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/formation-et-prospection-partic
+ ipative-a-la-recherche-des-ar-fontainebleau-dd91d67781/
+CATEGORIES:Nature & Environnement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_fb2c39233f@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Conférence de l'INSEAD : "La finance et son impact sur le climat :
@@ -426,8 +509,27 @@ GEO:48.40168;2.70086
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_eed4040496@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Visite guidée culturelle : Notre Dame de Paris
+LOCATION:Les Amis du Château de Fontainebleau\, Fontainebleau
+DESCRIPTION:Tarif : Tarifs Amis du Château / selon conditions\n\nVisite gu
+ idée culturelle organisée par Les Amis du Château de Fontainebleau.\n\n
+ Organisateur : https://www.amischateaufontainebleau.org/\n\nFiche : https:
+ //fontainebleaulive.fr/evenements/visite-guidee-culturelle-notre-dame-de-p
+ aris-fontainebleau-eed4040496/\n\nInformations collectées automatiquement
+  : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/visite-guidee-culturelle-notre-
+ dame-de-paris-fontainebleau-eed4040496/
+CATEGORIES:Culture & Ateliers
+GEO:48.40168;2.70086
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_aae44d96f4@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Café des Transitions : Atelier pompe à chaleur réversible chaud 
@@ -442,6 +544,24 @@ DESCRIPTION:Horaires : 10h\n\nAtelier pratique pour comprendre le fonctionn
   collectées automatiquement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/cafe-des-transitions-atelier-po
  mpe-a-chaleur-reversible-chau-fontainebleau-aae44d96f4/
+CATEGORIES:Nature & Environnement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_b563f423cf@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Chantier d'entretien de l'îlot de Champ Courceaux
+LOCATION:Îlot de Champ Courceaux\, Fontainebleau
+DESCRIPTION:Horaires : 09h00 – 16h00\n\nTarif : Gratuit (sur inscription)
+ \n\nChantier participatif d'entretien et de gestion de la biodiversité d'
+ un milieu naturel.\n\nOrganisateur : https://anvl.fr/calendrier/\n\nFiche 
+ : https://fontainebleaulive.fr/evenements/chantier-d-entretien-de-l-ilot-d
+ e-champ-courceaux-fontainebleau-b563f423cf/\n\nInformations collectées au
+ tomatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/chantier-d-entretien-de-l-ilot-
+ de-champ-courceaux-fontainebleau-b563f423cf/
 CATEGORIES:Nature & Environnement
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -465,8 +585,29 @@ GEO:48.39283;2.67347
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_a56b8be78a@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270125
+SUMMARY:Les caisses de la honte à l'Âne Vert théâtre
+LOCATION:Âne Vert théâtre\, 6 rue des Sablons\, Fontainebleau
+DESCRIPTION:Horaires : 19h30\, 17h\n\nPièce de théâtre retraçant le des
+ tin héroïque de Rose Valland\, résistante ayant sauvé des œuvres d'ar
+ t spoliées par les nazis.\n\nOrganisateur : https://www.fontainebleau.fr/
+ index.php?id=133&no_cache=1&L=0&tx_news_pi1%5Bnews%5D=6102&cHash=b4bcf1507
+ f955e3b2db7583f156a3707\n\nFiche : https://fontainebleaulive.fr/evenements
+ /les-caisses-de-la-honte-a-l-ane-vert-theatre-fontainebleau-a56b8be78a/\n\
+ nInformations collectées automatiquement : vérifiez-les auprès de l’o
+ rganisateur.
+URL:https://fontainebleaulive.fr/evenements/les-caisses-de-la-honte-a-l-ane
+ -vert-theatre-fontainebleau-a56b8be78a/
+CATEGORIES:Scène & Spectacles
+GEO:48.4049;2.69855
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_8cccbf91a6@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270125
 SUMMARY:Nuit de la lecture
@@ -493,15 +634,14 @@ DTEND;VALUE=DATE:20270124
 SUMMARY:Visite guidée faune : Sur la trace des animaux en forêt de Fontai
  nebleau
 LOCATION:Forêt de Fontainebleau\, Fontainebleau\, Fontainebleau
-DESCRIPTION:Horaires : À partir de 14h00 (durée environ 2h)\n\nTarif : Ad
- ulte : 16 €\, Enfant (8-12 ans) : 9 €. Visite soumise à un nombre min
- imum de p…\n\nApprenez à repérer et interpréter les empreintes et ind
- ices laissés par la faune sauvage en forêt de Fontainebleau.\n\nOrganisa
- teur : https://www.fontainebleau-tourisme.com/fr/fiche/5643672/visite-sur-
- la-trace-des-animaux-en-foret-de-fontainebleau/\n\nFiche : https://fontain
- ebleaulive.fr/evenements/visite-guidee-faune-sur-la-trace-des-animaux-en-f
- oret-de-fon-fontainebleau-1e3bc5d7d9/\n\nInformations collectées automati
- quement : vérifiez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : 14h00\n\nTarif : Adulte : 16 € | Enfant (8-12 ans)
+  : 9 €\n\nApprenez à repérer et interpréter les empreintes et indices
+  laissés par la faune sauvage en forêt de Fontainebleau.\n\nOrganisateur
+  : https://www.fontainebleau-tourisme.com/fr/fiche/5643672/visite-sur-la-t
+ race-des-animaux-en-foret-de-fontainebleau/\n\nFiche : https://fontaineble
+ aulive.fr/evenements/visite-guidee-faune-sur-la-trace-des-animaux-en-foret
+ -de-fon-fontainebleau-1e3bc5d7d9/\n\nInformations collectées automatiquem
+ ent : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/visite-guidee-faune-sur-la-trac
  e-des-animaux-en-foret-de-fon-fontainebleau-1e3bc5d7d9/
 CATEGORIES:Nature & Environnement
@@ -509,7 +649,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_49b5889be9@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:APÉRO-CONTES SUR LE THÈME "CHEVEUX ET POILS" À L'HÔTEL VICTORIA
@@ -528,7 +668,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_6eeb027dda@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Séances débats à l'Ermitage
@@ -546,8 +686,27 @@ GEO:48.40425;2.69949
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_91e235ee61@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Visite guidée / Conférence : « Les murs murmurent »
+LOCATION:Les Amis du Château de Fontainebleau\, Fontainebleau
+DESCRIPTION:Tarif : Selon conditions de l'association\n\nVisite guidée et 
+ conférence proposée par l'association Les Amis du Château de Fontainebl
+ eau.\n\nOrganisateur : https://www.amischateaufontainebleau.org/\n\nFiche 
+ : https://fontainebleaulive.fr/evenements/visite-guidee-conference-les-mur
+ s-murmurent-fontainebleau-91e235ee61/\n\nInformations collectées automati
+ quement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/visite-guidee-conference-les-mu
+ rs-murmurent-fontainebleau-91e235ee61/
+CATEGORIES:Culture & Ateliers
+GEO:48.40168;2.70086
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_34ebc0948e@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Séances débats à l'Ermitage
@@ -566,7 +725,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_9033a8c199@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270131
 SUMMARY:Braderie d'hiver des commerçants
@@ -586,23 +745,80 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_61dc186754@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:CONCERT DES FAMILLES DU CONSERVATOIRE AU THÉÂTRE MUNICIPAL DE FON
  TAINEBLEAU
 LOCATION:Théâtre Municipal de Fontainebleau\, Fontainebleau
-DESCRIPTION:Horaires : En soirée\n\nTarif : Entrée libre sur réservation
- \n\nConcert présenté par les familles et élèves du Conservatoire.\n\nO
- rganisateur : https://www.fontainebleau-tourisme.com/fr/fiche/7967344/conc
- ert-des-familles-des-eleves-du-conservatoire/\n\nFiche : https://fontaineb
- leaulive.fr/evenements/concert-des-familles-du-conservatoire-au-theatre-mu
- nicipal-d-fontainebleau-61dc186754/\n\nInformations collectées automatiqu
- ement : vérifiez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : 19h30\n\nTarif : Gratuit (tout public)\n\nConcert pr
+ ésenté par les familles et élèves du Conservatoire.\n\nOrganisateur : 
+ https://www.fontainebleau-tourisme.com/fr/fiche/7967344/concert-des-famill
+ es-des-eleves-du-conservatoire/\n\nFiche : https://fontainebleaulive.fr/ev
+ enements/concert-des-familles-du-conservatoire-au-theatre-municipal-d-font
+ ainebleau-61dc186754/\n\nInformations collectées automatiquement : vérif
+ iez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/concert-des-familles-du-conserv
  atoire-au-theatre-municipal-d-fontainebleau-61dc186754/
 CATEGORIES:Scène & Spectacles
 GEO:48.40335;2.69762
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_30a55f8a88@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Ciné-débat autour du film "Le vivant qui se défend"
+LOCATION:Station d'Écologie Forestière\, Route de la Tour Denecourt\, Fon
+ tainebleau
+DESCRIPTION:Horaires : 17h30 – 19h30\n\nTarif : Gratuit\n\nProjection et 
+ débat thématique autour du monde vivant et de sa préservation.\n\nOrgan
+ isateur : https://anvl.fr/calendrier/\n\nFiche : https://fontainebleaulive
+ .fr/evenements/cine-debat-autour-du-film-le-vivant-qui-se-defend-fontaineb
+ leau-30a55f8a88/\n\nInformations collectées automatiquement : vérifiez-l
+ es auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/cine-debat-autour-du-film-le-vi
+ vant-qui-se-defend-fontainebleau-30a55f8a88/
+CATEGORIES:Nature & Environnement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_7ef3f06ac7@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:Le Cid à l'Âne Vert théâtre
+LOCATION:Âne Vert théâtre\, 6 rue des Sablons\, Fontainebleau
+DESCRIPTION:Horaires : 19h30\, 17h\n\nReprésentation de la célèbre trag
+ édie classique de Corneille sur le conflit entre amour et honneur.\n\nOrg
+ anisateur : https://www.fontainebleau.fr/index.php?id=133&no_cache=1&L=0&t
+ x_news_pi1%5Bnews%5D=6103&cHash=1aa89941dac6a6c75939e54a34f48b37\n\nFiche 
+ : https://fontainebleaulive.fr/evenements/le-cid-a-l-ane-vert-theatre-font
+ ainebleau-7ef3f06ac7/\n\nInformations collectées automatiquement : vérif
+ iez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/le-cid-a-l-ane-vert-theatre-fon
+ tainebleau-7ef3f06ac7/
+CATEGORIES:Scène & Spectacles
+GEO:48.4049;2.69855
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_b3cfff0955@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Promenade guidée : Découvrons une partie du sentier Bleu n°2
+LOCATION:Sentier Bleu n°2 (Forêt de Fontainebleau)\, Fontainebleau
+DESCRIPTION:Horaires : 13h30 – 17h30\n\nTarif : Gratuit\n\nAnimation guid
+ ée sur les sentiers bleus historiques de la forêt de Fontainebleau.\n\nO
+ rganisateur : https://www.aaff.fr/agenda/\n\nFiche : https://fontainebleau
+ live.fr/evenements/promenade-guidee-decouvrons-une-partie-du-sentier-bleu-
+ n-2-fontainebleau-b3cfff0955/\n\nInformations collectées automatiquement 
+ : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/promenade-guidee-decouvrons-une
+ -partie-du-sentier-bleu-n-2-fontainebleau-b3cfff0955/
+CATEGORIES:Nature & Environnement
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -612,14 +828,13 @@ DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Stage et balade photographique guidée « Magie de la forêt »
 LOCATION:Stade Équestre du Grand Parquet\, Fontainebleau
-DESCRIPTION:Horaires : À partir de 14h00\n\nTarif : Tarif unique : 49 €.
-  Activité soumise à un nombre minimum de participants.\n\nStage de perfe
- ctionnement photographique axé sur l'atmosphère magique de la forêt.\n\
- nOrganisateur : https://www.fontainebleau-tourisme.com/fr/fiche/6851770/st
- age-photographique-magie-de-la-foret/\n\nFiche : https://fontainebleaulive
- .fr/evenements/stage-et-balade-photographique-guidee-magie-de-la-foret-fon
- tainebleau-f3630551c6/\n\nInformations collectées automatiquement : véri
- fiez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : 14h00\n\nTarif : 49 €\n\nStage de perfectionnement
+  photographique axé sur l'atmosphère magique de la forêt.\n\nOrganisate
+ ur : https://www.fontainebleau-tourisme.com/fr/fiche/6851770/stage-photogr
+ aphique-magie-de-la-foret/\n\nFiche : https://fontainebleaulive.fr/eveneme
+ nts/stage-et-balade-photographique-guidee-magie-de-la-foret-fontainebleau-
+ f3630551c6/\n\nInformations collectées automatiquement : vérifiez-les au
+ près de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/stage-et-balade-photographique-
  guidee-magie-de-la-foret-fontainebleau-f3630551c6/
 CATEGORIES:Culture & Ateliers
@@ -628,7 +843,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_df0ba9c872@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Visite guidée de l'Ecole Militaire d'Equitation
@@ -647,21 +862,39 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_69fdb9ce0a@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:"SOUS LA NEIGE" AU THÉÂTRE MUNICIPAL DE FONTAINEBLEAU
 LOCATION:Théâtre Municipal de Fontainebleau\, Fontainebleau
-DESCRIPTION:Horaires : 10h00 et 11h30\n\nTarif : Tarif famille / très jeun
- e public\n\nSpectacle jeune public mêlant marionnettes et mime.\n\nOrgani
- sateur : https://www.fontainebleau-tourisme.com/fr/fiche/39370975/sous-la-
- neige/\n\nFiche : https://fontainebleaulive.fr/evenements/sous-la-neige-au
- -theatre-municipal-de-fontainebleau-69fdb9ce0a/\n\nInformations collectée
- s automatiquement : vérifiez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : 10h00 et 11h30\n\nTarif : Environ 8 € à 10 €\n\
+ nSpectacle jeune public mêlant marionnettes et mime.\n\nOrganisateur : ht
+ tps://www.fontainebleau-tourisme.com/fr/fiche/39370975/sous-la-neige/\n\nF
+ iche : https://fontainebleaulive.fr/evenements/sous-la-neige-au-theatre-mu
+ nicipal-de-fontainebleau-69fdb9ce0a/\n\nInformations collectées automatiq
+ uement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/sous-la-neige-au-theatre-munici
  pal-de-fontainebleau-69fdb9ce0a/
 CATEGORIES:Scène & Spectacles
 GEO:48.40335;2.69762
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_f430841f54@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Chantier d'entretien de l'îlot de Champ Courceaux
+LOCATION:Îlot de Champ Courceaux\, Fontainebleau
+DESCRIPTION:Horaires : 10h00 – 17h00\n\nTarif : Gratuit (sur inscription)
+ \n\nChantier nature pour l'entretien d'une zone humide et la protection de
+  sa biodiversité.\n\nOrganisateur : https://anvl.fr/calendrier/\n\nFiche 
+ : https://fontainebleaulive.fr/evenements/chantier-d-entretien-de-l-ilot-d
+ e-champ-courceaux-fontainebleau-f430841f54/\n\nInformations collectées au
+ tomatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/chantier-d-entretien-de-l-ilot-
+ de-champ-courceaux-fontainebleau-f430841f54/
+CATEGORIES:Nature & Environnement
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -685,8 +918,27 @@ CATEGORIES:Nature & Environnement
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_0c28c3b946@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Visite guidée culturelle : L'Hôtel de la Monnaie
+LOCATION:Les Amis du Château de Fontainebleau\, Fontainebleau
+DESCRIPTION:Tarif : Tarifs adhérents / invités\n\nVisite guidée culturel
+ le consacrée à l'Hôtel de la Monnaie.\n\nOrganisateur : https://www.ami
+ schateaufontainebleau.org/\n\nFiche : https://fontainebleaulive.fr/eveneme
+ nts/visite-guidee-culturelle-l-hotel-de-la-monnaie-fontainebleau-0c28c3b94
+ 6/\n\nInformations collectées automatiquement : vérifiez-les auprès de 
+ l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/visite-guidee-culturelle-l-hote
+ l-de-la-monnaie-fontainebleau-0c28c3b946/
+CATEGORIES:Culture & Ateliers
+GEO:48.40168;2.70086
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_5c3d8665dc@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Cercle des parents à la Maison de l'Enfance
@@ -706,19 +958,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_6af382183f@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:L'Illusion comique au Théâtre municipal de Fontainebleau
 LOCATION:Théâtre municipal\, 9 rue Denecourt\, Fontainebleau\, Fontainebl
  eau
-DESCRIPTION:Horaires : 20h30\n\nTarif : Tarif classique TMF\n\nReprésentat
- ion de la pièce de Corneille mise en scène par Frédéric Cherboeuf.\n\n
- Organisateur : https://www.fontainebleau-tourisme.com/fr/fiche/7298595/l-i
- llusion-comique/\n\nFiche : https://fontainebleaulive.fr/evenements/l-illu
- sion-comique-au-theatre-municipal-de-fontainebleau-6af382183f/\n\nInformat
- ions collectées automatiquement : vérifiez-les auprès de l’organisate
- ur.
+DESCRIPTION:Horaires : 20h30\n\nTarif : Selon catégories TMF\n\nReprésent
+ ation de la pièce de Corneille mise en scène par Frédéric Cherboeuf.\n
+ \nOrganisateur : https://www.fontainebleau-tourisme.com/fr/fiche/7298595/l
+ -illusion-comique/\n\nFiche : https://fontainebleaulive.fr/evenements/l-il
+ lusion-comique-au-theatre-municipal-de-fontainebleau-6af382183f/\n\nInform
+ ations collectées automatiquement : vérifiez-les auprès de l’organisa
+ teur.
 URL:https://fontainebleaulive.fr/evenements/l-illusion-comique-au-theatre-m
  unicipal-de-fontainebleau-6af382183f/
 CATEGORIES:Scène & Spectacles
@@ -726,8 +978,28 @@ GEO:48.40335;2.69762
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_e911ebf7f9@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Spectacle musical "Le baroque chante la mythologie et l'antiquité"
+  à l'Âne Vert théâtre
+LOCATION:Âne Vert théâtre\, 6 rue des Sablons\, Fontainebleau
+DESCRIPTION:Horaires : 19h30\n\nTarif : Dès 14 €\n\nRécital d'extraits 
+ d'opéras baroques inspirés par la mythologie et l'antiquité gréco-roma
+ ine.\n\nOrganisateur : https://77.agendaculturel.fr/\n\nFiche : https://fo
+ ntainebleaulive.fr/evenements/spectacle-musical-le-baroque-chante-la-mytho
+ logie-et-l-antiq-fontainebleau-e911ebf7f9/\n\nInformations collectées aut
+ omatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/spectacle-musical-le-baroque-ch
+ ante-la-mythologie-et-l-antiq-fontainebleau-e911ebf7f9/
+CATEGORIES:Scène & Spectacles
+GEO:48.4049;2.69855
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_c64f8a19b2@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:"Les dix commandements - l'envie d'aimer"
@@ -747,7 +1019,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_d557f2d3d8@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Comédie musicale "Les 10 Commandements" au Théâtre municipal de 
@@ -770,7 +1042,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_7a7730f977@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270214
 SUMMARY:Sur le fil des émotions - Fontainebleau (77)
@@ -790,7 +1062,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_1ceb4a4263@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Don du sang — Hotel de Ville\, Fontainebleau
@@ -809,7 +1081,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_dd672ac538@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Visite guidée de l'Ecole Militaire d'Equitation
@@ -828,19 +1100,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_fff83c3576@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:"NEW" AU THÉÂTRE MUNICIPAL DE FONTAINEBLEAU
 LOCATION:Théâtre municipal de Fontainebleau\, 9 rue Denecourt\, Fontaineb
  leau
-DESCRIPTION:Horaires : 17h30\n\nTarif : A partir de 8 ans.\n\nPublic : Dès
-  8 ans\n\nUne troupe d'artistes improvise une comédie musicale unique en 
- direct\, intégrant les idées du public.\n\nOrganisateur : https://www.fo
- ntainebleau-tourisme.com/fr/fiche/7968195/new/\n\nFiche : https://fontaine
- bleaulive.fr/evenements/new-au-theatre-municipal-de-fontainebleau-fff83c35
- 76/\n\nInformations collectées automatiquement : vérifiez-les auprès de
-  l’organisateur.
+DESCRIPTION:Horaires : 16h00 / 17h00\n\nTarif : Selon catégories TMF\n\nPu
+ blic : Dès 8 ans\n\nUne troupe d'artistes improvise une comédie musicale
+  unique en direct\, intégrant les idées du public.\n\nOrganisateur : htt
+ ps://www.fontainebleau-tourisme.com/fr/fiche/7968195/new/\n\nFiche : https
+ ://fontainebleaulive.fr/evenements/new-au-theatre-municipal-de-fontaineble
+ au-fff83c3576/\n\nInformations collectées automatiquement : vérifiez-les
+  auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/new-au-theatre-municipal-de-fon
  tainebleau-fff83c3576/
 CATEGORIES:Scène & Spectacles
@@ -849,7 +1121,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_cbbfef58ac@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Les rendez-vous de la Solle
@@ -868,7 +1140,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_2eb6336494@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Initiation à l'escalade de bloc en forêt de Fontainebleau
@@ -887,7 +1159,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_143a5d8345@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Nouveau ! Initiation au jeu de paume
@@ -907,18 +1179,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_98cedea51e@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270222
 SUMMARY:Théâtre : Représentations de Fonact
 LOCATION:Théâtre municipal de Fontainebleau\, 9 rue Denecourt\, Fontaineb
  leau
-DESCRIPTION:Horaires : Selon la programmation\n\nTarif : Gratuit\n\nCréati
- ons théâtrales présentées par les comédiens de Fonact.\n\nOrganisateu
- r : https://www.fontainebleau-tourisme.com/fr/fiche/6847844/representation
- s-de-fonact/\n\nFiche : https://fontainebleaulive.fr/evenements/theatre-re
- presentations-de-fonact-fontainebleau-98cedea51e/\n\nInformations collect
- ées automatiquement : vérifiez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : Selon la programmation\n\nTarif : Entrée gratuite\n
+ \nCréations théâtrales présentées par les comédiens de Fonact.\n\nOr
+ ganisateur : https://www.fontainebleau-tourisme.com/fr/fiche/6847844/repre
+ sentations-de-fonact/\n\nFiche : https://fontainebleaulive.fr/evenements/t
+ heatre-representations-de-fonact-fontainebleau-98cedea51e/\n\nInformations
+  collectées automatiquement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/theatre-representations-de-fona
  ct-fontainebleau-98cedea51e/
 CATEGORIES:Scène & Spectacles
@@ -927,7 +1199,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_451c35e4c8@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Apéro-contes sur le thème "Petit et grand" à l'Hôtel Victoria
@@ -952,12 +1224,12 @@ DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Brocante & Antiquités de Fontainebleau (Février 2027)
 LOCATION:Place de l'Aigle Noir\, Fontainebleau
-DESCRIPTION:Horaires : 09h00 - 17h00\n\nTarif : Gratuit\n\nBrocante et anti
- quités mensuelle sur la place de l'Aigle Noir face au Château.\n\nOrgani
- sateur : https://agenda.org/evenements/600308-brocante-antiquite-fontaineb
- leau\n\nFiche : https://fontainebleaulive.fr/evenements/brocante-et-antiqu
- ites-de-fontainebleau-fevrier-2027-869d6f12ac/\n\nInformations collectées
-  automatiquement : vérifiez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : 09h00–17h00\n\nTarif : Entrée libre\n\nBrocante e
+ t antiquités mensuelle sur la place de l'Aigle Noir face au Château.\n\n
+ Organisateur : https://agenda.org/evenements/600308-brocante-antiquite-fon
+ tainebleau\n\nFiche : https://fontainebleaulive.fr/evenements/brocante-et-
+ antiquites-de-fontainebleau-fevrier-2027-869d6f12ac/\n\nInformations colle
+ ctées automatiquement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/brocante-et-antiquites-de-fonta
  inebleau-fevrier-2027-869d6f12ac/
 CATEGORIES:Culture & Ateliers
@@ -965,7 +1237,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_33b8ece2c0@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:Ciné-Débat autour du film "La Ragazza di Bube" par FLC et Ciné-B
@@ -987,7 +1259,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_27ffec68c5@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270301
 SUMMARY:Fontainebleau l’Ouverture (CSO Amateur et Pro)
@@ -1006,25 +1278,100 @@ GEO:48.39283;2.67347
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_5d1a0a94e0@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Visite guidée culturelle : Le musée de l'histoire de la pharmacie
+LOCATION:Les Amis du Château de Fontainebleau\, Fontainebleau
+DESCRIPTION:Tarif : Tarifs adhérents / invités\n\nVisite guidée consacr
+ ée au musée de l'histoire de la pharmacie.\n\nOrganisateur : https://www
+ .amischateaufontainebleau.org/\n\nFiche : https://fontainebleaulive.fr/eve
+ nements/visite-guidee-culturelle-le-musee-de-l-histoire-de-la-pharma-fonta
+ inebleau-5d1a0a94e0/\n\nInformations collectées automatiquement : vérifi
+ ez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/visite-guidee-culturelle-le-mus
+ ee-de-l-histoire-de-la-pharma-fontainebleau-5d1a0a94e0/
+CATEGORIES:Culture & Ateliers
+GEO:48.40168;2.70086
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_e5052a9be3@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270301
 SUMMARY:Le Festival des Arts de l'Opéra à Fontainebleau - Cadences Libres
 LOCATION:Théâtre municipal de Fontainebleau\, 9 rue Denecourt\, Fontaineb
  leau
-DESCRIPTION:Horaires : Soirée Opéra-Comique le 26 févr. à 19h30\n\nTari
- f : Selon activités\n\nFestival dédié aux arts de l'opéra se déroulan
- t à Fontainebleau.\n\nOrganisateur : https://www.fontainebleau.fr/index.p
- hp?id=133&no_cache=1&L=0&tx_news_pi1%5Bnews%5D=5721&cHash=e8e04970cb97ff7a
- af9e4e15b64dcbbb\n\nFiche : https://fontainebleaulive.fr/evenements/le-fes
- tival-des-arts-de-l-opera-a-fontainebleau-cadences-lib-e5052a9be3/\n\nInfo
- rmations collectées automatiquement : vérifiez-les auprès de l’organi
- sateur.
+DESCRIPTION:Horaires : 2027-02-26 : 20h00\n\nTarif : Selon billetterie du T
+ MF\n\nFestival dédié aux arts de l'opéra se déroulant à Fontainebleau
+ .\n\nOrganisateur : https://fontyblog.fr/\n\nFiche : https://fontainebleau
+ live.fr/evenements/le-festival-des-arts-de-l-opera-a-fontainebleau-cadence
+ s-lib-e5052a9be3/\n\nInformations collectées automatiquement : vérifiez-
+ les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/le-festival-des-arts-de-l-opera
  -a-fontainebleau-cadences-lib-e5052a9be3/
 CATEGORIES:Scène & Spectacles
 GEO:48.40335;2.69762
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_43022cebee@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Concert / Récital interactif : Dans les pas d'un soliste
+LOCATION:Théâtre Municipal\, Fontainebleau
+DESCRIPTION:Horaires : 17h00\n\nTarif : Tout public / selon billetterie\n\n
+ Récital interactif avec Gabriel Pidoux et Jorge González Buajasán.\n\nO
+ rganisateur : https://77.agendaculturel.fr/concert/fontainebleau/\n\nFiche
+  : https://fontainebleaulive.fr/evenements/concert-recital-interactif-dans
+ -les-pas-d-un-soliste-fontainebleau-43022cebee/\n\nInformations collectée
+ s automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/concert-recital-interactif-dans
+ -les-pas-d-un-soliste-fontainebleau-43022cebee/
+CATEGORIES:Scène & Spectacles
+GEO:48.40335;2.69762
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_e3cea95331@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Concert de gala : L'Espagne rêvée
+LOCATION:Théâtre Municipal\, Fontainebleau
+DESCRIPTION:Horaires : 20h00\n\nTarif : Selon billetterie\n\nConcert de gal
+ a interprété par les artistes de l'Opéra national de Paris.\n\nOrganisa
+ teur : https://77.agendaculturel.fr/concert/fontainebleau/\n\nFiche : http
+ s://fontainebleaulive.fr/evenements/concert-de-gala-l-espagne-revee-fontai
+ nebleau-e3cea95331/\n\nInformations collectées automatiquement : vérifie
+ z-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/concert-de-gala-l-espagne-revee
+ -fontainebleau-e3cea95331/
+CATEGORIES:Scène & Spectacles
+GEO:48.40335;2.69762
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_0efc9c4269@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270301
+SUMMARY:Javert\, chroniques d'un obstiné à l'Âne Vert théâtre
+LOCATION:Âne Vert théâtre\, 6 rue des Sablons\, Fontainebleau
+DESCRIPTION:Horaires : 19h30\, 17h\n\nPièce de théâtre contemporaine ada
+ ptée du roman Les Misérables de Victor Hugo.\n\nOrganisateur : https://w
+ ww.fontainebleau.fr/index.php?id=133&no_cache=1&L=0&tx_news_pi1%5Bnews%5D=
+ 6104&cHash=50e8a3537d1be6634c87003748a0db9c\n\nFiche : https://fontaineble
+ aulive.fr/evenements/javert-chroniques-d-un-obstine-a-l-ane-vert-theatre-f
+ ontainebleau-0efc9c4269/\n\nInformations collectées automatiquement : vé
+ rifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/javert-chroniques-d-un-obstine-
+ a-l-ane-vert-theatre-fontainebleau-0efc9c4269/
+CATEGORIES:Scène & Spectacles
+GEO:48.4049;2.69855
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1034,14 +1381,13 @@ DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Stage photographique et balade nature « Magie de la forêt »
 LOCATION:Stade Équestre du Grand Parquet\, Fontainebleau
-DESCRIPTION:Horaires : 14h00 à 18h00\n\nTarif : Tarif unique : 49 €. Act
- ivité soumise à un nombre minimum de participants.\n\nStage photo terrai
- n combinant observation paysagère\, écologie et apprentissage de la pris
- e de vue.\n\nOrganisateur : https://www.fontainebleau-tourisme.com/fr/fich
- e/6851770/stage-photographique-magie-de-la-foret/\n\nFiche : https://fonta
- inebleaulive.fr/evenements/stage-photographique-et-balade-nature-magie-de-
- la-foret-fontainebleau-37607bbdca/\n\nInformations collectées automatique
- ment : vérifiez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : 14h00\n\nTarif : 49 €\n\nStage photo terrain combi
+ nant observation paysagère\, écologie et apprentissage de la prise de vu
+ e.\n\nOrganisateur : https://www.fontainebleau-tourisme.com/fr/fiche/68517
+ 70/stage-photographique-magie-de-la-foret/\n\nFiche : https://fontaineblea
+ ulive.fr/evenements/stage-photographique-et-balade-nature-magie-de-la-fore
+ t-fontainebleau-37607bbdca/\n\nInformations collectées automatiquement : 
+ vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/stage-photographique-et-balade-
  nature-magie-de-la-foret-fontainebleau-37607bbdca/
 CATEGORIES:Nature & Environnement
@@ -1057,15 +1403,14 @@ SUMMARY:Visite guidée : Sur la trace des animaux en forêt de Fontaineblea
  u
 LOCATION:Forêt de Fontainebleau (Rendez-vous à la Faisanderie)\, Fontaine
  bleau
-DESCRIPTION:Horaires : À partir de 14h00\n\nTarif : Adulte : 16 €\, Enfa
- nt (8-12 ans) : 9 €. Visite soumise à un nombre minimum de p…\n\nPubl
- ic : Dès 8 ans\n\nBalade guidée par un photographe animalier pour reconn
- aître les empreintes et habitats de la faune.\n\nOrganisateur : https://w
- ww.fontainebleau-tourisme.com/fr/fiche/5643672/visite-sur-la-trace-des-ani
- maux-en-foret-de-fontainebleau/\n\nFiche : https://fontainebleaulive.fr/ev
- enements/visite-guidee-sur-la-trace-des-animaux-en-foret-de-fontaineb-font
- ainebleau-c46037153a/\n\nInformations collectées automatiquement : vérif
- iez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : 14h00\n\nTarif : Adulte : 16 € | Enfant (8-12 ans)
+  : 9 €\n\nPublic : Dès 8 ans\n\nBalade guidée par un photographe anima
+ lier pour reconnaître les empreintes et habitats de la faune.\n\nOrganisa
+ teur : https://www.fontainebleau-tourisme.com/fr/fiche/5643672/visite-sur-
+ la-trace-des-animaux-en-foret-de-fontainebleau/\n\nFiche : https://fontain
+ ebleaulive.fr/evenements/visite-guidee-sur-la-trace-des-animaux-en-foret-d
+ e-fontaineb-fontainebleau-c46037153a/\n\nInformations collectées automati
+ quement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/visite-guidee-sur-la-trace-des-
  animaux-en-foret-de-fontaineb-fontainebleau-c46037153a/
 CATEGORIES:Nature & Environnement
@@ -1073,7 +1418,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_371e1a0206@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Visite guidée de l'Ecole Militaire d'Equitation
@@ -1113,28 +1458,28 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_70523848a9@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
-SUMMARY:Visites guidées thématiques en forêt (Chemin des fontaines\, Tou
- r Denecourt\, Bouquet de la Reine Amélie)
+SUMMARY:Visite guidée thématique en forêt – Biodiversité : Chemin des
+  fontaines\, Tour Denecourt\, Bouquet de la Reine Amélie
 LOCATION:Secteur Tour Denecourt / Chemin des fontaines\, Fontainebleau
-DESCRIPTION:Horaires : À partir de 14h00\n\nTarif : Adultes : 16 € \; En
- fants (6 à 12 ans) : 9 € \; Gratuit pour les moins de 6 ans\n\nBalade t
- hématique guidée axée sur la flore locale\, les points de vue géologiq
- ues et la biodiversité.\n\nOrganisateur : https://www.fontainebleau-touri
- sme.com/fr/fiche/4971254/visites-guidees-thematiques-en-foret/\n\nFiche : 
- https://fontainebleaulive.fr/evenements/visites-guidees-thematiques-en-for
- et-chemin-des-fontaines-to-fontainebleau-70523848a9/\n\nInformations colle
- ctées automatiquement : vérifiez-les auprès de l’organisateur.
-URL:https://fontainebleaulive.fr/evenements/visites-guidees-thematiques-en-
- foret-chemin-des-fontaines-to-fontainebleau-70523848a9/
+DESCRIPTION:Horaires : 14h00\n\nTarif : Adulte : 16 € | Enfant (6-12 ans)
+  : 9 € | Gratuit < 6 ans\n\nBalade thématique guidée axée sur la flor
+ e locale\, les points de vue géologiques et la biodiversité.\n\nOrganisa
+ teur : https://www.fontainebleau-tourisme.com/fr/fiche/4971254/visites-gui
+ dees-thematiques-en-foret/\n\nFiche : https://fontainebleaulive.fr/eveneme
+ nts/visite-guidee-thematique-en-foret-biodiversite-chemin-des-fo-fontaineb
+ leau-70523848a9/\n\nInformations collectées automatiquement : vérifiez-l
+ es auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/visite-guidee-thematique-en-for
+ et-biodiversite-chemin-des-fo-fontainebleau-70523848a9/
 CATEGORIES:Nature & Environnement
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_cd46a7b08e@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Les rendez-vous de la Solle
@@ -1152,20 +1497,40 @@ CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_c410ae346f@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270308
+SUMMARY:Les Justes à l'Âne Vert théâtre
+LOCATION:Âne Vert théâtre\, 6 rue des Sablons\, Fontainebleau
+DESCRIPTION:Horaires : 19h30\, 17h\n\nMise en scène de la pièce d'Albert 
+ Camus traitant d'un attentat révolutionnaire en Russie en 1905.\n\nOrgani
+ sateur : https://www.fontainebleau.fr/index.php?id=133&no_cache=1&L=0&tx_n
+ ews_pi1%5Bnews%5D=6105&cHash=4192e04d2bb8c0960586e4fe2f21839c\n\nFiche : h
+ ttps://fontainebleaulive.fr/evenements/les-justes-a-l-ane-vert-theatre-fon
+ tainebleau-c410ae346f/\n\nInformations collectées automatiquement : véri
+ fiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/les-justes-a-l-ane-vert-theatre
+ -fontainebleau-c410ae346f/
+CATEGORIES:Scène & Spectacles
+GEO:48.4049;2.69855
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_efa35eff3f@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Théâtre / Spectacle : La Tendresse
 LOCATION:Théâtre municipal de Fontainebleau\, 9 rue Denecourt\, Fontaineb
  leau
-DESCRIPTION:Horaires : 20h30\n\nTarif : Tarif de la saison théâtrale\n\nP
- ièce de théâtre programmée au Théâtre Municipal.\n\nOrganisateur : h
- ttps://www.fontainebleau.fr/index.php?id=133&no_cache=1&L=0&tx_news_pi1%5B
- news%5D=5722&cHash=b26f28089632be3efd74c45fdefc86e3\n\nFiche : https://fon
- tainebleaulive.fr/evenements/theatre-spectacle-la-tendresse-fontainebleau-
- efa35eff3f/\n\nInformations collectées automatiquement : vérifiez-les au
- près de l’organisateur.
+DESCRIPTION:Horaires : 20h30\n\nTarif : 15 € à 35 €\n\nPièce de thé
+ âtre programmée au Théâtre Municipal.\n\nOrganisateur : https://www.fo
+ ntainebleau.fr/index.php?id=133&no_cache=1&L=0&tx_news_pi1%5Bnews%5D=5722&
+ cHash=b26f28089632be3efd74c45fdefc86e3\n\nFiche : https://fontainebleauliv
+ e.fr/evenements/theatre-spectacle-la-tendresse-fontainebleau-efa35eff3f/\n
+ \nInformations collectées automatiquement : vérifiez-les auprès de l’
+ organisateur.
 URL:https://fontainebleaulive.fr/evenements/theatre-spectacle-la-tendresse-
  fontainebleau-efa35eff3f/
 CATEGORIES:Scène & Spectacles
@@ -1174,7 +1539,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_6270439e18@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Visite de quartier Damesme
@@ -1193,26 +1558,45 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_3e3723c311@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Visite guidée de l'Ecole Militaire d'Equitation
-LOCATION:Fontainebleau
-DESCRIPTION:Tarif : Tarif: - adulte: 16 € - enfants (6-12 ans): 10€.\n\
- nVisite guidée pour explorer l'École Militaire d'Équitation à Fontaine
- bleau.\n\nOrganisateur : https://www.fontainebleau-tourisme.com/fr/fiche/6
- 050934/visite-guidee-de-lecole-militaire-dequitation/\n\nFiche : https://f
- ontainebleaulive.fr/evenements/visite-guidee-de-l-ecole-militaire-d-equita
- tion-fontainebleau-3e3723c311/\n\nInformations collectées automatiquement
-  : vérifiez-les auprès de l’organisateur.
+LOCATION:École Militaire d'Équitation\, Fontainebleau
+DESCRIPTION:Horaires : À partir de 10h00\n\nTarif : 10 € pour les enfant
+ s (6-12 ans)\n\nVisite guidée pour explorer l'École Militaire d'Équitat
+ ion à Fontainebleau.\n\nOrganisateur : https://www.fontainebleau-tourisme
+ .com/fr/fiche/6050934/visite-guidee-de-lecole-militaire-dequitation/\n\nFi
+ che : https://fontainebleaulive.fr/evenements/visite-guidee-de-l-ecole-mil
+ itaire-d-equitation-fontainebleau-3e3723c311/\n\nInformations collectées 
+ automatiquement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/visite-guidee-de-l-ecole-milita
  ire-d-equitation-fontainebleau-3e3723c311/
 CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_1e9c0ffd25@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Grande Brocante Starbrocante de Fontainebleau
+LOCATION:Le Grand Parquet\, Fontainebleau
+DESCRIPTION:Horaires : Ouverture aux visiteurs le matin\n\nTarif : Entrée 
+ libre\n\nGrande brocante et vide-greniers sur le site du Grand Parquet.\n\
+ nOrganisateur : https://starbrocante.com/\n\nFiche : https://fontainebleau
+ live.fr/evenements/grande-brocante-starbrocante-de-fontainebleau-1e9c0ffd2
+ 5/\n\nInformations collectées automatiquement : vérifiez-les auprès de 
+ l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/grande-brocante-starbrocante-de
+ -fontainebleau-1e9c0ffd25/
+CATEGORIES:Culture & Ateliers
+GEO:48.39283;2.67347
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_c798a5ff65@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
 SUMMARY:Les rendez-vous de la Solle
@@ -1231,7 +1615,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_01d5fd8115@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270315
 SUMMARY:Concours Complet Militaire (CCE)
@@ -1254,7 +1638,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_1fcf4af598@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:Don du sang — Hotel de Ville\, Fontainebleau
@@ -1273,7 +1657,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_8a733230c5@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Visite guidée exclusive du théâtre municipal de Fontainebleau
@@ -1295,19 +1679,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_a2b7fe5418@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Another Fancy (Le Caravansérail)
 LOCATION:Théâtre municipal de Fontainebleau\, 9 rue Denecourt\, Fontaineb
  leau
-DESCRIPTION:Horaires : 20h30\n\nTarif : Tarif classique TMF\n\nConcert de m
- usique baroque interprété par Le Caravansérail avec Bertrand Cuiller et
-  Rachel Redmond.\n\nOrganisateur : https://www.fontainebleau.fr/index.php?
- id=133&no_cache=1&L=0&tx_news_pi1%5Bnews%5D=5723&cHash=4358c475a3725390717
- e3edbdd8e0b6d\n\nFiche : https://fontainebleaulive.fr/evenements/another-f
- ancy-le-caravanserail-fontainebleau-a2b7fe5418/\n\nInformations collectée
- s automatiquement : vérifiez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : 20h30\n\nTarif : 10 € à 30 €\n\nConcert de musi
+ que baroque interprété par Le Caravansérail avec Bertrand Cuiller et Ra
+ chel Redmond.\n\nOrganisateur : https://www.fontainebleau.fr/le-theatre-mu
+ nicipal/\n\nFiche : https://fontainebleaulive.fr/evenements/another-fancy-
+ le-caravanserail-fontainebleau-a2b7fe5418/\n\nInformations collectées aut
+ omatiquement : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/another-fancy-le-caravanserail-
  fontainebleau-a2b7fe5418/
 CATEGORIES:Scène & Spectacles
@@ -1316,7 +1699,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_5acaba35ee@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Initiation à l'escalade de bloc en forêt de Fontainebleau
@@ -1334,22 +1717,42 @@ CATEGORIES:Sport & Outdoor
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_b96f0d505d@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:Terra Madre à l'Âne Vert théâtre
+LOCATION:Âne Vert théâtre\, 6 rue des Sablons\, Fontainebleau
+DESCRIPTION:Horaires : 19h30\, 17h\n\nSpectacle poétique inspiré de la vi
+ e de la poétesse Rose Ausländer sur les thèmes de l'exil et de la mémo
+ ire.\n\nOrganisateur : https://www.fontainebleau.fr/index.php?id=133&no_ca
+ che=1&L=0&tx_news_pi1%5Bnews%5D=6106&cHash=f2b602b16ebfaba0c0573c46592170f
+ 7\n\nFiche : https://fontainebleaulive.fr/evenements/terra-madre-a-l-ane-v
+ ert-theatre-fontainebleau-b96f0d505d/\n\nInformations collectées automati
+ quement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/terra-madre-a-l-ane-vert-theatr
+ e-fontainebleau-b96f0d505d/
+CATEGORIES:Scène & Spectacles
+GEO:48.4049;2.69855
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_87b78d4b6d@fontainebleaulive.fr
-DTSTAMP:20261214T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Visite guidée : Sur la trace des animaux en forêt de Fontaineblea
  u
 LOCATION:Forêt de Fontainebleau\, Fontainebleau\, Fontainebleau
-DESCRIPTION:Horaires : À partir de 14h00\n\nTarif : Adulte : 16 €\, Enfa
- nt (8-12 ans) : 9 €. Visite soumise à un nombre minimum de p…\n\nAppr
- enez à repérer et interpréter les empreintes et indices laissés par la
-  faune sauvage en forêt de Fontainebleau.\n\nOrganisateur : https://www.f
- ontainebleau-tourisme.com/fr/fiche/5643672/visite-sur-la-trace-des-animaux
- -en-foret-de-fontainebleau/\n\nFiche : https://fontainebleaulive.fr/evenem
- ents/visite-guidee-sur-la-trace-des-animaux-en-foret-de-fontaineb-fontaine
- bleau-87b78d4b6d/\n\nInformations collectées automatiquement : vérifiez-
- les auprès de l’organisateur.
+DESCRIPTION:Horaires : 14h00\n\nTarif : Adulte : 16 €\, Enfant (8-12 ans)
+  : 9 €. Visite soumise à un nombre minimum de p…\n\nApprenez à repé
+ rer et interpréter les empreintes et indices laissés par la faune sauvag
+ e en forêt de Fontainebleau.\n\nOrganisateur : https://www.fontainebleau-
+ tourisme.com/fr/fiche/5643672/visite-sur-la-trace-des-animaux-en-foret-de-
+ fontainebleau/\n\nFiche : https://fontainebleaulive.fr/evenements/visite-g
+ uidee-sur-la-trace-des-animaux-en-foret-de-fontaineb-fontainebleau-87b78d4
+ b6d/\n\nInformations collectées automatiquement : vérifiez-les auprès d
+ e l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/visite-guidee-sur-la-trace-des-
  animaux-en-foret-de-fontaineb-fontainebleau-87b78d4b6d/
 CATEGORIES:Nature & Environnement
@@ -1378,21 +1781,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_5b1e2038a0@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Visites guidées thématiques en forêt – Mail Henri IV\, chemin 
  de chasse des Rois
 LOCATION:Forêt de Fontainebleau\, Fontainebleau\, Fontainebleau
-DESCRIPTION:Horaires : À partir de 14h00\n\nTarif : Adultes : 16 € \; En
- fants (6 à 12 ans) : 9 € \; Gratuit pour les moins de 6 ans\n\nPartez 
- à la découverte de la faune et de la flore locales au cours d'une visite
-  guidée thématique en forêt de Fontainebleau.\n\nOrganisateur : https:/
- /www.fontainebleau-tourisme.com/fr/fiche/4971254/visites-guidees-thematiqu
- es-en-foret/\n\nFiche : https://fontainebleaulive.fr/evenements/visites-gu
- idees-thematiques-en-foret-mail-henri-iv-chemin-de-fontainebleau-5b1e2038a
- 0/\n\nInformations collectées automatiquement : vérifiez-les auprès de 
- l’organisateur.
+DESCRIPTION:Horaires : 14h00\n\nTarif : Tarif communiqué lors de la réser
+ vation\n\nPartez à la découverte de la faune et de la flore locales au c
+ ours d'une visite guidée thématique en forêt de Fontainebleau.\n\nOrgan
+ isateur : https://www.fontainebleau-tourisme.com/fr/fiche/4971254/visites-
+ guidees-thematiques-en-foret/\n\nFiche : https://fontainebleaulive.fr/even
+ ements/visites-guidees-thematiques-en-foret-mail-henri-iv-chemin-de-fontai
+ nebleau-5b1e2038a0/\n\nInformations collectées automatiquement : vérifie
+ z-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/visites-guidees-thematiques-en-
  foret-mail-henri-iv-chemin-de-fontainebleau-5b1e2038a0/
 CATEGORIES:Nature & Environnement
@@ -1400,7 +1802,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_981771c47f@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Les rendez-vous de la Solle
@@ -1419,7 +1821,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_7f006ebc10@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:L'École interarmées des sports fête ses 60 ans !
@@ -1438,7 +1840,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_392f7a07ef@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:Les rendez-vous de la Solle
@@ -1457,7 +1859,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_f590867788@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270322
 SUMMARY:Jump & Joy - Grand National
@@ -1481,8 +1883,29 @@ GEO:48.39283;2.67347
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_c8cbc89765@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Café des sciences : "Quelle place pour le stockage d'énergie dans
+  la transition énergétique ?" par le Fablab Moebius
+LOCATION:Bibliothèque du campus Mines Paris\, 38 rue Saint-Honoré\, Fonta
+ inebleau
+DESCRIPTION:Horaires : 18h\n\nUne conférence scientifique sur l'importance
+  du stockage énergétique dans le cadre de la transition écologique.\n\n
+ Organisateur : https://www.fontainebleau.fr/index.php?id=133&no_cache=1&L=
+ 0&tx_news_pi1%5Bnews%5D=6096&cHash=a8153165ff237ac02aa50b32ca82913f\n\nFic
+ he : https://fontainebleaulive.fr/evenements/cafe-des-sciences-quelle-plac
+ e-pour-le-stockage-d-energie-da-fontainebleau-c8cbc89765/\n\nInformations 
+ collectées automatiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/cafe-des-sciences-quelle-place-
+ pour-le-stockage-d-energie-da-fontainebleau-c8cbc89765/
+CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_23c2053b89@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Cercle des parents à la Maison de l'Enfance
@@ -1502,20 +1925,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_6e67507457@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270322
 SUMMARY:Concerts de Thomas Hengelbrock et de l'Ensemble et Choeur Balthasar
   Neumann - Passerelles – L’Europe musicale
 LOCATION:Salle de Bal\, Château de Fontainebleau\, Fontainebleau
-DESCRIPTION:Horaires : 19h30\, 15h\n\nTarif : Plein tarif : de 20 à 27 €
- \, Tarif réduit : de 20 à 44 € (Avec billet d'entrée d…\n\nConcerts
-  mettant en scène Thomas Hengelbrock avec l'Ensemble et Choeur Balthasar 
- Neumann.\n\nOrganisateur : https://www.chateaudefontainebleau.fr/concert-d
- e-thomas-hengelbrock/\n\nFiche : https://fontainebleaulive.fr/evenements/c
- oncerts-de-thomas-hengelbrock-et-de-l-ensemble-et-choeur-ba-fontainebleau-
- 6e67507457/\n\nInformations collectées automatiquement : vérifiez-les au
- près de l’organisateur.
+DESCRIPTION:Horaires : 2027-03-19 : 19h30 \; 2027-03-20 : 19h30 \; 2027-03-
+ 21 : 15h00\n\nTarif : Selon billetterie\n\nConcerts mettant en scène Thom
+ as Hengelbrock avec l'Ensemble et Choeur Balthasar Neumann.\n\nOrganisateu
+ r : https://www.chateaudefontainebleau.fr/concert-de-thomas-hengelbrock/\n
+ \nFiche : https://fontainebleaulive.fr/evenements/concerts-de-thomas-henge
+ lbrock-et-de-l-ensemble-et-choeur-ba-fontainebleau-6e67507457/\n\nInformat
+ ions collectées automatiquement : vérifiez-les auprès de l’organisate
+ ur.
 URL:https://fontainebleaulive.fr/evenements/concerts-de-thomas-hengelbrock-
  et-de-l-ensemble-et-choeur-ba-fontainebleau-6e67507457/
 CATEGORIES:Scène & Spectacles
@@ -1524,7 +1947,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_77c30ec639@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Les rendez-vous de la Solle
@@ -1542,8 +1965,28 @@ CATEGORIES:Culture & Ateliers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_0566e75901@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270322
+SUMMARY:"L'AMOUR\, C'EST LA JUNGLE" À L'ÂNE VERT THÉÂTRE
+LOCATION:L'Âne Vert théâtre\, 6 rue des Sablons\, Fontainebleau
+DESCRIPTION:Horaires : 2027-03-20 : 19h30 \; 2027-03-21 : 17h00\n\nTarif : 
+ 21 € (Abonné : 17 €)\n\nUn spectacle burlesque et poétique à deux v
+ oix qui explore les absurdités et les complexités des relations amoureus
+ es.\n\nOrganisateur : https://anevert.fr/\n\nFiche : https://fontainebleau
+ live.fr/evenements/l-amour-c-est-la-jungle-a-l-ane-vert-theatre-fontainebl
+ eau-0566e75901/\n\nInformations collectées automatiquement : vérifiez-le
+ s auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/l-amour-c-est-la-jungle-a-l-ane
+ -vert-theatre-fontainebleau-0566e75901/
+CATEGORIES:Scène & Spectacles
+GEO:48.4049;2.69855
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_ed4a1d5bcb@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:[poíēsis]
@@ -1561,7 +2004,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_81c589d5b1@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:"Les aventurières de minuit"
@@ -1596,19 +2039,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_0c0e83fde4@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Théâtre Jeune Public – Les Aventuriers de minuit
 LOCATION:Théâtre municipal de Fontainebleau\, 9 rue Denecourt\, Fontaineb
  leau
-DESCRIPTION:Horaires : 17h00\n\nTarif : De 15 € à 35 €\n\nSpectacle th
- éâtral présenté au Théâtre Municipal de Fontainebleau.\n\nOrganisate
- ur : https://www.fontainebleau.fr/index.php?id=133&no_cache=1&L=0&tx_news_
- pi1%5Bnews%5D=5724&cHash=5cb3b1b470efd8350ac7c16adfd28b3b\n\nFiche : https
- ://fontainebleaulive.fr/evenements/theatre-jeune-public-les-aventuriers-de
- -minuit-fontainebleau-0c0e83fde4/\n\nInformations collectées automatiquem
- ent : vérifiez-les auprès de l’organisateur.
+DESCRIPTION:Horaires : 17h00\n\nTarif : 15 € à 35 €\n\nSpectacle thé
+ âtral présenté au Théâtre Municipal de Fontainebleau.\n\nOrganisateur
+  : https://www.fontainebleau.fr/index.php?id=133&no_cache=1&L=0&tx_news_pi
+ 1%5Bnews%5D=5724&cHash=5cb3b1b470efd8350ac7c16adfd28b3b\n\nFiche : https:/
+ /fontainebleaulive.fr/evenements/theatre-jeune-public-les-aventuriers-de-m
+ inuit-fontainebleau-0c0e83fde4/\n\nInformations collectées automatiquemen
+ t : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/theatre-jeune-public-les-aventu
  riers-de-minuit-fontainebleau-0c0e83fde4/
 CATEGORIES:Scène & Spectacles
@@ -1617,7 +2060,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_73aa92ea3d@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Les rendez-vous de la Solle
@@ -1636,24 +2079,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_c4c9688300@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:Concert de LuiZa
-LOCATION:Fontainebleau
-DESCRIPTION:Un concert de l'artiste LuiZa à Fontainebleau.\n\nOrganisateur
-  : https://www.fontainebleau-tourisme.com/fr/fiche/7970115/concert-de-luiz
- a/\n\nFiche : https://fontainebleaulive.fr/evenements/concert-de-luiza-fon
- tainebleau-c4c9688300/\n\nInformations collectées automatiquement : véri
- fiez-les auprès de l’organisateur.
+LOCATION:Théâtre Municipal de Fontainebleau (Grande Salle)\, Fontaineblea
+ u
+DESCRIPTION:Horaires : 20h30\n\nTarif : 15 € à 35 €\n\nUn concert de l
+ 'artiste LuiZa à Fontainebleau.\n\nOrganisateur : https://www.fontaineble
+ au-tourisme.com/fr/fiche/7970115/concert-de-luiza/\n\nFiche : https://font
+ ainebleaulive.fr/evenements/concert-de-luiza-fontainebleau-c4c9688300/\n\n
+ Informations collectées automatiquement : vérifiez-les auprès de l’or
+ ganisateur.
 URL:https://fontainebleaulive.fr/evenements/concert-de-luiza-fontainebleau-
  c4c9688300/
 CATEGORIES:Scène & Spectacles
+GEO:48.40335;2.69762
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_f6383c3a68@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:Luiza au Théâtre municipal de Fontainebleau
@@ -1673,8 +2119,29 @@ GEO:48.40335;2.69762
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:EVT_0c6f512f39@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270329
+SUMMARY:"L'ACCORDÉON DE CONCERT" À L'ÂNE VERT THÉÂTRE
+LOCATION:L'Âne Vert théâtre\, 6 rue des Sablons\, Fontainebleau
+DESCRIPTION:Horaires : 19h30\, 17h\n\nMaëva Araci propose un concert explo
+ rant les facettes expressives de l'accordéon à travers des œuvres class
+ iques et contemporaines.\n\nOrganisateur : https://www.fontainebleau.fr/in
+ dex.php?id=133&no_cache=1&L=0&tx_news_pi1%5Bnews%5D=6112&cHash=3a48758eec5
+ 67e01277dbd369c8749be\n\nFiche : https://fontainebleaulive.fr/evenements/l
+ -accordeon-de-concert-a-l-ane-vert-theatre-fontainebleau-0c6f512f39/\n\nIn
+ formations collectées automatiquement : vérifiez-les auprès de l’orga
+ nisateur.
+URL:https://fontainebleaulive.fr/evenements/l-accordeon-de-concert-a-l-ane-
+ vert-theatre-fontainebleau-0c6f512f39/
+CATEGORIES:Scène & Spectacles
+GEO:48.4049;2.69855
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:EVT_ac2b6d72ce@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:Initiation à l'escalade de bloc en forêt
@@ -1693,26 +2160,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_a5490568fb@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270329
 SUMMARY:Journées des plantes & Art du jardin - Fête du Printemps à Fonta
  inebleau
 LOCATION:Le Grand Parquet\, Stade Equestre du Grand Parquet Route d'Orléan
  s\, Fontainebleau\, 77300\, France\, Fontainebleau
-DESCRIPTION:Tarif : Plein tarif : 8 €. Gratuit pour les moins de 12 ans. 
- Pass week-end 2 jours : 14…\n\n[vc_row][vc_column][vc_column_text] Cette
-  nouvelle édition se tiendra les 27 et 28 mars et rassemblera plus d’un
- e centaine de professionnels : pépiniéristes spécialisés\, horticulteu
- rs\, artisans d’art\, paysagistes\, experts en outillage et créateurs d
- e décoration extérieure. L’exposition-vente proposera également une o
- ffre élargie autour de l’art de vivre au jardin. Au programme\, de nomb
- reuses démo…\n\nOrganisateur : https://www.fontainebleau-tourisme.com/f
- r/fiche/6033760/journees-des-plantes-art-du-jardin-fete-du-printemps-a-fon
- tainebleau/\n\nFiche : https://fontainebleaulive.fr/evenements/journees-de
- s-plantes-et-art-du-jardin-fete-du-printemps-a-fo-fontainebleau-a5490568fb
- /\n\nInformations collectées automatiquement : vérifiez-les auprès de l
- ’organisateur.
+DESCRIPTION:Horaires : 10h00 à 18h00\n\nTarif : 8 € à 10 € (plein tar
+ if)\, 14 € à 15 € (pass 2 jours)\, gratuit < 12 ans\n\n[vc_row][vc_co
+ lumn][vc_column_text] Cette nouvelle édition se tiendra les 27 et 28 mars
+  et rassemblera plus d’une centaine de professionnels : pépiniéristes 
+ spécialisés\, horticulteurs\, artisans d’art\, paysagistes\, experts e
+ n outillage et créateurs de décoration extérieure. L’exposition-vente
+  proposera également une offre élargie autour de l’art de vivre au jar
+ din. Au programme\, de nombreuses démo…\n\nOrganisateur : https://www.f
+ ontainebleau-tourisme.com/fr/fiche/6033760/journees-des-plantes-art-du-jar
+ din-fete-du-printemps-a-fontainebleau/\n\nFiche : https://fontainebleauliv
+ e.fr/evenements/journees-des-plantes-et-art-du-jardin-fete-du-printemps-a-
+ fo-fontainebleau-a5490568fb/\n\nInformations collectées automatiquement :
+  vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/journees-des-plantes-et-art-du-
  jardin-fete-du-printemps-a-fo-fontainebleau-a5490568fb/
 CATEGORIES:Sport & Outdoor
@@ -1721,7 +2188,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_c64a26ddad@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:Nouveau ! Initiation au jeu de paume
@@ -1741,26 +2208,28 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_8300c914ad@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
-SUMMARY:Stage photographique magie de la forêt
-LOCATION:Fontainebleau
-DESCRIPTION:Tarif : Tarif unique : 49 €. Activité soumise à un nombre m
- inimum de participants.\n\nStage de perfectionnement photographique axé s
- ur l'atmosphère magique de la forêt.\n\nOrganisateur : https://www.fonta
- inebleau-tourisme.com/fr/fiche/6851770/stage-photographique-magie-de-la-fo
- ret/\n\nFiche : https://fontainebleaulive.fr/evenements/stage-photographiq
- ue-magie-de-la-foret-fontainebleau-8300c914ad/\n\nInformations collectées
-  automatiquement : vérifiez-les auprès de l’organisateur.
+SUMMARY:Stage photographique – Magie de la forêt (guidé par Fabrice Mil
+ ochau)
+LOCATION:Stade Équestre du Grand Parquet\, Fontainebleau
+DESCRIPTION:Horaires : 14h00\n\nTarif : 49 € par personne\n\nStage de per
+ fectionnement photographique axé sur l'atmosphère magique de la forêt.\
+ n\nOrganisateur : https://www.fontainebleau-tourisme.com/fr/fiche/6851770/
+ stage-photographique-magie-de-la-foret/\n\nFiche : https://fontainebleauli
+ ve.fr/evenements/stage-photographique-magie-de-la-foret-guide-par-fabrice-
+ mil-fontainebleau-8300c914ad/\n\nInformations collectées automatiquement 
+ : vérifiez-les auprès de l’organisateur.
 URL:https://fontainebleaulive.fr/evenements/stage-photographique-magie-de-l
- a-foret-fontainebleau-8300c914ad/
+ a-foret-guide-par-fabrice-mil-fontainebleau-8300c914ad/
 CATEGORIES:Culture & Ateliers
+GEO:48.39283;2.67347
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EVT_346891866a@fontainebleaulive.fr
-DTSTAMP:20261229T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:Visite guidée de l'Ecole Militaire d'Equitation
@@ -1775,6 +2244,25 @@ DESCRIPTION:Tarif : Tarif: - adulte: 16 € - enfants (6-12 ans): 10€.\n\
 URL:https://fontainebleaulive.fr/evenements/visite-guidee-de-l-ecole-milita
  ire-d-equitation-fontainebleau-346891866a/
 CATEGORIES:Culture & Ateliers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT_d235517168@fontainebleaulive.fr
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Animations famille & Chasse aux œufs des Journées des Plantes
+LOCATION:Stade Équestre du Grand Parquet\, Fontainebleau
+DESCRIPTION:Horaires : 10h00–18h00\n\nTarif : Inclus dans le billet d'ent
+ rée (~7 €)\n\nChasse aux œufs et ateliers « Lapin Jardinier » pour l
+ es enfants.\n\nOrganisateur : https://ousortir.me/\n\nFiche : https://font
+ ainebleaulive.fr/evenements/animations-famille-et-chasse-aux-oeufs-des-jou
+ rnees-des-plan-fontainebleau-d235517168/\n\nInformations collectées autom
+ atiquement : vérifiez-les auprès de l’organisateur.
+URL:https://fontainebleaulive.fr/evenements/animations-famille-et-chasse-au
+ x-oeufs-des-journees-des-plan-fontainebleau-d235517168/
+CATEGORIES:Culture & Ateliers
+GEO:48.39283;2.67347
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
